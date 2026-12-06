@@ -18,7 +18,7 @@ jobs:
       - name: Create _data directory
         run: mkdir -p _data
 
-      - name: Fetch 100 Latest Articles to JSON
+      - name: Fetch 100 Latest Narrow-Source Articles to JSON
         run: |
           python3 - <<'EOF'
           import json
@@ -27,6 +27,7 @@ jobs:
 
           base_url = "https://api.brain-regeneration.com/articles/?format=json&subject_id=17&ordering=-ml_score"
           headers = {"User-Agent": "AI-in-MS-Bot/1.0"}
+          required_source = "PubMed | MS + AI (narrow)"
           max_articles = 100
 
           def fetch_json(url):
@@ -40,22 +41,25 @@ jobs:
           page_size = first_page.get("page_size") or len(first_page.get("results", [])) or 10
           total_pages = math.ceil(count / page_size) if count else 0
 
-          all_articles = []
+          matching_articles = []
           for page in range(1, total_pages + 1):
               url = f"{base_url}&page={page}"
               page_data = first_page if page == 1 else fetch_json(url)
-              all_articles.extend(page_data.get("results", []))
+              for item in page_data.get("results", []):
+                  sources = item.get("sources") or []
+                  if required_source in sources:
+                      matching_articles.append(item)
 
-          all_articles.sort(
+          matching_articles.sort(
               key=lambda item: item.get("published_date") or item.get("discovery_date") or "",
               reverse=True,
           )
-          latest_100 = all_articles[:max_articles]
+          latest_100 = matching_articles[:max_articles]
 
           with open("_data/articles.json", "w", encoding="utf-8") as json_file:
               json.dump(latest_100, json_file, ensure_ascii=False, indent=2)
 
-          print(f"Saved {len(latest_100)} latest articles out of {len(all_articles)} fetched.")
+          print(f"Saved {len(latest_100)} latest articles out of {len(matching_articles)} matching '{required_source}'.")
           EOF
       - name: Commit and Push Updated Data
         uses: stefanzweifel/git-auto-commit-action@v5
