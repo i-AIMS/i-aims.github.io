@@ -156,6 +156,196 @@
     "clinical_trials": []
   },
   {
+    "article_id": 336807,
+    "title": "Hyperreflective foci as a biomarker of retinal inflammation, degeneration, and visual function in multiple sclerosis and neuromyelitis optica spectrum disorder.",
+    "summary": "BACKGROUND AND OBJECTIVES: Hyperreflective foci (HRF) are potential biomarkers of inflammatory activity and neurodegeneration, yet their clinical significance in multiple sclerosis (MS) and neuromyelitis optica spectrum disorder (NMOSD) remains inadequately characterized. We aimed to systematically evaluate HRF in MS and NMOSD and assess their associations with optic neuritis (ON) history, visual function, and retinal degeneration.\n\nMETHODS: This multicenter, cross-sectional, and longitudinal study included MS and NMOSD patients from three tertiary hospitals in China. HRF burden (density and volume proportion) was analyzed using a validated artificial intelligence algorithm. ON history, expanded disability status scale (EDSS), visual acuity (VA), and optical coherence tomography (OCT) /angiography (OCTA)-derived sublayer thicknesses and microvascular densities were recorded.\n\nRESULTS: Final analysis included 1005 eyes from 550 participants (232 controls, 126 MS patients, 192 NMOSD patients). ON-affected eyes exhibited higher HRF burden compared to both non-ON eyes and control eyes (all p < 0.001), a prominence most marked in NMOSD. HRF burden was associated with VA and EDSS (most p < 0.05); ON history significantly modified the associations with EDSS but not those with VA. HRF burden was associated with retinal structural and microvascular alterations, including thinner RNFL/GCIPL and lower SVC/CC density, with layer-specific patterns differing by ON history. A combined model incorporating HRF and OCT/OCTA parameters achieved an AUC of 0.896 for concurrent visual impairment and showed predictive value for follow-up visual impairment.\n\nCONCLUSIONS: HRF burden represents a promising imaging biomarker for evaluating retinal involvement, disease severity, and visual outcomes in neuroinflammatory conditions.",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43144628/",
+    "links": {
+      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/43144628/"
+    },
+    "published_date": "2026-12-04T00:00:00Z",
+    "sources": [
+      "PubMed | Multiple Sclerosis",
+      "PubMed | MS + AI (broad)",
+      "PubMed | MS + AI (narrow)"
+    ],
+    "teams": [
+      {
+        "id": 1,
+        "name": "Team Gregory",
+        "slug": "team-gregory",
+        "organization": 6,
+        "is_active": true
+      },
+      {
+        "id": 8,
+        "name": "iAIMS",
+        "slug": "iaims",
+        "organization": 6,
+        "is_active": true
+      }
+    ],
+    "subjects": [
+      {
+        "id": 1,
+        "subject_name": "Multiple Sclerosis",
+        "description": "Clinical Trials and Article for MS",
+        "team_id": 1
+      },
+      {
+        "id": 17,
+        "subject_name": "AI+MS",
+        "description": "",
+        "team_id": 8
+      }
+    ],
+    "publisher": "Elsevier BV",
+    "container_title": "Multiple Sclerosis and Related Disorders",
+    "authors": [
+      {
+        "author_id": 589825,
+        "given_name": "Le",
+        "family_name": "Cao",
+        "full_name": "Le Cao",
+        "ORCID": "0000-0002-0414-9932",
+        "country": null
+      },
+      {
+        "author_id": 265990,
+        "given_name": "Lingyao",
+        "family_name": "Kong",
+        "full_name": "Lingyao Kong",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 609073,
+        "given_name": "Yuhui",
+        "family_name": "Ma",
+        "full_name": "Yuhui Ma",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 382725,
+        "given_name": "Hang",
+        "family_name": "Wang",
+        "full_name": "Hang Wang",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 609074,
+        "given_name": "Xingguo",
+        "family_name": "Wang",
+        "full_name": "Xingguo Wang",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 589827,
+        "given_name": "William Robert",
+        "family_name": "Kwapong",
+        "full_name": "William Robert Kwapong",
+        "ORCID": "0000-0001-9633-4694",
+        "country": null
+      },
+      {
+        "author_id": 469486,
+        "given_name": "Guina",
+        "family_name": "Liu",
+        "full_name": "Guina Liu",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 609075,
+        "given_name": "Yitian",
+        "family_name": "Zhao",
+        "full_name": "Yitian Zhao",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 156759,
+        "given_name": "Hongyu",
+        "family_name": "Zhou",
+        "full_name": "Hongyu Zhou",
+        "ORCID": "0000-0002-7637-1305",
+        "country": null
+      },
+      {
+        "author_id": 169582,
+        "given_name": "Bo",
+        "family_name": "Wu",
+        "full_name": "Bo Wu",
+        "ORCID": "0000-0003-2067-9965",
+        "country": null
+      }
+    ],
+    "discovery_date": "2026-12-07T06:31:47.532354Z",
+    "article_subject_relevances": [],
+    "doi": "10.1016/j.msard.2026.108128",
+    "pmid": "43144628",
+    "pmcid": null,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "mesh": [],
+    "keywords": [
+      "Hyperreflective foci",
+      "Multiple sclerosis",
+      "Neuromyelitis optica spectrum disorder",
+      "Optic neuritis",
+      "Visual acuity"
+    ],
+    "access": "restricted",
+    "categories": [],
+    "ml_predictions": [
+      {
+        "id": 347067,
+        "algorithm": "pubmed_bert",
+        "model_version": "20260705_2",
+        "probability_score": 0.0001059837595676072,
+        "predicted_relevant": false,
+        "created_date": "2026-12-07T12:32:24.860275Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      },
+      {
+        "id": 347100,
+        "algorithm": "lgbm_tfidf",
+        "model_version": "20260705",
+        "probability_score": 0.07106894795111125,
+        "predicted_relevant": false,
+        "created_date": "2026-12-07T12:32:26.108039Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      },
+      {
+        "id": 347133,
+        "algorithm": "lstm",
+        "model_version": "20260705_2",
+        "probability_score": 0.003574628848582506,
+        "predicted_relevant": false,
+        "created_date": "2026-12-07T12:32:28.946017Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      }
+    ],
+    "ml_score": 0.024916520186420456,
+    "clinical_trials": []
+  },
+  {
     "article_id": 336073,
     "title": "Use of artificial intelligence chatbots as a source of multiple sclerosis information: a survey of people with multiple sclerosis and healthcare professionals",
     "summary": "<jats:sec>\n<jats:title>Background</jats:title>\n<jats:p>Artificial intelligence (AI) chatbots are increasingly used to access health information, but their use for multiple sclerosis (MS)-related information among people with MS (pwMS) and healthcare professionals (HCPs) remains insufficiently characterised. This study aimed to characterise their use, factors associated with AI chatbot use, and self-reported information verification in these groups.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Methods</jats:title>\n<jats:p>This multicentre cross-sectional study included adult pwMS and HCPs involved in their care. Data were collected using a purpose-designed survey.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Results</jats:title>\n<jats:p>\n                      Overall, 757 pwMS (median age 45 years; 69.9% women) and 122 HCPs (median age 44.5 years; 80.3% women) participated. AI chatbots were used by 26.3% of pwMS and 39.3% of HCPs. Among pwMS, use was associated with younger age (OR = 0.96,\n                      <jats:italic>p</jats:italic>\n                       &lt; 0.001) and shorter disease duration (\n                      <jats:italic>p</jats:italic>\n                       = 0.002). Among HCPs, age showed opposite sex-specific associations: use decreased with age in women (OR = 0.95,\n                      <jats:italic>p</jats:italic>\n                       = 0.017) but non-significantly increased with age in men (OR = 1.04,\n                      <jats:italic>p</jats:italic>\n                       = 0.263). More than 5 years of MS-care experience was associated with non-significantly lower odds of use (OR = 0.43,\n                      <jats:italic>p</jats:italic>\n                       = 0.054). ChatGPT was the most frequently used chatbot among pwMS and HCPs (82.9% and 91.7%, respectively), followed by Google Gemini (34.2% and 39.6%). Rapid responses and continuous availability were the principal reasons for use. HCPs reported verifying chatbot-generated information more often than pwMS. Among pwMS, verification was associated with younger age, higher education, residence in a larger urban area, and shorter disease duration.\n                    </jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Conclusion</jats:title>\n<jats:p>AI chatbots are commonly used for MS-related information by both pwMS and HCPs. Targeted education can promote critical appraisal, appropriate verification, and awareness of the limitations and risks of AI-generated health information.</jats:p>\n</jats:sec>",
@@ -20989,308 +21179,6 @@
       }
     ],
     "ml_score": 0.006194254634274382,
-    "clinical_trials": []
-  },
-  {
-    "article_id": 323508,
-    "title": "Brain network biomarkers for diagnosis and clinical stratification in multiple sclerosis: a longitudinal study integrating individualised structural covariance MRI with high-density EEG",
-    "summary": "<div><p>EBioMedicine. 2026 Aug 19;131:106438. doi: 10.1016/j.ebiom.2026.106438. Online ahead of print.</p><p><b>ABSTRACT</b></p><p>BACKGROUND: Multiple sclerosis (MS) is increasingly recognised as a disorder of large-scale brain network reorganisation rather than a disease explained solely by focal demyelinating lesions. However, the relevance of structural network abnormalities to clinical heterogeneity and progression remains unclear.</p><p>METHODS: We analysed 3T magnetic resonance imaging (MRI) from two independent MS cohorts (total n = 635): Dataset 1 from the Chinese neuroimmunological diseases (NIDBase) cohort (163 MS and 248 healthy controls [HC]) and Dataset 2 from the UK Biobank (117 MS and 107 HC). A subset of Dataset 1 underwent 256-channel resting-state high-density electroencephalography (hd-EEG) (135 MS and 80 HC). We constructed structural covariance networks (iSCNs) from 3D T1-weighted MRI using Kullback-Leibler similarity across 170 Automated Anatomical Labelling atlas 3 (AAL3) regions. Patients were stratified by disability, cognition, and disease activity; a subgroup with no evidence of disease activity (NEDA) with 1-year follow-up MRI (n = 33) was analysed longitudinally. Linear support vector machine classifiers evaluated topological and connectivity features for diagnosis and clinical stratification.</p><p>FINDINGS: MS showed reproducible topological and connectivity abnormalities, involving thalamic and subcortical hubs and altered visual-network-related couplings. Disability showed the broadest abnormalities, whereas cognitive impairment and disease activity were associated with more selective changes. Patients meeting NEDA criteria showed subtle longitudinal nodal changes. Connectivity features performed best for MS-vs-HC discrimination, whereas topological features performed better for clinical stratification.</p><p>INTERPRETATION: The iSCN approach identified reliable patterns of topological and connectivity impairment across MS and its clinical stratifications, providing insight into MS neuropathology and guiding future diagnostic and therapeutic biomarker development.</p><p>FUNDING: This work was funded by Beijing Research Ward Excellence Program (BRWEP2024W022010104, BRWEP2024W022010109), Beijing Scholar program (No. 106), the Project for Innovation and Development of Beijing Municipal Geriatric Medical Research Center (11000023T000002041657), Dengfeng Talent Program (DFL20220701), National Natural Science Foundation of China (82571539, 82501612), Xuanwu Hospital Talent Convergence Program-Leading Talents (HZ2021ZCLJ008), the Beijing Hospitals Authority's Ascent Plan (DFL20240801), and Beijing \"Huizhi\" Talent Program, Cultivation Program-Leading Talents (HZ2025PYLJ003).</p><p>PMID:<a href=\"https://pubmed.ncbi.nlm.nih.gov/42617385/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1BcJI_Rc2aE63Ua-t3gl15SmXX-8TV87zIWQkV8W1THnDMqUZe&amp;fc=20240915071900&amp;ff=20260820012841&amp;v=2.20.1\">42617385</a> | DOI:<a href=\"https://doi.org/10.1016/j.ebiom.2026.106438\">10.1016/j.ebiom.2026.106438</a></p></div>",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/42617385/?fc=20240915071900&ff=20260820012841&v=2.20.1",
-    "links": {
-      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/42617385/?fc=20240915071900&ff=20260820012841&v=2.20.1"
-    },
-    "published_date": "2026-08-19T10:00:00Z",
-    "sources": [
-      "PubMed | Multiple Sclerosis",
-      "PubMed | MS + AI (broad)",
-      "PubMed | MS + AI (narrow)"
-    ],
-    "teams": [
-      {
-        "id": 1,
-        "name": "Team Gregory",
-        "slug": "team-gregory",
-        "organization": 6,
-        "is_active": true
-      },
-      {
-        "id": 8,
-        "name": "iAIMS",
-        "slug": "iaims",
-        "organization": 6,
-        "is_active": true
-      }
-    ],
-    "subjects": [
-      {
-        "id": 1,
-        "subject_name": "Multiple Sclerosis",
-        "description": "Clinical Trials and Article for MS",
-        "team_id": 1
-      },
-      {
-        "id": 17,
-        "subject_name": "AI+MS",
-        "description": "",
-        "team_id": 8
-      }
-    ],
-    "publisher": "Elsevier BV",
-    "container_title": "eBioMedicine",
-    "authors": [
-      {
-        "author_id": 563784,
-        "given_name": "Ruiping",
-        "family_name": "Gao",
-        "full_name": "Ruiping Gao",
-        "ORCID": null,
-        "country": null
-      },
-      {
-        "author_id": 563785,
-        "given_name": "Xuegang",
-        "family_name": "Song",
-        "full_name": "Xuegang Song",
-        "ORCID": null,
-        "country": null
-      },
-      {
-        "author_id": 563786,
-        "given_name": "Hanyue",
-        "family_name": "Zheng",
-        "full_name": "Hanyue Zheng",
-        "ORCID": null,
-        "country": null
-      },
-      {
-        "author_id": 346279,
-        "given_name": "Yi",
-        "family_name": "Men",
-        "full_name": "Yi Men",
-        "ORCID": null,
-        "country": null
-      },
-      {
-        "author_id": 558212,
-        "given_name": "Jiajian",
-        "family_name": "Li",
-        "full_name": "Jiajian Li",
-        "ORCID": null,
-        "country": null
-      },
-      {
-        "author_id": 540130,
-        "given_name": "Yingtao",
-        "family_name": "Wang",
-        "full_name": "Yingtao Wang",
-        "ORCID": "0000-0002-0249-648X",
-        "country": null
-      },
-      {
-        "author_id": 288933,
-        "given_name": "Yuan",
-        "family_name": "Qi",
-        "full_name": "Yuan Qi",
-        "ORCID": null,
-        "country": null
-      },
-      {
-        "author_id": 402899,
-        "given_name": "Jun",
-        "family_name": "Sun",
-        "full_name": "Jun Sun",
-        "ORCID": "0000-0001-7465-3133",
-        "country": "US"
-      },
-      {
-        "author_id": 177892,
-        "given_name": "Yinan",
-        "family_name": "Zhao",
-        "full_name": "Yinan Zhao",
-        "ORCID": "0000-0001-5196-0325",
-        "country": null
-      },
-      {
-        "author_id": 380868,
-        "given_name": "Junwei",
-        "family_name": "Hao",
-        "full_name": "Junwei Hao",
-        "ORCID": "0000-0002-3075-5434",
-        "country": "CN"
-      }
-    ],
-    "discovery_date": "2026-08-20T05:29:01.308830Z",
-    "article_subject_relevances": [],
-    "doi": "10.1016/j.ebiom.2026.106438",
-    "pmid": "42617385",
-    "pmcid": "PMC13520990",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "mesh": [
-      {
-        "descriptor": "Humans",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Magnetic Resonance Imaging",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Magnetic Resonance Imaging",
-        "qualifier": "methods",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Multiple Sclerosis",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Multiple Sclerosis",
-        "qualifier": "diagnosis",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Multiple Sclerosis",
-        "qualifier": "diagnostic imaging",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Multiple Sclerosis",
-        "qualifier": "physiopathology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Female",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Male",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Biomarkers",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Adult",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Electroencephalography",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Electroencephalography",
-        "qualifier": "methods",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Brain",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Brain",
-        "qualifier": "diagnostic imaging",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Brain",
-        "qualifier": "physiopathology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Brain",
-        "qualifier": "pathology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Middle Aged",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Longitudinal Studies",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Nerve Net",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Nerve Net",
-        "qualifier": "diagnostic imaging",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Disease Progression",
-        "qualifier": null,
-        "major_topic": false
-      }
-    ],
-    "keywords": [
-      "Clinical stratification",
-      "Graph theory",
-      "High-density EEG",
-      "Individualised structural covariance network",
-      "Machine learning",
-      "Multiple sclerosis"
-    ],
-    "access": "unknown",
-    "categories": [],
-    "ml_predictions": [
-      {
-        "id": 328282,
-        "algorithm": "pubmed_bert",
-        "model_version": "20260705_2",
-        "probability_score": 0.000452700856840238,
-        "predicted_relevant": false,
-        "created_date": "2026-08-20T05:31:21.048295Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 328291,
-        "algorithm": "lgbm_tfidf",
-        "model_version": "20260705",
-        "probability_score": 0.014714845040238263,
-        "predicted_relevant": false,
-        "created_date": "2026-08-20T05:31:23.355920Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 328300,
-        "algorithm": "lstm",
-        "model_version": "20260705_2",
-        "probability_score": 0.003019273281097412,
-        "predicted_relevant": false,
-        "created_date": "2026-08-20T05:31:26.764472Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      }
-    ],
-    "ml_score": 0.0060622730593919705,
     "clinical_trials": []
   }
 ]
