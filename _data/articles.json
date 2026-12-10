@@ -346,6 +346,206 @@
     "clinical_trials": []
   },
   {
+    "article_id": 337224,
+    "title": "κ-free light chain index reflects the concurrent presence of active multiple sclerosis lesions: A multimodal clinical, MRI, and OCT study.",
+    "summary": "BACKGROUND: The κ-free light chain (κFLC) index is a diagnostic and prognostic biomarker in multiple sclerosis (MS), but its associations with concurrent clinical, cognitive, MRI, and optical coherence tomography (OCT) features remain unclear.\n\nOBJECTIVES: To investigate multimodal correlates of the κFLC index in patients with MS (PwMS) at the time of diagnosis.\n\nMETHODS: Seventy treatment-naïve PwMS (62 relapsing-remitting, 8 primary progressive) underwent clinical and cognitive assessments, lumbar puncture, brain and spinal cord MRI, and OCT. Twenty-four variables were evaluated using least absolute shrinkage and selection operator (LASSO) regression, followed by exploratory analyses.\n\nRESULTS: LASSO retained gadolinium-enhancing (Gd+) lesion presence and cortical thickness, although the latter was not confirmed in univariate analysis. PwMS with Gd+ lesions had higher κFLC index values than those without (median 105.0 [IQR 34.2-173.0] vs 24.9 [9.91-46.4]; p = 0.0013). This association appeared driven by lesion presence rather than number or topography and remained significant after adjustment for age, disease duration, recent steroid treatment, and T2 lesion load (β=96.46, 95% CI 31.56-161.36; p = 0.004). No significant associations emerged with other investigated measures.\n\nCONCLUSIONS: In MS, the κFLC index was primarily associated with concurrent Gd+ lesion presence, suggesting that elevated values should be interpreted alongside radiological inflammatory activity.",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43153776/",
+    "links": {
+      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/43153776/"
+    },
+    "published_date": "2026-12-04T00:00:00Z",
+    "sources": [
+      "PubMed | MS + AI (broad)",
+      "PubMed | MS + AI (narrow)"
+    ],
+    "teams": [
+      {
+        "id": 8,
+        "name": "iAIMS",
+        "slug": "iaims",
+        "organization": 6,
+        "is_active": true
+      }
+    ],
+    "subjects": [
+      {
+        "id": 17,
+        "subject_name": "AI+MS",
+        "description": "",
+        "team_id": 8
+      }
+    ],
+    "publisher": "Elsevier BV",
+    "container_title": "Multiple Sclerosis and Related Disorders",
+    "authors": [
+      {
+        "author_id": 201798,
+        "given_name": "Alessandro",
+        "family_name": "Miscioscia",
+        "full_name": "Alessandro Miscioscia",
+        "ORCID": "0000-0001-7465-6246",
+        "country": null
+      },
+      {
+        "author_id": 404166,
+        "given_name": "Doriana",
+        "family_name": "Landi",
+        "full_name": "Doriana Landi",
+        "ORCID": "0000-0002-3309-8417",
+        "country": null
+      },
+      {
+        "author_id": 518671,
+        "given_name": "Gabriele",
+        "family_name": "Brugnoni",
+        "full_name": "Gabriele Brugnoni",
+        "ORCID": "0009-0008-4428-0143",
+        "country": null
+      },
+      {
+        "author_id": 246761,
+        "given_name": "Giorgia",
+        "family_name": "Mataluni",
+        "full_name": "Giorgia Mataluni",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 332355,
+        "given_name": "Francesca",
+        "family_name": "Napoli",
+        "full_name": "Francesca Napoli",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 245178,
+        "given_name": "Claudia",
+        "family_name": "Dionisi",
+        "full_name": "Claudia Dionisi",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 610360,
+        "given_name": "Eliseo",
+        "family_name": "Picchi",
+        "full_name": "Eliseo Picchi",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 352263,
+        "given_name": "Maria",
+        "family_name": "Morello",
+        "full_name": "Maria Morello",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 352270,
+        "given_name": "Massimo",
+        "family_name": "Pieri",
+        "full_name": "Massimo Pieri",
+        "ORCID": "0000-0002-3463-0268",
+        "country": null
+      },
+      {
+        "author_id": 270677,
+        "given_name": "Sergio",
+        "family_name": "Bernardini",
+        "full_name": "Sergio Bernardini",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 585093,
+        "given_name": "Alessio",
+        "family_name": "Martucci",
+        "full_name": "Alessio Martucci",
+        "ORCID": "0000-0002-3725-8211",
+        "country": "IT"
+      },
+      {
+        "author_id": 610361,
+        "given_name": "Massimo",
+        "family_name": "Cesareo",
+        "full_name": "Massimo Cesareo",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 419666,
+        "given_name": "Carlo",
+        "family_name": "Nucci",
+        "full_name": "Carlo Nucci",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 610362,
+        "given_name": "Francesca Di",
+        "family_name": "Giuliano",
+        "full_name": "Francesca Di Giuliano",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 525419,
+        "given_name": "Francesco",
+        "family_name": "Garaci",
+        "full_name": "Francesco Garaci",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 387559,
+        "given_name": "Diego",
+        "family_name": "Centonze",
+        "full_name": "Diego Centonze",
+        "ORCID": "0000-0002-8390-8545",
+        "country": "IT"
+      },
+      {
+        "author_id": 207541,
+        "given_name": "Girolama Alessandra",
+        "family_name": "Marfia",
+        "full_name": "Girolama Alessandra Marfia",
+        "ORCID": "0000-0001-5863-7758",
+        "country": null
+      },
+      {
+        "author_id": 244567,
+        "given_name": "Carolina Gabri",
+        "family_name": "Nicoletti",
+        "full_name": "Carolina Gabri Nicoletti",
+        "ORCID": null,
+        "country": null
+      }
+    ],
+    "discovery_date": "2026-12-09T12:31:03.469747Z",
+    "article_subject_relevances": [],
+    "doi": "10.1016/j.msard.2026.108127",
+    "pmid": "43153776",
+    "pmcid": null,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "mesh": [],
+    "keywords": [
+      "Gadolinium-enhancing lesions",
+      "Kappa free light chain index",
+      "Machine learning",
+      "Magnetic resonance imaging",
+      "Multiple sclerosis"
+    ],
+    "access": "restricted",
+    "categories": [],
+    "ml_predictions": [],
+    "ml_score": null,
+    "clinical_trials": []
+  },
+  {
     "article_id": 336073,
     "title": "Use of artificial intelligence chatbots as a source of multiple sclerosis information: a survey of people with multiple sclerosis and healthcare professionals",
     "summary": "<jats:sec>\n<jats:title>Background</jats:title>\n<jats:p>Artificial intelligence (AI) chatbots are increasingly used to access health information, but their use for multiple sclerosis (MS)-related information among people with MS (pwMS) and healthcare professionals (HCPs) remains insufficiently characterised. This study aimed to characterise their use, factors associated with AI chatbot use, and self-reported information verification in these groups.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Methods</jats:title>\n<jats:p>This multicentre cross-sectional study included adult pwMS and HCPs involved in their care. Data were collected using a purpose-designed survey.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Results</jats:title>\n<jats:p>\n                      Overall, 757 pwMS (median age 45 years; 69.9% women) and 122 HCPs (median age 44.5 years; 80.3% women) participated. AI chatbots were used by 26.3% of pwMS and 39.3% of HCPs. Among pwMS, use was associated with younger age (OR = 0.96,\n                      <jats:italic>p</jats:italic>\n                       &lt; 0.001) and shorter disease duration (\n                      <jats:italic>p</jats:italic>\n                       = 0.002). Among HCPs, age showed opposite sex-specific associations: use decreased with age in women (OR = 0.95,\n                      <jats:italic>p</jats:italic>\n                       = 0.017) but non-significantly increased with age in men (OR = 1.04,\n                      <jats:italic>p</jats:italic>\n                       = 0.263). More than 5 years of MS-care experience was associated with non-significantly lower odds of use (OR = 0.43,\n                      <jats:italic>p</jats:italic>\n                       = 0.054). ChatGPT was the most frequently used chatbot among pwMS and HCPs (82.9% and 91.7%, respectively), followed by Google Gemini (34.2% and 39.6%). Rapid responses and continuous availability were the principal reasons for use. HCPs reported verifying chatbot-generated information more often than pwMS. Among pwMS, verification was associated with younger age, higher education, residence in a larger urban area, and shorter disease duration.\n                    </jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Conclusion</jats:title>\n<jats:p>AI chatbots are commonly used for MS-related information by both pwMS and HCPs. Targeted education can promote critical appraisal, appropriate verification, and awareness of the limitations and risks of AI-generated health information.</jats:p>\n</jats:sec>",
@@ -20941,244 +21141,6 @@
       }
     ],
     "ml_score": 0.007126873682259051,
-    "clinical_trials": []
-  },
-  {
-    "article_id": 323547,
-    "title": "How Social Media Analysis Offers an Opportunity to Understand the Reality of People Living With Multiple Sclerosis: Descriptive French Study",
-    "summary": "<jats:title>Abstract</jats:title>\n<jats:sec sec-type=\"background\">\n<jats:title>Background</jats:title>\n<jats:p>Multiple sclerosis (MS) is a chronic neurological disease that starts in young adulthood and can significantly affect quality of life (QoL) due to various symptoms, and the risk of disability. MS directly affects people living with the disease and indirectly affects their relatives and family caregivers.</jats:p>\n</jats:sec>\n<jats:sec sec-type=\"objective\">\n<jats:title>Objective</jats:title>\n<jats:p>The objective of this social media analysis was to identify the main topics of discussion among people affected by MS and their perceptions of the impact of MS on their QoL.</jats:p>\n</jats:sec>\n<jats:sec sec-type=\"methods\">\n<jats:title>Methods</jats:title>\n<jats:p>Publicly available French messages, posted between January 2017 and October 2022, were retrieved using an extraction query that contained keywords related to MS. The effects on QoL were detected using a machine learning algorithm specifically trained on social media data. Five specific models covered the following health-related QoL dimensions: physical well-being, psychological well-being, daily activities (including professional and academic activities), social or relational well-being, and material well-being. Descriptive statistics were provided and illustrated with quotes from social media.</jats:p>\n</jats:sec>\n<jats:sec sec-type=\"results\">\n<jats:title>Results</jats:title>\n<jats:p>The analysis corpus for the 2017 to 2022 period included 3225 messages corresponding to 2034 different social media users, either people living with MS (654/3225, 20%) messages or family caregivers (2571/3225, 80%) messages, identified from 32 sources. Women represented 42.5% (864/2034) and men represented 28.2% (574/2034) of social media users (gender was unknown for 596/2034, 29.3%), and their mean age was 35 (SD 6.6) years. The 2 main themes of posts were “Caregivers and family members” (1032/3225, 32%) and “Disability” (774/3225, 24%). Overall, 847 messages described at least one impact of MS on QoL: relational or social (n=431, 50.9%), physical (n=284, 33.5%), psychological (n=76, 9.0%), financial or material well-being (n=32, 3.8%), and daily activities (n=24, 2.8%).</jats:p>\n</jats:sec>\n<jats:sec sec-type=\"conclusions\">\n<jats:title>Conclusions</jats:title>\n<jats:p>Our findings confirm the high impact of MS on everyday life and QoL for both patients and family caregivers. Caregivers were the most numerous to express themselves and post messages on social media. The most affected QoL dimension was relational or social well-being, which is probably linked to the fact that social networks and digital patient communities are places for discussion, sharing experiences, and looking for support. These findings confirm that social media is a way for people affected by MS to express themselves and look for support and understanding. They also show that social media provides an opportunity to discover the fears, questions, needs, and thoughts of those affected by the disease, particularly caregivers, who are rarely considered in research studies.</jats:p>\n</jats:sec>",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/42622245/?fc=20240915071900&ff=20260820132702&v=2.20.1",
-    "links": {
-      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/42622245/?fc=20240915071900&ff=20260820132702&v=2.20.1"
-    },
-    "published_date": "2026-08-20T10:00:00Z",
-    "sources": [
-      "PubMed | Multiple Sclerosis",
-      "PubMed | MS + AI (broad)",
-      "PubMed | MS + AI (narrow)"
-    ],
-    "teams": [
-      {
-        "id": 1,
-        "name": "Team Gregory",
-        "slug": "team-gregory",
-        "organization": 6,
-        "is_active": true
-      },
-      {
-        "id": 8,
-        "name": "iAIMS",
-        "slug": "iaims",
-        "organization": 6,
-        "is_active": true
-      }
-    ],
-    "subjects": [
-      {
-        "id": 1,
-        "subject_name": "Multiple Sclerosis",
-        "description": "Clinical Trials and Article for MS",
-        "team_id": 1
-      },
-      {
-        "id": 17,
-        "subject_name": "AI+MS",
-        "description": "",
-        "team_id": 8
-      }
-    ],
-    "publisher": "JMIR Publications Inc.",
-    "container_title": "JMIR Infodemiology",
-    "authors": [
-      {
-        "author_id": 387413,
-        "given_name": "Emmanuelle",
-        "family_name": "Leray",
-        "full_name": "Emmanuelle Leray",
-        "ORCID": "0000-0001-8424-4499",
-        "country": null
-      },
-      {
-        "author_id": 563963,
-        "given_name": "Stéphane",
-        "family_name": "Schück",
-        "full_name": "Stéphane Schück",
-        "ORCID": "0000-0003-2642-7726",
-        "country": null
-      },
-      {
-        "author_id": 563964,
-        "given_name": "Pamela",
-        "family_name": "Voillot",
-        "full_name": "Pamela Voillot",
-        "ORCID": "0000-0001-7156-9075",
-        "country": null
-      },
-      {
-        "author_id": 563965,
-        "given_name": "Nathalie",
-        "family_name": "Texier",
-        "full_name": "Nathalie Texier",
-        "ORCID": "0000-0002-6297-1748",
-        "country": null
-      }
-    ],
-    "discovery_date": "2026-08-20T17:27:09.867946Z",
-    "article_subject_relevances": [],
-    "doi": "10.2196/88763",
-    "pmid": "42622245",
-    "pmcid": "PMC13504247",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "mesh": [
-      {
-        "descriptor": "Humans",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Multiple Sclerosis",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Multiple Sclerosis",
-        "qualifier": "psychology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Multiple Sclerosis",
-        "qualifier": "complications",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Social Media",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Social Media",
-        "qualifier": "statistics & numerical data",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Quality of Life",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Quality of Life",
-        "qualifier": "psychology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "France",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "France",
-        "qualifier": "epidemiology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Female",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Male",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Caregivers",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Caregivers",
-        "qualifier": "psychology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Adult",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Middle Aged",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Activities of Daily Living",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Digital Media",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Psychological Well-Being",
-        "qualifier": null,
-        "major_topic": false
-      }
-    ],
-    "keywords": [
-      "burden",
-      "multiple sclerosis",
-      "quality of life",
-      "social media",
-      "testimonies"
-    ],
-    "access": "unknown",
-    "categories": [],
-    "ml_predictions": [
-      {
-        "id": 328365,
-        "algorithm": "pubmed_bert",
-        "model_version": "20260705_2",
-        "probability_score": 0.0015405957819893956,
-        "predicted_relevant": false,
-        "created_date": "2026-08-20T17:32:01.182642Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 328393,
-        "algorithm": "lgbm_tfidf",
-        "model_version": "20260705",
-        "probability_score": 0.014462466987761375,
-        "predicted_relevant": false,
-        "created_date": "2026-08-20T17:32:03.757159Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 328421,
-        "algorithm": "lstm",
-        "model_version": "20260705_2",
-        "probability_score": 0.0025797011330723763,
-        "predicted_relevant": false,
-        "created_date": "2026-08-20T17:32:07.022072Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      }
-    ],
-    "ml_score": 0.006194254634274382,
     "clinical_trials": []
   }
 ]
