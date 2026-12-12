@@ -1,5 +1,140 @@
 [
   {
+    "article_id": 337580,
+    "title": "Comment on “Large language model–enhanced decision tree framework for identifying multiple sclerosis diagnoses from clinical documentation”",
+    "summary": "<div><p>Mult Scler Relat Disord. 2026 Nov 21;118:108093. doi: 10.1016/j.msard.2026.108093. Online ahead of print.</p><p><b>NO ABSTRACT</b></p><p>PMID:<a href=\"https://pubmed.ncbi.nlm.nih.gov/43171786/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1BcJI_Rc2aE63Ua-t3gl15SmXX-8TV87zIWQkV8W1THnDMqUZe&amp;fc=20240915071900&amp;ff=20261212012540&amp;v=2.20.2\">43171786</a> | DOI:<a href=\"https://doi.org/10.1016/j.msard.2026.108093\">10.1016/j.msard.2026.108093</a></p></div>",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43171786/?fc=20240915071900&ff=20261212012540&v=2.20.2",
+    "links": {
+      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/43171786/?fc=20240915071900&ff=20261212012540&v=2.20.2"
+    },
+    "published_date": "2026-12-11T11:00:00Z",
+    "sources": [
+      "PubMed | Multiple Sclerosis",
+      "PubMed | MS + AI (broad)",
+      "PubMed | MS + AI (narrow)"
+    ],
+    "teams": [
+      {
+        "id": 1,
+        "name": "Team Gregory",
+        "slug": "team-gregory",
+        "organization": 6,
+        "is_active": true
+      },
+      {
+        "id": 8,
+        "name": "iAIMS",
+        "slug": "iaims",
+        "organization": 6,
+        "is_active": true
+      }
+    ],
+    "subjects": [
+      {
+        "id": 1,
+        "subject_name": "Multiple Sclerosis",
+        "description": "Clinical Trials and Article for MS",
+        "team_id": 1
+      },
+      {
+        "id": 17,
+        "subject_name": "AI+MS",
+        "description": "",
+        "team_id": 8
+      }
+    ],
+    "publisher": "Elsevier BV",
+    "container_title": "Multiple Sclerosis and Related Disorders",
+    "authors": [
+      {
+        "author_id": 611354,
+        "given_name": "Bhushankumar",
+        "family_name": "Nemade",
+        "full_name": "Bhushankumar Nemade",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 611355,
+        "given_name": "Archana Talbar",
+        "family_name": "Belge",
+        "full_name": "Archana Talbar Belge",
+        "ORCID": "0000-0002-0345-5057",
+        "country": null
+      },
+      {
+        "author_id": 611356,
+        "given_name": "Sheetal",
+        "family_name": "Mahadik",
+        "full_name": "Sheetal Mahadik",
+        "ORCID": null,
+        "country": null
+      }
+    ],
+    "discovery_date": "2026-12-12T06:25:59.130990Z",
+    "article_subject_relevances": [],
+    "doi": "10.1016/j.msard.2026.108093",
+    "pmid": "43171786",
+    "pmcid": null,
+    "publication_types": [
+      "Letter"
+    ],
+    "mesh": [],
+    "keywords": [
+      "Artificial intelligence",
+      "Clinical documentation",
+      "Decision tree",
+      "Diagnostic classification",
+      "Large language models",
+      "Multiple sclerosis"
+    ],
+    "access": "restricted",
+    "categories": [],
+    "ml_predictions": [
+      {
+        "id": 348002,
+        "algorithm": "pubmed_bert",
+        "model_version": "20260705_2",
+        "probability_score": 3.097794615314342e-05,
+        "predicted_relevant": false,
+        "created_date": "2026-12-12T06:31:58.964134Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      },
+      {
+        "id": 348008,
+        "algorithm": "lgbm_tfidf",
+        "model_version": "20260705",
+        "probability_score": 0.012368187564126849,
+        "predicted_relevant": false,
+        "created_date": "2026-12-12T06:32:00.888846Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      },
+      {
+        "id": 348014,
+        "algorithm": "lstm",
+        "model_version": "20260705_2",
+        "probability_score": 0.01846577599644661,
+        "predicted_relevant": false,
+        "created_date": "2026-12-12T06:32:03.176967Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      }
+    ],
+    "ml_score": 0.010288313835575534,
+    "clinical_trials": []
+  },
+  {
     "article_id": 336536,
     "title": "Cardiovascular disease and cognitive decline: a reciprocal multisystem connection defined by apolipoproteins, sirtuins, and non-coding RNAs",
     "summary": "<jats:p>\n                    The age of the global population continues to increase with expectations that over the next several decades more than 2 billion individuals will reach the age of 60 or greater. With this increase in lifespan, the prevalence of non-communicable diseases has markedly risen with the disorders of cardiovascular disease and cognitive decline, including Alzheimer’s disease and multiple sclerosis, existing at the forefront to impact the world’s population with significant morbidity and mortality. Cardiovascular and cognitive decline disorders are intimately linked through mechanisms of vascular disease, inflammation, metabolic dysfunction, loss of cellular energy stores, and oxidative stress, but despite multi-modality treatments disease progression can continue with the disorders and may involve clinical complications. Given these challenges, innovative treatment strategies are warranted that can address the onset and progression of cardiovascular disease and cognitive decline that involve apolipoproteins, such as apolipoprotein E, sirtuins, such as silent mating type information regulation 2 homolog 1 (\n                    <jats:italic>S. cerevisiae</jats:italic>\n                    ) (SIRT1), SIRT2, SIRT3, and SIRT6, non-coding RNAs, such as microRNAs and circular RNAs, and multisystem networks that entail the gut microbiome and metabolic pathways with glucagon-like peptide-1 receptor agonism. These underlying pathways not only serve to offer new avenues of care, but also offer exciting prospects as diagnostic tools for early disease detection and progression with the use of platforms that employ artificial intelligence and machine learning. Yet, it is critical to recognize that these pathways are complex, tightly dependent upon one another, and are impacted by diverse cellular networks that can ultimately influence biological and clinical outcomes.\n                  </jats:p>",
@@ -2048,6 +2183,166 @@
     "clinical_trials": []
   },
   {
+    "article_id": 337679,
+    "title": "MicroRNA Profiling in Serum Reveals Host-Virus Interactions Associated with Epstein-Barr Virus in Persons with Multiple Sclerosis.",
+    "summary": "Multiple sclerosis (MS) is a chronic immune-mediated neurological disorder that affects 2.9 million persons globally; however, the disease course and the underlying pathogenic determinants remain uncertain. Epstein-Barr virus (EBV) is a proposed etiologic cofactor for MS despite its ubiquity in most human populations. This study investigated viral- and host-encoded miRNAs in serum from persons with (PwMS) or without (PwoMS) MS with the goal of identifying miRNAs associated with MS phenotypes and responses to therapy. PwMS (n = 80) were stratified by low and high Expanded Disability Status Scale (EDSS) scores or B-cell depletion therapy (BCDT) status and compared to PwoMS (n = 39) in Discovery (DC) and Validation (VC) Cohorts. miRNAs were measured by sequencing in the DC and verified by droplet digital PCR (ddPCR) in the VC. EBV viremia (EBNA1 and EBER1 DNA copies/mL) was measured by ddPCR. Machine-learning analyses prioritized candidate miRNAs for further evaluation. Here, hsa-miR-26b-5p was suppressed in High-EDSS PwMS (n = 40) (DC: read-difference = -733.4; VC: copy-difference = 3160; p < 0.05) while hsa-miR-181d-5p was suppressed in the Low-EDSS PwMS (n = 40) (DC: read-difference = 17.1; VC: copy-difference = 38.9; p < 0.05), compared to PwoMS. In both the DC and VC, EBV-EBNA1 correlated with EBV-EBER1 levels (ρ = 0.6, p < 0.05) and age (ρ = 0.3, p < 0.05). ebv-miR-BART11-5p, identified in the DC by sequencing, was increased in Low-EDSS versus High-EDSS PwMS in the VC (copy-difference = 22.5, p < 0.05). In PwMS without BCDT versus PwoMS, hsa-miR-26b-5p was decreased in both cohorts (DC: read-difference = 778.9; VC: copy-difference = 727; p < 0.05). ebv-miR-BART11-5p levels correlated with both EBNA1 and EBER1 levels among PwMS without BCDT (r2 = 0.3, p < 0.05). In conclusion, this study identified previously unrecognized miRNAs, hsa-miR-181d-5p, hsa-miR-26b-5p, and ebv-miR-BART11-5p, associated with EBV viremia, BCDT, and disease severity in PwMS. These findings highlight multiple host-virus molecular interactions in MS across the Discovery and Validation Cohorts.",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43176040/",
+    "links": {
+      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/43176040/"
+    },
+    "published_date": "2026-11-24T00:00:00Z",
+    "sources": [
+      "PubMed | MS + AI (broad)",
+      "PubMed | MS + AI (narrow)"
+    ],
+    "teams": [
+      {
+        "id": 8,
+        "name": "iAIMS",
+        "slug": "iaims",
+        "organization": 6,
+        "is_active": true
+      }
+    ],
+    "subjects": [
+      {
+        "id": 17,
+        "subject_name": "AI+MS",
+        "description": "",
+        "team_id": 8
+      }
+    ],
+    "publisher": "MDPI AG",
+    "container_title": "International Journal of Molecular Sciences",
+    "authors": [
+      {
+        "author_id": 611562,
+        "given_name": "Dusadee",
+        "family_name": "Ospondpant",
+        "full_name": "Dusadee Ospondpant",
+        "ORCID": "0000-0002-1545-2101",
+        "country": null
+      },
+      {
+        "author_id": 611563,
+        "given_name": "Na",
+        "family_name": "Zhang",
+        "full_name": "Na Zhang",
+        "ORCID": "0000-0001-7850-280X",
+        "country": null
+      },
+      {
+        "author_id": 611564,
+        "given_name": "Umama Z",
+        "family_name": "Siddiqi",
+        "full_name": "Umama Z Siddiqi",
+        "ORCID": "0000-0002-7556-3209",
+        "country": null
+      },
+      {
+        "author_id": 499299,
+        "given_name": "William G",
+        "family_name": "Branton",
+        "full_name": "William G Branton",
+        "ORCID": "0000-0002-3259-2544",
+        "country": "CA"
+      },
+      {
+        "author_id": 260407,
+        "given_name": "Hajar",
+        "family_name": "Miranzadeh Mahabadi",
+        "full_name": "Hajar Miranzadeh Mahabadi",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 611565,
+        "given_name": "Eric A",
+        "family_name": "Cohen",
+        "full_name": "Eric A Cohen",
+        "ORCID": "0000-0003-1269-3791",
+        "country": null
+      },
+      {
+        "author_id": 388243,
+        "given_name": "Nabeela",
+        "family_name": "Nathoo",
+        "full_name": "Nabeela Nathoo",
+        "ORCID": "0000-0001-6446-1146",
+        "country": null
+      },
+      {
+        "author_id": 611566,
+        "given_name": "Pam",
+        "family_name": "Dumont",
+        "full_name": "Pam Dumont",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 397954,
+        "given_name": "Jason R.",
+        "family_name": "Plemel",
+        "full_name": "Jason R. Plemel",
+        "ORCID": "0000-0003-1385-1464",
+        "country": "CA"
+      },
+      {
+        "author_id": 428511,
+        "given_name": "Penelope",
+        "family_name": "Smyth",
+        "full_name": "Penelope Smyth",
+        "ORCID": "0000-0003-1174-4577",
+        "country": null
+      },
+      {
+        "author_id": 611567,
+        "given_name": "Linglong",
+        "family_name": "Kong",
+        "full_name": "Linglong Kong",
+        "ORCID": "0000-0003-3011-9216",
+        "country": null
+      },
+      {
+        "author_id": 207679,
+        "given_name": "Carlos",
+        "family_name": "Camara-Lemarroy",
+        "full_name": "Carlos Camara-Lemarroy",
+        "ORCID": "0000-0003-0676-6675",
+        "country": null
+      },
+      {
+        "author_id": 409380,
+        "given_name": "Christopher",
+        "family_name": "Power",
+        "full_name": "Christopher Power",
+        "ORCID": "0000-0002-5131-9711",
+        "country": null
+      }
+    ],
+    "discovery_date": "2026-12-12T12:29:39.922411Z",
+    "article_subject_relevances": [],
+    "doi": "10.3390/ijms272310602",
+    "pmid": "43176040",
+    "pmcid": null,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "mesh": [],
+    "keywords": [
+      "B-cell depletion therapy",
+      "Epstein–Barr virus",
+      "microRNAs",
+      "multiple sclerosis",
+      "serum biomarkers"
+    ],
+    "access": "open",
+    "categories": [],
+    "ml_predictions": [],
+    "ml_score": null,
+    "clinical_trials": []
+  },
+  {
     "article_id": 334091,
     "title": "AI-assisted longitudinal MRI assessment in multiple sclerosis: diagnostic performance and reduction in reporting time",
     "summary": "Purpose Detection of new and enlarging lesions on longitudinal MRI is essential for monitoring disease activity in multiple sclerosis (MS) but is time-consuming and subject to inter-reader variability. This study evaluated the diagnostic performance and workflow impact of a CE-marked artificial intelligence (AI) platform compared with neuroradiologists of different experience. Methods In this retrospective study, 59 patients with relapsing–remitting MS underwent baseline and follow-up brain MRI including 3D FLAIR sequences. Two neuroradiologists independently assessed examinations for new or enlarging lesions, blinded to AI output. The reference standard was an AI-blinded consensus of the two readers, with discordant cases adjudicated by an independent third neuroradiologist. Patient-level diagnostic performance was evaluated for each reader alone, the AI alone, and each reader assisted by AI. Agreement was assessed with Cohen’s kappa and reading times with the Wilcoxon signed-rank test. Results Among unassisted assessments, the experienced reader achieved the highest accuracy (88.1%), followed by the less experienced reader (83.1%) and the AI alone (79.7%). AI assistance was associated with higher accuracy for both readers (94.9%, κ = 0.90, and 89.8%, κ = 0.80, respectively). AI assistance significantly reduced reading time for both readers (median within-patient reduction 0.9 and 1.0 min; p &lt; 0.001), independently of baseline T2 lesion volume. Conclusion Against an AI-blinded consensus reference standard, AI assistance was associated with higher diagnostic performance of both readers, irrespective of experience, and significantly reduced reading time, supporting its role as a decision-support tool in the longitudinal MRI assessment of MS.",
@@ -3338,8 +3633,8 @@
         "team_id": 8
       }
     ],
-    "publisher": null,
-    "container_title": null,
+    "publisher": "Bentham Science Publishers Ltd.",
+    "container_title": "Current Medical Imaging Formerly Current Medical Imaging Reviews",
     "authors": [
       {
         "author_id": 596816,
@@ -20430,717 +20725,6 @@
       }
     ],
     "ml_score": 0.014797434697977757,
-    "clinical_trials": []
-  },
-  {
-    "article_id": 323605,
-    "title": "Artificial intelligence-based monitoring of multiple sclerosis: A comprehensive survey",
-    "summary": "<div><p>Mult Scler Relat Disord. 2026 Aug 11;114:107446. doi: 10.1016/j.msard.2026.107446. Online ahead of print.</p><p><b>ABSTRACT</b></p><p>Multiple Sclerosis (MS) is a chronic, highly heterogeneous neurological disease whose fluctuating course is poorly captured by infrequent clinic visits and subjective scales such as the Expanded Disability Status Scale (EDSS). Advances in artificial intelligence (AI), inertial sensing, smartphones, and computer vision now enable continuous, objective, and remote monitoring of motor, cognitive, and behavioural function. This paper surveys 74 peer-reviewed studies, published up to 2025, that apply AI and machine learning (ML) to MS monitoring, organizing them by data-acquisition modality: smartphone-based assessment, wearable sensors, multimodal platforms, video and computer vision, digital screen interaction, and longitudinal clinical and registry-based modeling. For each modality we summarize the monitored tasks, signals, models, ground-truth measures, and validation strategies, and synthesize the characteristic strengths and limitations. Across the extracted review dataset, Random Forest is the most frequently reported model and EDSS the dominant ground-truth measure, while deep-learning and multimodal approaches are growing rapidly after 2021. A central finding is that external validation is critically underused: among studies with extractable validation-strategy information (n = 74), only 5.41% report external validation against an independent cohort. We distil cross-study trends, research gaps, and concrete future directions toward clinically validated, interpretable, multimodal, and privacy-aware MS monitoring systems.</p><p>PMID:<a href=\"https://pubmed.ncbi.nlm.nih.gov/42623731/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1BcJI_Rc2aE63Ua-t3gl15SmXX-8TV87zIWQkV8W1THnDMqUZe&amp;fc=20240915071900&amp;ff=20260821012706&amp;v=2.20.1\">42623731</a> | DOI:<a href=\"https://doi.org/10.1016/j.msard.2026.107446\">10.1016/j.msard.2026.107446</a></p></div>",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/42623731/?fc=20240915071900&ff=20260821012706&v=2.20.1",
-    "links": {
-      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/42623731/?fc=20240915071900&ff=20260821012706&v=2.20.1"
-    },
-    "published_date": "2026-08-20T10:00:00Z",
-    "sources": [
-      "PubMed | Multiple Sclerosis",
-      "PubMed | MS + AI (broad)",
-      "PubMed | MS + AI (narrow)"
-    ],
-    "teams": [
-      {
-        "id": 1,
-        "name": "Team Gregory",
-        "slug": "team-gregory",
-        "organization": 6,
-        "is_active": true
-      },
-      {
-        "id": 8,
-        "name": "iAIMS",
-        "slug": "iaims",
-        "organization": 6,
-        "is_active": true
-      }
-    ],
-    "subjects": [
-      {
-        "id": 1,
-        "subject_name": "Multiple Sclerosis",
-        "description": "Clinical Trials and Article for MS",
-        "team_id": 1
-      },
-      {
-        "id": 17,
-        "subject_name": "AI+MS",
-        "description": "",
-        "team_id": 8
-      }
-    ],
-    "publisher": "Elsevier BV",
-    "container_title": "Multiple Sclerosis and Related Disorders",
-    "authors": [
-      {
-        "author_id": 564245,
-        "given_name": "Nehal",
-        "family_name": "Khaled",
-        "full_name": "Nehal Khaled",
-        "ORCID": null,
-        "country": null
-      },
-      {
-        "author_id": 564246,
-        "given_name": "Ahmed",
-        "family_name": "Nousir",
-        "full_name": "Ahmed Nousir",
-        "ORCID": "0009-0001-3565-2522",
-        "country": null
-      },
-      {
-        "author_id": 564247,
-        "given_name": "Manar",
-        "family_name": "Mohamed",
-        "full_name": "Manar Mohamed",
-        "ORCID": null,
-        "country": null
-      },
-      {
-        "author_id": 564248,
-        "given_name": "Habiba",
-        "family_name": "Ashraf",
-        "full_name": "Habiba Ashraf",
-        "ORCID": null,
-        "country": null
-      },
-      {
-        "author_id": 564249,
-        "given_name": "Ziad",
-        "family_name": "Saeed",
-        "full_name": "Ziad Saeed",
-        "ORCID": null,
-        "country": null
-      },
-      {
-        "author_id": 564250,
-        "given_name": "Ahmed",
-        "family_name": "Haytham",
-        "full_name": "Ahmed Haytham",
-        "ORCID": null,
-        "country": null
-      },
-      {
-        "author_id": 564251,
-        "given_name": "Yassa",
-        "family_name": "Nazeer",
-        "full_name": "Yassa Nazeer",
-        "ORCID": null,
-        "country": null
-      },
-      {
-        "author_id": 364077,
-        "given_name": "Mohamed",
-        "family_name": "Gamal",
-        "full_name": "Mohamed Gamal",
-        "ORCID": null,
-        "country": null
-      }
-    ],
-    "discovery_date": "2026-08-21T05:27:31.216887Z",
-    "article_subject_relevances": [],
-    "doi": "10.1016/j.msard.2026.107446",
-    "pmid": "42623731",
-    "pmcid": null,
-    "publication_types": [
-      "Journal Article",
-      "Review"
-    ],
-    "mesh": [
-      {
-        "descriptor": "Humans",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Multiple Sclerosis",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Multiple Sclerosis",
-        "qualifier": "diagnosis",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Artificial Intelligence",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Machine Learning",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Digital Health",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Remote Patient Monitoring",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Smartphone",
-        "qualifier": null,
-        "major_topic": false
-      }
-    ],
-    "keywords": [
-      "Artificial intelligence",
-      "Digital biomarkers",
-      "EDSS",
-      "Gait analysis",
-      "Machine learning",
-      "Multimodal data fusion",
-      "Multiple sclerosis",
-      "Remote monitoring",
-      "Smartphone-based assessment",
-      "Wearable sensors"
-    ],
-    "access": "restricted",
-    "categories": [],
-    "ml_predictions": [
-      {
-        "id": 328484,
-        "algorithm": "pubmed_bert",
-        "model_version": "20260705_2",
-        "probability_score": 3.129414153590915e-06,
-        "predicted_relevant": false,
-        "created_date": "2026-08-21T05:31:45.080845Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 328497,
-        "algorithm": "lgbm_tfidf",
-        "model_version": "20260705",
-        "probability_score": 0.01953676363872528,
-        "predicted_relevant": false,
-        "created_date": "2026-08-21T05:31:47.163847Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 328510,
-        "algorithm": "lstm",
-        "model_version": "20260705_2",
-        "probability_score": 0.0027844575233757496,
-        "predicted_relevant": false,
-        "created_date": "2026-08-21T05:31:49.243123Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      }
-    ],
-    "ml_score": 0.007441450192084874,
-    "clinical_trials": []
-  },
-  {
-    "article_id": 323636,
-    "title": "Interthalamic adhesion alterations in multiple sclerosis: associations with thalamic damage and cognition",
-    "summary": "<div><p>J Neurol. 2026 Aug 20;273(9):535. doi: 10.1007/s00415-026-14069-5.</p><p><b>ABSTRACT</b></p><p>BACKGROUND/OBJECTIVES: We investigated whether the interthalamic adhesion (IA), a midline structure connecting the thalami, is altered in multiple sclerosis (MS) and associated with thalamic damages and cognition.</p><p>METHODS: We prospectively included 32 clinically isolated syndrome/early MS, 31 relapsing-remitting MS, 31 primary-progressive MS patients, and 103 matched controls. All underwent anatomical 3 T MRI and completed a comprehensive cognitive battery. IA presence, subtype, and volume were assessed by two blinded readers. Thalamic nuclei and other brain structures were segmented automatically. We compared IA subtypes/volumes across groups, analyzed their predictors, and explored cognitive associations with multivariate regressions. A deep-learning-based IA segmentation tool was also developed and externally validated on 30 new patients.</p><p>RESULTS: IA prevalence did not differ between MS and controls (81.9% vs 74.7%). MS patients showed a shift toward a short IA subtype and reduced IA volume (mean [SD], 146.8 [117.9] vs 230.2 [138.2] mm<sup>3</sup>; p&lt;0.0001), worsening across phenotypes. Reduced IA volume was independently associated with medial and posterior thalamic nuclei volumes, but not with white matter lesion load or global atrophy. Among cognitive domains, smaller IA volume was independently associated only with executive dysfunction (OR = 0.89 [0.77-0.99], p = 0.021). The automated IA segmentation tool showed good agreement with manual delineation (median Dice coefficient 0.64; volume correlation r = 0.89).</p><p>CONCLUSION: IA volume reduction in MS reflects vulnerability of adjacent thalamic nuclei and is associated with executive dysfunction, supporting IA as a marker of thalamic neurodegeneration. The automated IA segmentation tool will enable future larger scale and longitudinal investigations.</p><p>TRIAL REGISTRATION: MICROSEP: NCT03692975; AUBACOG: NCT03768648; PROCOG: NCT03455582.</p><p>PMID:<a href=\"https://pubmed.ncbi.nlm.nih.gov/42624921/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1BcJI_Rc2aE63Ua-t3gl15SmXX-8TV87zIWQkV8W1THnDMqUZe&amp;fc=20240915071900&amp;ff=20260821072725&amp;v=2.20.1\">42624921</a> | DOI:<a href=\"https://doi.org/10.1007/s00415-026-14069-5\">10.1007/s00415-026-14069-5</a></p></div>",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/42624921/?fc=20240915071900&ff=20260821072725&v=2.20.1",
-    "links": {
-      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/42624921/?fc=20240915071900&ff=20260821072725&v=2.20.1"
-    },
-    "published_date": "2026-08-20T10:00:00Z",
-    "sources": [
-      "PubMed | Multiple Sclerosis",
-      "PubMed | MS + AI (broad)",
-      "PubMed | MS + AI (narrow)"
-    ],
-    "teams": [
-      {
-        "id": 1,
-        "name": "Team Gregory",
-        "slug": "team-gregory",
-        "organization": 6,
-        "is_active": true
-      },
-      {
-        "id": 8,
-        "name": "iAIMS",
-        "slug": "iaims",
-        "organization": 6,
-        "is_active": true
-      }
-    ],
-    "subjects": [
-      {
-        "id": 1,
-        "subject_name": "Multiple Sclerosis",
-        "description": "Clinical Trials and Article for MS",
-        "team_id": 1
-      },
-      {
-        "id": 17,
-        "subject_name": "AI+MS",
-        "description": "",
-        "team_id": 8
-      }
-    ],
-    "publisher": "Springer Science and Business Media LLC",
-    "container_title": "Journal of Neurology",
-    "authors": [
-      {
-        "author_id": 357884,
-        "given_name": "Katy-Kim",
-        "family_name": "Lataste",
-        "full_name": "Katy-Kim Lataste",
-        "ORCID": null,
-        "country": null
-      },
-      {
-        "author_id": 503408,
-        "given_name": "Arthur",
-        "family_name": "Fournet",
-        "full_name": "Arthur Fournet",
-        "ORCID": null,
-        "country": null
-      },
-      {
-        "author_id": 177565,
-        "given_name": "Ismail",
-        "family_name": "Koubiyr",
-        "full_name": "Ismail Koubiyr",
-        "ORCID": "0000-0001-7185-7974",
-        "country": null
-      },
-      {
-        "author_id": 504587,
-        "given_name": "Julie P.",
-        "family_name": "Vidal",
-        "full_name": "Julie P. Vidal",
-        "ORCID": null,
-        "country": null
-      },
-      {
-        "author_id": 503410,
-        "given_name": "Sergio",
-        "family_name": "Morell-Ortega",
-        "full_name": "Sergio Morell-Ortega",
-        "ORCID": null,
-        "country": null
-      },
-      {
-        "author_id": 258499,
-        "given_name": "Aurore",
-        "family_name": "Saubusse",
-        "full_name": "Aurore Saubusse",
-        "ORCID": null,
-        "country": null
-      },
-      {
-        "author_id": 563819,
-        "given_name": "Julie",
-        "family_name": "Charré-Morin",
-        "full_name": "Julie Charré-Morin",
-        "ORCID": "0009-0005-3116-6630",
-        "country": null
-      },
-      {
-        "author_id": 503412,
-        "given_name": "Audrey",
-        "family_name": "Lavielle",
-        "full_name": "Audrey Lavielle",
-        "ORCID": null,
-        "country": null
-      },
-      {
-        "author_id": 503413,
-        "given_name": "Zhang",
-        "family_name": "Bei",
-        "full_name": "Zhang Bei",
-        "ORCID": null,
-        "country": null
-      },
-      {
-        "author_id": 184369,
-        "given_name": "Pierrick",
-        "family_name": "Coupé",
-        "full_name": "Pierrick Coupé",
-        "ORCID": "0000-0003-2709-3350",
-        "country": "FR"
-      },
-      {
-        "author_id": 514979,
-        "given_name": "Emmanuel J.",
-        "family_name": "Barbeau",
-        "full_name": "Emmanuel J. Barbeau",
-        "ORCID": null,
-        "country": null
-      },
-      {
-        "author_id": 504589,
-        "given_name": "Vinod J.",
-        "family_name": "Kumar",
-        "full_name": "Vinod J. Kumar",
-        "ORCID": null,
-        "country": null
-      },
-      {
-        "author_id": 503416,
-        "given_name": "Michael",
-        "family_name": "Hornberger",
-        "full_name": "Michael Hornberger",
-        "ORCID": null,
-        "country": null
-      },
-      {
-        "author_id": 208755,
-        "given_name": "Vincent",
-        "family_name": "Dousset",
-        "full_name": "Vincent Dousset",
-        "ORCID": "0000-0003-0427-3236",
-        "country": null
-      },
-      {
-        "author_id": 379170,
-        "given_name": "Bruno",
-        "family_name": "Brochet",
-        "full_name": "Bruno Brochet",
-        "ORCID": "0000-0003-3824-2796",
-        "country": "FR"
-      },
-      {
-        "author_id": 348481,
-        "given_name": "José V.",
-        "family_name": "Manjón",
-        "full_name": "José V. Manjón",
-        "ORCID": null,
-        "country": null
-      },
-      {
-        "author_id": 384723,
-        "given_name": "Aurélie",
-        "family_name": "Ruet",
-        "full_name": "Aurélie Ruet",
-        "ORCID": "0000-0002-0020-8739",
-        "country": null
-      },
-      {
-        "author_id": 208756,
-        "given_name": "Thomas",
-        "family_name": "Tourdias",
-        "full_name": "Thomas Tourdias",
-        "ORCID": "0000-0002-7151-6325",
-        "country": "FR"
-      },
-      {
-        "author_id": 588264,
-        "given_name": "Fanny",
-        "family_name": "Munsch",
-        "full_name": "Fanny Munsch",
-        "ORCID": "0000-0002-7144-8617",
-        "country": null
-      }
-    ],
-    "discovery_date": "2026-08-21T11:27:56.250020Z",
-    "article_subject_relevances": [],
-    "doi": "10.1007/s00415-026-14069-5",
-    "pmid": "42624921",
-    "pmcid": null,
-    "publication_types": [
-      "Journal Article"
-    ],
-    "mesh": [
-      {
-        "descriptor": "Adult",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Female",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Humans",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Male",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Middle Aged",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Cognitive Dysfunction",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Cognitive Dysfunction",
-        "qualifier": "etiology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Cognitive Dysfunction",
-        "qualifier": "physiopathology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Cognitive Dysfunction",
-        "qualifier": "diagnostic imaging",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Cognitive Dysfunction",
-        "qualifier": "pathology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Demyelinating Diseases",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Demyelinating Diseases",
-        "qualifier": "diagnostic imaging",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Demyelinating Diseases",
-        "qualifier": "pathology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Demyelinating Diseases",
-        "qualifier": "physiopathology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Demyelinating Diseases",
-        "qualifier": "complications",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Magnetic Resonance Imaging",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Multiple Sclerosis",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Multiple Sclerosis",
-        "qualifier": "pathology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Multiple Sclerosis",
-        "qualifier": "diagnostic imaging",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Multiple Sclerosis",
-        "qualifier": "complications",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Multiple Sclerosis",
-        "qualifier": "physiopathology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Multiple Sclerosis, Chronic Progressive",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Multiple Sclerosis, Chronic Progressive",
-        "qualifier": "diagnostic imaging",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Multiple Sclerosis, Chronic Progressive",
-        "qualifier": "pathology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Multiple Sclerosis, Chronic Progressive",
-        "qualifier": "complications",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Multiple Sclerosis, Chronic Progressive",
-        "qualifier": "physiopathology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Multiple Sclerosis, Relapsing-Remitting",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Multiple Sclerosis, Relapsing-Remitting",
-        "qualifier": "diagnostic imaging",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Multiple Sclerosis, Relapsing-Remitting",
-        "qualifier": "pathology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Multiple Sclerosis, Relapsing-Remitting",
-        "qualifier": "complications",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Multiple Sclerosis, Relapsing-Remitting",
-        "qualifier": "physiopathology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Prospective Studies",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Thalamus",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Thalamus",
-        "qualifier": "pathology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Thalamus",
-        "qualifier": "diagnostic imaging",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Clinical Trials as Topic",
-        "qualifier": null,
-        "major_topic": false
-      }
-    ],
-    "keywords": [
-      "Cognition",
-      "Interthalamic adhesion",
-      "MRI",
-      "Multiple sclerosis",
-      "Neurodegeneration",
-      "Thalamus"
-    ],
-    "access": "unknown",
-    "categories": [
-      {
-        "id": 89,
-        "category_name": "Myelin",
-        "category_description": "Published research and clinical trials for myelin.\r\n\r\nThis category includes research on myelin structure, myelin sheath repair, remyelination processes, demyelination mechanisms, and myelin regeneration therapies. Key research areas include oligodendrocytes, oligodendrocyte progenitor cells (OPCs), Schwann cells, white matter pathology, CNS and PNS myelin, myelin proteins (MBP, PLP, MOG), and therapeutic approaches for myelin repair and remyelination.\r\n\r\nSearch terms: myelin,myelin sheath,myelin repair,remyelination,demyelination,myelin regeneration,axonal myelination,myelin integrity,oligodendrocytes,oligodendrocyte progenitor cells,OPCs,Schwann cells,white matter,CNS myelin,PNS myelin,myelin basic protein,MBP,proteolipid protein,PLP,myelin oligodendrocyte glycoprotein,MOG,galactocerebroside,myelin-associated glycoprotein,MAG,myelin repair therapy,remyelination agents,demyelination treatment,remyelination therapy,remyelination drug,CNS regeneration,neuroregeneration,myelin-promoting treatment.",
-        "category_slug": "myelin",
-        "category_terms": [
-          "myelin",
-          "myelin sheath",
-          "myelin repair",
-          "remyelination",
-          "demyelination",
-          "myelin regeneration",
-          "axonal myelination",
-          "myelin integrity",
-          "oligodendrocytes",
-          "oligodendrocyte progenitor cells",
-          "OPCs",
-          "Schwann cells",
-          "white matter",
-          "CNS myelin",
-          "PNS myelin",
-          "myelin basic protein",
-          "MBP",
-          "proteolipid protein",
-          "PLP",
-          "myelin oligodendrocyte glycoprotein",
-          "MOG",
-          "galactocerebroside",
-          "myelin-associated glycoprotein",
-          "MAG",
-          "myelin repair therapy",
-          "remyelination agents",
-          "demyelination treatment",
-          "remyelination therapy",
-          "remyelination drug",
-          "CNS regeneration",
-          "neuroregeneration",
-          "myelin-promoting treatment",
-          "remyelination",
-          "neural repair"
-        ],
-        "category_exclude_terms": [],
-        "category_type": "automatic",
-        "modality": "research_topic"
-      }
-    ],
-    "ml_predictions": [
-      {
-        "id": 328522,
-        "algorithm": "pubmed_bert",
-        "model_version": "20260705_2",
-        "probability_score": 0.00013327582564670593,
-        "predicted_relevant": false,
-        "created_date": "2026-08-21T11:31:40.669347Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 328546,
-        "algorithm": "lgbm_tfidf",
-        "model_version": "20260705",
-        "probability_score": 0.017293492996035414,
-        "predicted_relevant": false,
-        "created_date": "2026-08-21T11:31:42.872814Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 328570,
-        "algorithm": "lstm",
-        "model_version": "20260705_2",
-        "probability_score": 0.003953852225095034,
-        "predicted_relevant": false,
-        "created_date": "2026-08-21T11:31:44.973200Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      }
-    ],
-    "ml_score": 0.007126873682259051,
     "clinical_trials": []
   }
 ]
