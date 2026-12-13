@@ -12834,7 +12834,16 @@
       }
     ],
     "ml_score": 0.028229249950697213,
-    "clinical_trials": []
+    "clinical_trials": [
+      {
+        "trial_id": 32080,
+        "title": "Long-term Recovery and Microbiota-Gut-Brain Axis Disruption After Traumatic Brain Injury",
+        "summary": "The OVERCOME-TBI study is a prospective, observational study with long-term follow-up of two previously established traumatic brain injury (TBI) cohorts (TBIcare and PACoS-TBI). It collects multimodal data approximately 2-5 and 12-15 years after a well-documented TBI to examine factors that influence disease progression, with the aim of gaining new insights into the long-term pathophysiology of TBI and identifying new therapeutic targets.\n\nPatients with a history of TBI of all severities, together with orthopaedic trauma controls and a multiple sclerosis control group, undergo extensive neurological, neuropsychological, biochemical, microbiological, gastroenterological and imaging examinations. Because the participants previously took part in prospective studies of our research group, data on the acute and subacute injury phase (blood-based biomarkers and advanced imaging) are already available, enabling longitudinal analyses. The study is expected to yield objective diagnostic and prognostic methods for progressive post-TBI brain disease and for identifying microbiota-gut-brain axis dysfunction associated with disease progression.",
+        "link": "https://clinicaltrials.gov/study/NCT06927063",
+        "link_confirmed": false,
+        "link_type": "identifier"
+      }
+    ]
   },
   {
     "article_id": 325988,
@@ -18527,7 +18536,16 @@
     "categories": [],
     "ml_predictions": [],
     "ml_score": null,
-    "clinical_trials": []
+    "clinical_trials": [
+      {
+        "trial_id": 4362,
+        "title": "Improving the Effect of Dimethyl Fumarate and Diroximel Fumarate (DRF) for Patients With Multiple Sclerosis by Chronobiology",
+        "summary": "A trial for evaluating the ability to improve the effect of dimethyl fumarate in patients with Multiple Sclerosis (MS) by chronobiology A controlled-randomization dosing regimen administered to patients with MS and provided by a designated app. The treatment limitations of time interval is pre-defined according to approved therapeutic windows.",
+        "link": "https://clinicaltrials.gov/ct2/show/NCT06385197",
+        "link_confirmed": false,
+        "link_type": "identifier"
+      }
+    ]
   },
   {
     "article_id": 324303,
