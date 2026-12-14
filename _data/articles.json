@@ -52,7 +52,7 @@
         "family_name": "Nemade",
         "full_name": "Bhushankumar Nemade",
         "ORCID": null,
-        "country": null
+        "country": "IN"
       },
       {
         "author_id": 611355,
@@ -60,7 +60,7 @@
         "family_name": "Belge",
         "full_name": "Archana Talbar Belge",
         "ORCID": "0000-0002-0345-5057",
-        "country": null
+        "country": "IN"
       },
       {
         "author_id": 611356,
@@ -68,7 +68,7 @@
         "family_name": "Mahadik",
         "full_name": "Sheetal Mahadik",
         "ORCID": null,
-        "country": null
+        "country": "IN"
       }
     ],
     "discovery_date": "2026-12-12T06:25:59.130990Z",
@@ -201,7 +201,7 @@
         "family_name": "Maiese",
         "full_name": "Kenneth Maiese",
         "ORCID": "0000-0002-5049-9116",
-        "country": null
+        "country": "US"
       }
     ],
     "discovery_date": "2026-12-06T06:26:12.403679Z",
@@ -343,7 +343,7 @@
         "family_name": "Cao",
         "full_name": "Le Cao",
         "ORCID": "0000-0002-0414-9932",
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 265990,
@@ -351,7 +351,7 @@
         "family_name": "Kong",
         "full_name": "Lingyao Kong",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 609073,
@@ -359,7 +359,7 @@
         "family_name": "Ma",
         "full_name": "Yuhui Ma",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 382725,
@@ -367,7 +367,7 @@
         "family_name": "Wang",
         "full_name": "Hang Wang",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 609074,
@@ -375,7 +375,7 @@
         "family_name": "Wang",
         "full_name": "Xingguo Wang",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 589827,
@@ -383,7 +383,7 @@
         "family_name": "Kwapong",
         "full_name": "William Robert Kwapong",
         "ORCID": "0000-0001-9633-4694",
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 469486,
@@ -391,7 +391,7 @@
         "family_name": "Liu",
         "full_name": "Guina Liu",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 609075,
@@ -399,7 +399,7 @@
         "family_name": "Zhao",
         "full_name": "Yitian Zhao",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 156759,
@@ -407,7 +407,7 @@
         "family_name": "Zhou",
         "full_name": "Hongyu Zhou",
         "ORCID": "0000-0002-7637-1305",
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 169582,
@@ -415,7 +415,7 @@
         "family_name": "Wu",
         "full_name": "Bo Wu",
         "ORCID": "0000-0003-2067-9965",
-        "country": null
+        "country": "CN"
       }
     ],
     "discovery_date": "2026-12-07T06:31:47.532354Z",
@@ -519,7 +519,7 @@
         "family_name": "Miscioscia",
         "full_name": "Alessandro Miscioscia",
         "ORCID": "0000-0001-7465-6246",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 404166,
@@ -527,7 +527,7 @@
         "family_name": "Landi",
         "full_name": "Doriana Landi",
         "ORCID": "0000-0002-3309-8417",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 518671,
@@ -535,7 +535,7 @@
         "family_name": "Brugnoni",
         "full_name": "Gabriele Brugnoni",
         "ORCID": "0009-0008-4428-0143",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 246761,
@@ -543,7 +543,7 @@
         "family_name": "Mataluni",
         "full_name": "Giorgia Mataluni",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 332355,
@@ -551,7 +551,7 @@
         "family_name": "Napoli",
         "full_name": "Francesca Napoli",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 245178,
@@ -559,7 +559,7 @@
         "family_name": "Dionisi",
         "full_name": "Claudia Dionisi",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 610360,
@@ -567,7 +567,7 @@
         "family_name": "Picchi",
         "full_name": "Eliseo Picchi",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 352263,
@@ -575,7 +575,7 @@
         "family_name": "Morello",
         "full_name": "Maria Morello",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 352270,
@@ -583,7 +583,7 @@
         "family_name": "Pieri",
         "full_name": "Massimo Pieri",
         "ORCID": "0000-0002-3463-0268",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 270677,
@@ -591,7 +591,7 @@
         "family_name": "Bernardini",
         "full_name": "Sergio Bernardini",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 585093,
@@ -607,7 +607,7 @@
         "family_name": "Cesareo",
         "full_name": "Massimo Cesareo",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 419666,
@@ -615,7 +615,7 @@
         "family_name": "Nucci",
         "full_name": "Carlo Nucci",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 610362,
@@ -623,7 +623,7 @@
         "family_name": "Giuliano",
         "full_name": "Francesca Di Giuliano",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 525419,
@@ -631,7 +631,7 @@
         "family_name": "Garaci",
         "full_name": "Francesco Garaci",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 387559,
@@ -647,7 +647,7 @@
         "family_name": "Marfia",
         "full_name": "Girolama Alessandra Marfia",
         "ORCID": "0000-0001-5863-7758",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 244567,
@@ -655,7 +655,7 @@
         "family_name": "Nicoletti",
         "full_name": "Carolina Gabri Nicoletti",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       }
     ],
     "discovery_date": "2026-12-09T12:31:03.469747Z",
@@ -733,7 +733,7 @@
         "family_name": "Vejrychová",
         "full_name": "Sabina Vejrychová",
         "ORCID": null,
-        "country": null
+        "country": "CZ"
       },
       {
         "author_id": 343919,
@@ -741,7 +741,7 @@
         "family_name": "Šrotová",
         "full_name": "Iva Šrotová",
         "ORCID": null,
-        "country": null
+        "country": "CZ"
       },
       {
         "author_id": 606973,
@@ -757,7 +757,7 @@
         "family_name": "Rous",
         "full_name": "Matous Rous",
         "ORCID": null,
-        "country": null
+        "country": "CZ"
       },
       {
         "author_id": 361470,
@@ -773,7 +773,7 @@
         "family_name": "Havrdová",
         "full_name": "Eva Kubala Havrdová",
         "ORCID": null,
-        "country": null
+        "country": "CZ"
       },
       {
         "author_id": 186095,
@@ -781,7 +781,7 @@
         "family_name": "Hradílek",
         "full_name": "Pavel Hradílek",
         "ORCID": "0000-0001-7896-2523",
-        "country": null
+        "country": "CZ"
       },
       {
         "author_id": 606976,
@@ -797,7 +797,7 @@
         "family_name": "Adamová",
         "full_name": "Blanka Adamová",
         "ORCID": null,
-        "country": null
+        "country": "CZ"
       },
       {
         "author_id": 408151,
@@ -983,7 +983,7 @@
         "family_name": "Wani",
         "full_name": "Mushtaq Ahmad Wani",
         "ORCID": null,
-        "country": null
+        "country": "IN"
       },
       {
         "author_id": 606568,
@@ -991,7 +991,7 @@
         "family_name": "Kotra",
         "full_name": "Tusharika Kotra",
         "ORCID": null,
-        "country": null
+        "country": "IN"
       },
       {
         "author_id": 606569,
@@ -999,7 +999,7 @@
         "family_name": "Shafeeq",
         "full_name": "Anjum Shafeeq",
         "ORCID": null,
-        "country": null
+        "country": "IN"
       },
       {
         "author_id": 606570,
@@ -1007,7 +1007,7 @@
         "family_name": "Rayees",
         "full_name": "Sheikh Rayees",
         "ORCID": null,
-        "country": null
+        "country": "IN"
       },
       {
         "author_id": 606571,
@@ -1015,7 +1015,7 @@
         "family_name": "Ahmed",
         "full_name": "Zabeer Ahmed",
         "ORCID": null,
-        "country": null
+        "country": "IN"
       },
       {
         "author_id": 606572,
@@ -1023,7 +1023,7 @@
         "family_name": "Nargotra",
         "full_name": "Amit Nargotra",
         "ORCID": "0000-0003-3561-219X",
-        "country": null
+        "country": "IN"
       }
     ],
     "discovery_date": "2026-12-03T06:25:52.569198Z",
@@ -1160,7 +1160,7 @@
         "family_name": "Wang",
         "full_name": "Qingqing Wang",
         "ORCID": "0000-0002-0415-0052",
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 604637,
@@ -1168,7 +1168,7 @@
         "family_name": "Chen",
         "full_name": "Ruxin Chen",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 402065,
@@ -1176,7 +1176,7 @@
         "family_name": "Yang",
         "full_name": "Linfeng Yang",
         "ORCID": "0000-0002-3228-6926",
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 402071,
@@ -1184,7 +1184,7 @@
         "family_name": "Guo",
         "full_name": "Lingfei Guo",
         "ORCID": "0000-0002-4885-625X",
-        "country": null
+        "country": "CN"
       }
     ],
     "discovery_date": "2026-11-27T18:25:59.453981Z",
@@ -1351,7 +1351,7 @@
         "family_name": "Alromaihi",
         "full_name": "Reem Alromaihi",
         "ORCID": "0009-0008-9731-2807",
-        "country": null
+        "country": "SA"
       },
       {
         "author_id": 603848,
@@ -1359,7 +1359,7 @@
         "family_name": "Almerdasi",
         "full_name": "Suleman Abdullah Almerdasi",
         "ORCID": "0000-0001-8330-7945",
-        "country": null
+        "country": "SA"
       },
       {
         "author_id": 603849,
@@ -1367,7 +1367,7 @@
         "family_name": "Almusallam",
         "full_name": "Abdulrahman Abdullah Almusallam",
         "ORCID": "0009-0007-9990-6361",
-        "country": null
+        "country": "SA"
       },
       {
         "author_id": 603850,
@@ -1375,7 +1375,7 @@
         "family_name": "Alromaihi",
         "full_name": "Mona Alromaihi",
         "ORCID": "0000-0002-0735-9628",
-        "country": null
+        "country": "SA"
       },
       {
         "author_id": 603851,
@@ -1399,7 +1399,7 @@
         "family_name": "Khan",
         "full_name": "Arif Khan",
         "ORCID": "0000-0002-4528-2668",
-        "country": null
+        "country": "SA"
       },
       {
         "author_id": 603854,
@@ -1596,7 +1596,7 @@
         "family_name": "Ocampo-Pineda",
         "full_name": "Mario Ocampo-Pineda",
         "ORCID": "0000-0003-2239-7355",
-        "country": null
+        "country": "CH"
       },
       {
         "author_id": 405492,
@@ -1604,7 +1604,7 @@
         "family_name": "Barakovic",
         "full_name": "Muhamed Barakovic",
         "ORCID": "0000-0001-8557-9223",
-        "country": null
+        "country": "CH"
       },
       {
         "author_id": 381488,
@@ -1612,7 +1612,7 @@
         "family_name": "Noteboom",
         "full_name": "Samantha Noteboom",
         "ORCID": "0000-0003-4796-8636",
-        "country": null
+        "country": "NL"
       },
       {
         "author_id": 381486,
@@ -1620,7 +1620,7 @@
         "family_name": "Krijnen",
         "full_name": "Eva A Krijnen",
         "ORCID": "0000-0002-3628-4127",
-        "country": null
+        "country": "NL"
       },
       {
         "author_id": 405495,
@@ -1636,7 +1636,7 @@
         "family_name": "Wenger",
         "full_name": "Antonia Wenger",
         "ORCID": "0000-0002-1217-2657",
-        "country": null
+        "country": "CH"
       },
       {
         "author_id": 414032,
@@ -1652,7 +1652,7 @@
         "family_name": "Habets",
         "full_name": "Philippe C. Habets",
         "ORCID": "0000-0001-5831-9020",
-        "country": null
+        "country": "NL"
       },
       {
         "author_id": 379958,
@@ -1660,7 +1660,7 @@
         "family_name": "Uitdehaag",
         "full_name": "Bernard Uitdehaag",
         "ORCID": "0000-0002-9226-7364",
-        "country": null
+        "country": "NL"
       },
       {
         "author_id": 381489,
@@ -1676,7 +1676,7 @@
         "family_name": "Barkhof",
         "full_name": "Frederik Barkhof",
         "ORCID": "0000-0003-3543-3706",
-        "country": null
+        "country": "NL"
       },
       {
         "author_id": 379957,
@@ -1827,7 +1827,7 @@
         "family_name": "Varley",
         "full_name": "James Varley",
         "ORCID": "0009-0009-8338-8859",
-        "country": null
+        "country": "GB"
       },
       {
         "author_id": 522818,
@@ -1835,7 +1835,7 @@
         "family_name": "Hargovan",
         "full_name": "Milan Hargovan",
         "ORCID": null,
-        "country": null
+        "country": "GB"
       },
       {
         "author_id": 280100,
@@ -1843,7 +1843,7 @@
         "family_name": "Scott",
         "full_name": "Gregory Scott",
         "ORCID": null,
-        "country": null
+        "country": "GB"
       }
     ],
     "discovery_date": "2026-11-27T06:26:05.884433Z",
@@ -1968,7 +1968,7 @@
         "family_name": "Shafi",
         "full_name": "Tawqeer Shafi",
         "ORCID": "0009-0005-8773-3745",
-        "country": null
+        "country": "IN"
       },
       {
         "author_id": 603131,
@@ -1984,7 +1984,7 @@
         "family_name": "Dhiman",
         "full_name": "Isha Dhiman",
         "ORCID": "0009-0006-8322-9848",
-        "country": null
+        "country": "IN"
       },
       {
         "author_id": 603133,
@@ -2008,7 +2008,7 @@
         "family_name": "Mujtaba",
         "full_name": "Md Ali Mujtaba",
         "ORCID": "0000-0002-6372-890X",
-        "country": null
+        "country": "SA"
       },
       {
         "author_id": 603135,
@@ -2016,7 +2016,7 @@
         "family_name": "Kapil",
         "full_name": "Manas Kapil",
         "ORCID": "0009-0006-9890-8253",
-        "country": null
+        "country": "IN"
       }
     ],
     "discovery_date": "2026-11-25T12:26:20.941165Z",
@@ -2221,7 +2221,7 @@
         "family_name": "Ospondpant",
         "full_name": "Dusadee Ospondpant",
         "ORCID": "0000-0002-1545-2101",
-        "country": null
+        "country": "CA"
       },
       {
         "author_id": 611563,
@@ -2229,7 +2229,7 @@
         "family_name": "Zhang",
         "full_name": "Na Zhang",
         "ORCID": "0000-0001-7850-280X",
-        "country": null
+        "country": "CA"
       },
       {
         "author_id": 611564,
@@ -2237,7 +2237,7 @@
         "family_name": "Siddiqi",
         "full_name": "Umama Z Siddiqi",
         "ORCID": "0000-0002-7556-3209",
-        "country": null
+        "country": "CA"
       },
       {
         "author_id": 499299,
@@ -2253,7 +2253,7 @@
         "family_name": "Miranzadeh Mahabadi",
         "full_name": "Hajar Miranzadeh Mahabadi",
         "ORCID": null,
-        "country": null
+        "country": "CA"
       },
       {
         "author_id": 611565,
@@ -2261,7 +2261,7 @@
         "family_name": "Cohen",
         "full_name": "Eric A Cohen",
         "ORCID": "0000-0003-1269-3791",
-        "country": null
+        "country": "CA"
       },
       {
         "author_id": 388243,
@@ -2269,7 +2269,7 @@
         "family_name": "Nathoo",
         "full_name": "Nabeela Nathoo",
         "ORCID": "0000-0001-6446-1146",
-        "country": null
+        "country": "CA"
       },
       {
         "author_id": 611566,
@@ -2277,7 +2277,7 @@
         "family_name": "Dumont",
         "full_name": "Pam Dumont",
         "ORCID": null,
-        "country": null
+        "country": "CA"
       },
       {
         "author_id": 397954,
@@ -2293,7 +2293,7 @@
         "family_name": "Smyth",
         "full_name": "Penelope Smyth",
         "ORCID": "0000-0003-1174-4577",
-        "country": null
+        "country": "CA"
       },
       {
         "author_id": 611567,
@@ -2301,7 +2301,7 @@
         "family_name": "Kong",
         "full_name": "Linglong Kong",
         "ORCID": "0000-0003-3011-9216",
-        "country": null
+        "country": "CA"
       },
       {
         "author_id": 207679,
@@ -2309,7 +2309,7 @@
         "family_name": "Camara-Lemarroy",
         "full_name": "Carlos Camara-Lemarroy",
         "ORCID": "0000-0003-0676-6675",
-        "country": null
+        "country": "CA"
       },
       {
         "author_id": 409380,
@@ -2317,7 +2317,7 @@
         "family_name": "Power",
         "full_name": "Christopher Power",
         "ORCID": "0000-0002-5131-9711",
-        "country": null
+        "country": "CA"
       }
     ],
     "discovery_date": "2026-12-12T12:29:39.922411Z",
@@ -2405,7 +2405,7 @@
         "family_name": "Agazzi",
         "full_name": "Giorgio Maria Agazzi",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 600691,
@@ -2413,7 +2413,7 @@
         "family_name": "Diena",
         "full_name": "Alberto Diena",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 381048,
@@ -2429,7 +2429,7 @@
         "family_name": "Falini",
         "full_name": "Andrea Falini",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 600692,
@@ -2437,7 +2437,7 @@
         "family_name": "Anzalone",
         "full_name": "Nicoletta Anzalone",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       }
     ],
     "discovery_date": "2026-11-20T12:25:34.840187Z",
@@ -2542,7 +2542,7 @@
         "family_name": "Ay",
         "full_name": "Bilal Ay",
         "ORCID": null,
-        "country": null
+        "country": "TR"
       },
       {
         "author_id": 598078,
@@ -2550,7 +2550,7 @@
         "family_name": "Demir",
         "full_name": "Caner Feyzi Demir",
         "ORCID": "0000-0002-2861-2418",
-        "country": null
+        "country": "TR"
       },
       {
         "author_id": 286880,
@@ -2582,7 +2582,7 @@
         "family_name": "Tuncer",
         "full_name": "Turker Tuncer",
         "ORCID": "0000-0002-5126-6445",
-        "country": null
+        "country": "TR"
       },
       {
         "author_id": 400968,
@@ -2590,7 +2590,7 @@
         "family_name": "Dogan",
         "full_name": "Sengul Dogan",
         "ORCID": "0000-0001-9677-5684",
-        "country": null
+        "country": "TR"
       }
     ],
     "discovery_date": "2026-11-26T12:32:41.881499Z",
@@ -2659,7 +2659,7 @@
         "family_name": "Ciplak",
         "full_name": "Sibel Ciplak",
         "ORCID": null,
-        "country": null
+        "country": "TR"
       },
       {
         "author_id": 604170,
@@ -2675,7 +2675,7 @@
         "family_name": "Bingol",
         "full_name": "Harun Bingol",
         "ORCID": null,
-        "country": null
+        "country": "TR"
       },
       {
         "author_id": 604172,
@@ -2683,7 +2683,7 @@
         "family_name": "Yildirim",
         "full_name": "Muhammed Yildirim",
         "ORCID": "0000-0003-1866-4721",
-        "country": null
+        "country": "TR"
       }
     ],
     "discovery_date": "2026-11-26T12:32:47.308654Z",
@@ -2747,7 +2747,7 @@
         "family_name": "Mastilovic",
         "full_name": "Milica Mastilovic",
         "ORCID": "0009-0005-7771-6167",
-        "country": null
+        "country": "FR"
       },
       {
         "author_id": 604173,
@@ -2755,7 +2755,7 @@
         "family_name": "Tomlinson",
         "full_name": "Artur Tomlinson",
         "ORCID": "0009-0002-6288-1942",
-        "country": null
+        "country": "FR"
       },
       {
         "author_id": 604174,
@@ -2763,7 +2763,7 @@
         "family_name": "Traore",
         "full_name": "Wend-Yam Mohamed Traore",
         "ORCID": "0000-0003-1968-3123",
-        "country": null
+        "country": "FR"
       },
       {
         "author_id": 604175,
@@ -2771,7 +2771,7 @@
         "family_name": "Alkatheeri",
         "full_name": "Marwa Alkatheeri",
         "ORCID": "0009-0004-0861-1313",
-        "country": null
+        "country": "FR"
       },
       {
         "author_id": 604176,
@@ -2779,7 +2779,7 @@
         "family_name": "Romčević",
         "full_name": "Igor Romčević",
         "ORCID": "0009-0001-3303-486X",
-        "country": null
+        "country": "RS"
       },
       {
         "author_id": 604177,
@@ -2803,7 +2803,7 @@
         "family_name": "Blanchere",
         "full_name": "Marie Blanchere",
         "ORCID": "0009-0002-4246-9547",
-        "country": null
+        "country": "FR"
       },
       {
         "author_id": 430059,
@@ -2811,7 +2811,7 @@
         "family_name": "Heinzlef",
         "full_name": "Olivier Heinzlef",
         "ORCID": "0000-0002-4634-8542",
-        "country": null
+        "country": "FR"
       },
       {
         "author_id": 491740,
@@ -2819,7 +2819,7 @@
         "family_name": "Edjlali",
         "full_name": "Myriam Edjlali",
         "ORCID": "0000-0002-4239-0831",
-        "country": null
+        "country": "FR"
       }
     ],
     "discovery_date": "2026-11-26T12:32:49.937109Z",
@@ -2906,7 +2906,7 @@
         "family_name": "Karasekreter",
         "full_name": "Naim Karasekreter",
         "ORCID": "0000-0003-2892-6430",
-        "country": null
+        "country": "TR"
       },
       {
         "author_id": 598083,
@@ -2930,7 +2930,7 @@
         "family_name": "Guler",
         "full_name": "Hasan Guler",
         "ORCID": "0000-0002-9917-3619",
-        "country": null
+        "country": "TR"
       }
     ],
     "discovery_date": "2026-11-14T12:26:33.988697Z",
@@ -3062,7 +3062,7 @@
         "family_name": "Singaravel",
         "full_name": "V. Singaravel",
         "ORCID": null,
-        "country": null
+        "country": "IN"
       }
     ],
     "discovery_date": "2026-11-13T18:26:29.734463Z",
@@ -3182,7 +3182,7 @@
         "family_name": "Wahab Sait",
         "full_name": "Abdul Rahaman Wahab Sait",
         "ORCID": null,
-        "country": null
+        "country": "SA"
       },
       {
         "author_id": 597809,
@@ -3190,7 +3190,7 @@
         "family_name": "Alkhurayyif",
         "full_name": "Yazeed Alkhurayyif",
         "ORCID": null,
-        "country": null
+        "country": "SA"
       }
     ],
     "discovery_date": "2026-11-13T18:26:04.934177Z",
@@ -3321,7 +3321,7 @@
         "family_name": "Duc Kien",
         "full_name": "Nguyen Duc Kien",
         "ORCID": null,
-        "country": null
+        "country": "VN"
       },
       {
         "author_id": 597002,
@@ -3329,7 +3329,7 @@
         "family_name": "Thai Ninh",
         "full_name": "Dam Thai Ninh",
         "ORCID": null,
-        "country": null
+        "country": "VN"
       },
       {
         "author_id": 597003,
@@ -3345,7 +3345,7 @@
         "family_name": "Hiep Dinh",
         "full_name": "Tran Hiep Dinh",
         "ORCID": null,
-        "country": null
+        "country": "VN"
       },
       {
         "author_id": 317884,
@@ -3353,7 +3353,7 @@
         "family_name": "Vaneckova",
         "full_name": "Manuela Vaneckova",
         "ORCID": "0000-0002-8784-7997",
-        "country": null
+        "country": "CZ"
       },
       {
         "author_id": 220348,
@@ -3361,7 +3361,7 @@
         "family_name": "Uher",
         "full_name": "Tomas Uher",
         "ORCID": "0000-0002-3241-4713",
-        "country": null
+        "country": "CZ"
       },
       {
         "author_id": 388790,
@@ -3377,7 +3377,7 @@
         "family_name": "Quoc Long",
         "full_name": "Tran Quoc Long",
         "ORCID": null,
-        "country": null
+        "country": "VN"
       },
       {
         "author_id": 597007,
@@ -3385,7 +3385,7 @@
         "family_name": "Linh Trung",
         "full_name": "Nguyen Linh Trung",
         "ORCID": null,
-        "country": null
+        "country": "VN"
       },
       {
         "author_id": 388802,
@@ -3393,7 +3393,7 @@
         "family_name": "Nagels",
         "full_name": "Guy Nagels",
         "ORCID": "0000-0002-2597-0383",
-        "country": null
+        "country": "BE"
       },
       {
         "author_id": 388801,
@@ -3401,7 +3401,7 @@
         "family_name": "Van Schependom",
         "full_name": "Jeroen Van Schependom",
         "ORCID": "0000-0003-1200-5872",
-        "country": null
+        "country": "BE"
       }
     ],
     "discovery_date": "2026-11-12T12:25:22.830348Z",
@@ -3642,7 +3642,7 @@
         "family_name": "Mohammed",
         "full_name": "Shlair Ibrahim Mohammed",
         "ORCID": "0009-0000-3065-015X",
-        "country": null
+        "country": "IQ"
       },
       {
         "author_id": 596817,
@@ -3666,7 +3666,7 @@
         "family_name": "Mohammed",
         "full_name": "Esraa Abdulkareem Mohammed",
         "ORCID": "0000-0002-8425-6040",
-        "country": null
+        "country": "IQ"
       },
       {
         "author_id": 596820,
@@ -3674,7 +3674,7 @@
         "family_name": "Ibrahim",
         "full_name": "Razaw Omar Ibrahim",
         "ORCID": "0000-0001-6017-502X",
-        "country": null
+        "country": "IQ"
       }
     ],
     "discovery_date": "2026-11-11T18:25:55.437486Z",
@@ -3817,7 +3817,7 @@
         "family_name": "Yu",
         "full_name": "Xinyi Yu",
         "ORCID": "0000-0003-3118-4407",
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 596155,
@@ -3825,7 +3825,7 @@
         "family_name": "He",
         "full_name": "Junrong He",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 432118,
@@ -3833,7 +3833,7 @@
         "family_name": "Liu",
         "full_name": "Mei Liu",
         "ORCID": "0000-0003-1168-6119",
-        "country": null
+        "country": "CN"
       }
     ],
     "discovery_date": "2026-11-10T06:26:11.630487Z",
@@ -3965,7 +3965,7 @@
         "family_name": "Zarei Ghobadi",
         "full_name": "Mohadeseh Zarei Ghobadi",
         "ORCID": "0000-0003-2614-6086",
-        "country": null
+        "country": "IR"
       },
       {
         "author_id": 482912,
@@ -3973,7 +3973,7 @@
         "family_name": "Afsaneh",
         "full_name": "Elaheh Afsaneh",
         "ORCID": "0000-0002-3749-7255",
-        "country": null
+        "country": "IR"
       },
       {
         "author_id": 326949,
@@ -3981,7 +3981,7 @@
         "family_name": "Mozhgani",
         "full_name": "Sayed-Hamidreza Mozhgani",
         "ORCID": "0000-0003-4570-2252",
-        "country": null
+        "country": "IR"
       }
     ],
     "discovery_date": "2026-11-08T06:25:55.969625Z",
@@ -4178,7 +4178,7 @@
         "family_name": "Rana",
         "full_name": "Rekha Rana",
         "ORCID": null,
-        "country": null
+        "country": "IN"
       },
       {
         "author_id": 595631,
@@ -4186,7 +4186,7 @@
         "family_name": "Thakur",
         "full_name": "Mohita Thakur",
         "ORCID": null,
-        "country": null
+        "country": "IN"
       },
       {
         "author_id": 595632,
@@ -4194,7 +4194,7 @@
         "family_name": "Sharma",
         "full_name": "Aanchal Sharma",
         "ORCID": null,
-        "country": null
+        "country": "IN"
       },
       {
         "author_id": 595633,
@@ -4202,7 +4202,7 @@
         "family_name": "Pannu",
         "full_name": "Shivani Pannu",
         "ORCID": null,
-        "country": null
+        "country": "IN"
       },
       {
         "author_id": 516076,
@@ -4210,7 +4210,7 @@
         "family_name": "Sharma",
         "full_name": "Shivani Sharma",
         "ORCID": null,
-        "country": null
+        "country": "IN"
       },
       {
         "author_id": 595634,
@@ -4218,7 +4218,7 @@
         "family_name": "Naman",
         "full_name": "Subh Naman",
         "ORCID": null,
-        "country": null
+        "country": "IN"
       },
       {
         "author_id": 595635,
@@ -4250,7 +4250,7 @@
         "family_name": "Kumar",
         "full_name": "Sunny Kumar",
         "ORCID": null,
-        "country": null
+        "country": "US"
       }
     ],
     "discovery_date": "2026-11-08T06:27:21.713495Z",
@@ -4332,7 +4332,7 @@
         "family_name": "Zahran",
         "full_name": "Anwar Zahran",
         "ORCID": "0009-0001-7767-6573",
-        "country": null
+        "country": "PS"
       },
       {
         "author_id": 511091,
@@ -4340,7 +4340,7 @@
         "family_name": "Fuqha",
         "full_name": "Raya Fuqha",
         "ORCID": "0009-0006-5613-6400",
-        "country": null
+        "country": "PS"
       },
       {
         "author_id": 595043,
@@ -4348,7 +4348,7 @@
         "family_name": "Milhem",
         "full_name": "Aya Milhem",
         "ORCID": null,
-        "country": null
+        "country": "PS"
       },
       {
         "author_id": 511086,
@@ -4356,7 +4356,7 @@
         "family_name": "Hajjeh",
         "full_name": "Orabi Hajjeh",
         "ORCID": null,
-        "country": null
+        "country": "PS"
       },
       {
         "author_id": 595044,
@@ -4364,7 +4364,7 @@
         "family_name": "Salameh",
         "full_name": "Hossam Salameh",
         "ORCID": null,
-        "country": null
+        "country": "PS"
       },
       {
         "author_id": 511087,
@@ -4372,7 +4372,7 @@
         "family_name": "AbuBaha",
         "full_name": "Mohammed AbuBaha",
         "ORCID": "0009-0000-0873-8374",
-        "country": null
+        "country": "PS"
       },
       {
         "author_id": 511088,
@@ -4380,7 +4380,7 @@
         "family_name": "Shehadeh",
         "full_name": "Waseem Shehadeh",
         "ORCID": null,
-        "country": null
+        "country": "PS"
       },
       {
         "author_id": 595045,
@@ -4388,7 +4388,7 @@
         "family_name": "Jallad",
         "full_name": "Hammam Jallad",
         "ORCID": null,
-        "country": null
+        "country": "PS"
       },
       {
         "author_id": 511085,
@@ -4404,7 +4404,7 @@
         "family_name": "Snoubar",
         "full_name": "Issa Snoubar",
         "ORCID": null,
-        "country": null
+        "country": "PS"
       },
       {
         "author_id": 511084,
@@ -4420,7 +4420,7 @@
         "family_name": "AbuBaha",
         "full_name": "Bara AbuBaha",
         "ORCID": null,
-        "country": null
+        "country": "PS"
       },
       {
         "author_id": 511089,
@@ -4428,7 +4428,7 @@
         "family_name": "Awashra",
         "full_name": "Ameer Awashra",
         "ORCID": "0009-0002-5122-8200",
-        "country": null
+        "country": "PS"
       },
       {
         "author_id": 595047,
@@ -4436,7 +4436,7 @@
         "family_name": "Eid",
         "full_name": "Aseel Eid",
         "ORCID": null,
-        "country": null
+        "country": "PS"
       },
       {
         "author_id": 567029,
@@ -4444,7 +4444,7 @@
         "family_name": "Mohammad",
         "full_name": "Ahmad Mohammad",
         "ORCID": null,
-        "country": null
+        "country": "CA"
       },
       {
         "author_id": 595048,
@@ -4452,7 +4452,7 @@
         "family_name": "Awwad",
         "full_name": "Ahmad R. Awwad",
         "ORCID": null,
-        "country": null
+        "country": "US"
       }
     ],
     "discovery_date": "2026-11-06T18:25:40.298570Z",
@@ -4627,7 +4627,7 @@
         "family_name": "Remli",
         "full_name": "Rabani Remli",
         "ORCID": "0000-0003-3988-7609",
-        "country": null
+        "country": "MY"
       },
       {
         "author_id": 604188,
@@ -4635,7 +4635,7 @@
         "family_name": "Mohd Mustapha",
         "full_name": "Aida-Widure Mustapha Mohd Mustapha",
         "ORCID": "0000-0001-7177-8344",
-        "country": null
+        "country": "MY"
       },
       {
         "author_id": 604189,
@@ -4643,7 +4643,7 @@
         "family_name": "Yusoff",
         "full_name": "Mohd Zuki Yusoff",
         "ORCID": "0000-0001-9306-6655",
-        "country": null
+        "country": "MY"
       },
       {
         "author_id": 604190,
@@ -4731,7 +4731,7 @@
         "family_name": "Kolahdouzan",
         "full_name": "Farzaneh Kolahdouzan",
         "ORCID": null,
-        "country": null
+        "country": "IR"
       },
       {
         "author_id": 594353,
@@ -4739,7 +4739,7 @@
         "family_name": "Sajadieh",
         "full_name": "Sayed Mahdi Sajadieh",
         "ORCID": null,
-        "country": null
+        "country": "IR"
       },
       {
         "author_id": 350024,
@@ -4747,7 +4747,7 @@
         "family_name": "Kafieh",
         "full_name": "Raheleh Kafieh",
         "ORCID": "0000-0003-0087-9476",
-        "country": null
+        "country": "GB"
       },
       {
         "author_id": 594087,
@@ -4755,7 +4755,7 @@
         "family_name": "Adibi",
         "full_name": "Iman Adibi",
         "ORCID": "0009-0005-6746-4824",
-        "country": null
+        "country": "IR"
       },
       {
         "author_id": 207261,
@@ -4763,7 +4763,7 @@
         "family_name": "Ramezani",
         "full_name": "Neda Ramezani",
         "ORCID": "0000-0003-1629-6718",
-        "country": null
+        "country": "IR"
       },
       {
         "author_id": 594354,
@@ -4771,7 +4771,7 @@
         "family_name": "Farnia",
         "full_name": "Fariba Farnia",
         "ORCID": null,
-        "country": null
+        "country": "IR"
       }
     ],
     "discovery_date": "2026-11-05T18:25:48.267617Z",
@@ -4888,7 +4888,7 @@
         "family_name": "Santiago",
         "full_name": "Livia Ramos Santiago",
         "ORCID": "0000-0002-9288-2519",
-        "country": null
+        "country": "BR"
       },
       {
         "author_id": 594222,
@@ -4904,7 +4904,7 @@
         "family_name": "Hasbahr",
         "full_name": "Vitória Stephani Hasbahr",
         "ORCID": "0000-0002-3230-8689",
-        "country": null
+        "country": "BR"
       },
       {
         "author_id": 594224,
@@ -4912,7 +4912,7 @@
         "family_name": "Timoteo",
         "full_name": "Lázaro Mateus Megre Timoteo",
         "ORCID": null,
-        "country": null
+        "country": "BR"
       },
       {
         "author_id": 594225,
@@ -4920,7 +4920,7 @@
         "family_name": "Tamayo",
         "full_name": "Edgar Alejandro Pinos Tamayo",
         "ORCID": null,
-        "country": null
+        "country": "BR"
       },
       {
         "author_id": 594226,
@@ -4928,7 +4928,7 @@
         "family_name": "Hadad",
         "full_name": "Hizana Ricci Gontijo Hadad",
         "ORCID": null,
-        "country": null
+        "country": "BR"
       },
       {
         "author_id": 594227,
@@ -4936,7 +4936,7 @@
         "family_name": "Muniz",
         "full_name": "Luciana Vieira Muniz",
         "ORCID": null,
-        "country": null
+        "country": "BR"
       },
       {
         "author_id": 594228,
@@ -4944,7 +4944,7 @@
         "family_name": "Pereira",
         "full_name": "Luciana Xavier Pereira",
         "ORCID": null,
-        "country": null
+        "country": "BR"
       },
       {
         "author_id": 594229,
@@ -4952,7 +4952,7 @@
         "family_name": "Halim",
         "full_name": "Princella Halim",
         "ORCID": "0009-0004-5377-2052",
-        "country": null
+        "country": "ID"
       },
       {
         "author_id": 540862,
@@ -4968,7 +4968,7 @@
         "family_name": "Syahputra",
         "full_name": "Rony Abdi Syahputra",
         "ORCID": null,
-        "country": null
+        "country": "ID"
       },
       {
         "author_id": 594231,
@@ -5136,7 +5136,7 @@
         "family_name": "Toscano-Flores",
         "full_name": "Edgar A. Toscano-Flores",
         "ORCID": null,
-        "country": null
+        "country": "MX"
       },
       {
         "author_id": 174602,
@@ -5144,7 +5144,7 @@
         "family_name": "Mireles-Ramírez",
         "full_name": "Mario Alberto Mireles-Ramírez",
         "ORCID": "0000-0002-8321-7883",
-        "country": null
+        "country": "MX"
       },
       {
         "author_id": 263629,
@@ -5152,7 +5152,7 @@
         "family_name": "Guerrero-García",
         "full_name": "José de Jesús Guerrero-García",
         "ORCID": null,
-        "country": null
+        "country": "MX"
       },
       {
         "author_id": 480152,
@@ -5322,7 +5322,7 @@
         "family_name": "Maiese",
         "full_name": "Kenneth Maiese",
         "ORCID": "0000-0002-5049-9116",
-        "country": null
+        "country": "US"
       }
     ],
     "discovery_date": "2026-11-26T12:32:52.954047Z",
@@ -5406,7 +5406,7 @@
         "family_name": "Fockaert",
         "full_name": "Niels Fockaert",
         "ORCID": null,
-        "country": null
+        "country": "BE"
       },
       {
         "author_id": 593200,
@@ -5414,7 +5414,7 @@
         "family_name": "Glibert",
         "full_name": "Nele Glibert",
         "ORCID": null,
-        "country": null
+        "country": "BE"
       },
       {
         "author_id": 578793,
@@ -5422,7 +5422,7 @@
         "family_name": "Elands",
         "full_name": "Sophie Elands",
         "ORCID": "0000-0002-2082-4424",
-        "country": null
+        "country": "BE"
       },
       {
         "author_id": 593201,
@@ -5438,7 +5438,7 @@
         "family_name": "Etxeberria Izal",
         "full_name": "Ana Etxeberria Izal",
         "ORCID": null,
-        "country": null
+        "country": "BE"
       },
       {
         "author_id": 462614,
@@ -5454,7 +5454,7 @@
         "family_name": "Lefort",
         "full_name": "Charlotte Lefort",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 593203,
@@ -5486,7 +5486,7 @@
         "family_name": "Sima",
         "full_name": "Diana M Sima",
         "ORCID": "0000-0002-0118-2905",
-        "country": null
+        "country": "BE"
       },
       {
         "author_id": 388797,
@@ -5494,7 +5494,7 @@
         "family_name": "D'hooghe",
         "full_name": "Marie B. D'hooghe",
         "ORCID": "0000-0002-0917-4176",
-        "country": null
+        "country": "BE"
       }
     ],
     "discovery_date": "2026-11-02T12:26:07.321280Z",
@@ -5771,7 +5771,7 @@
         "family_name": "Uysal",
         "full_name": "Selahattin Alperen Uysal",
         "ORCID": "0000-0003-3777-6411",
-        "country": null
+        "country": "TR"
       }
     ],
     "discovery_date": "2026-10-31T06:25:24.652316Z",
@@ -5931,7 +5931,7 @@
         "family_name": "Moscato",
         "full_name": "Serena Moscato",
         "ORCID": "0000-0002-0538-650X",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 571562,
@@ -5939,7 +5939,7 @@
         "family_name": "Orlandi",
         "full_name": "Silvia Orlandi",
         "ORCID": "0000-0001-9201-9398",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 571557,
@@ -5955,7 +5955,7 @@
         "family_name": "Lullini",
         "full_name": "Giada Lullini",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 391747,
@@ -5963,7 +5963,7 @@
         "family_name": "Sabattini",
         "full_name": "Loredana Sabattini",
         "ORCID": "0000-0002-6196-6672",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 305085,
@@ -5971,7 +5971,7 @@
         "family_name": "La Porta",
         "full_name": "Fabio La Porta",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 397256,
@@ -6097,7 +6097,7 @@
         "family_name": "Elmers",
         "full_name": "Julia Elmers",
         "ORCID": null,
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 591701,
@@ -6105,7 +6105,7 @@
         "family_name": "Mückschel",
         "full_name": "Moritz Mückschel",
         "ORCID": "0000-0002-9069-7803",
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 388525,
@@ -6113,7 +6113,7 @@
         "family_name": "Ziemssen",
         "full_name": "Tjalf Ziemssen",
         "ORCID": "0000-0001-8799-8202",
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 591702,
@@ -6247,7 +6247,7 @@
         "family_name": "Serrano Olmedo",
         "full_name": "Jose Javier Serrano Olmedo",
         "ORCID": "0000-0002-8544-8933",
-        "country": null
+        "country": "ES"
       },
       {
         "author_id": 397246,
@@ -6263,7 +6263,7 @@
         "family_name": "Belachew",
         "full_name": "Shibeshih Belachew",
         "ORCID": "0000-0003-3976-1950",
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 388228,
@@ -6436,7 +6436,7 @@
         "family_name": "Mladenov",
         "full_name": "Petar Mladenov",
         "ORCID": "0009-0002-5178-5234",
-        "country": null
+        "country": "CH"
       },
       {
         "author_id": 590395,
@@ -6444,7 +6444,7 @@
         "family_name": "Kellner-Weldon",
         "full_name": "Frauke Kellner-Weldon",
         "ORCID": "0000-0002-6019-0147",
-        "country": null
+        "country": "CH"
       },
       {
         "author_id": 590396,
@@ -6452,7 +6452,7 @@
         "family_name": "Illi",
         "full_name": "Christoph Johann Illi",
         "ORCID": null,
-        "country": null
+        "country": "CH"
       },
       {
         "author_id": 590397,
@@ -6460,7 +6460,7 @@
         "family_name": "Birbaumer",
         "full_name": "Mirko Birbaumer",
         "ORCID": null,
-        "country": null
+        "country": "CH"
       }
     ],
     "discovery_date": "2026-10-27T00:26:14.149790Z",
@@ -6591,7 +6591,7 @@
         "family_name": "Brichetto",
         "full_name": "Giampaolo Brichetto",
         "ORCID": "0000-0003-2026-3572",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 466435,
@@ -6599,7 +6599,7 @@
         "family_name": "Donkers",
         "full_name": "Sarah J. Donkers",
         "ORCID": "0009-0009-6973-0961",
-        "country": null
+        "country": "CA"
       },
       {
         "author_id": 165344,
@@ -6607,7 +6607,7 @@
         "family_name": "Ford",
         "full_name": "Helen L Ford",
         "ORCID": "0000-0002-4156-5046",
-        "country": null
+        "country": "GB"
       }
     ],
     "discovery_date": "2026-10-26T18:26:06.987324Z",
@@ -6958,7 +6958,7 @@
         "family_name": "Petrova",
         "full_name": "Anna Petrova",
         "ORCID": null,
-        "country": null
+        "country": "AT"
       },
       {
         "author_id": 590384,
@@ -6974,7 +6974,7 @@
         "family_name": "Berger",
         "full_name": "Marc Berger",
         "ORCID": "0009-0002-5056-6339",
-        "country": null
+        "country": "AT"
       },
       {
         "author_id": 590386,
@@ -6982,7 +6982,7 @@
         "family_name": "Kravutske",
         "full_name": "Yanniklas Kravutske",
         "ORCID": "0009-0008-4580-2433",
-        "country": null
+        "country": "AT"
       },
       {
         "author_id": 583783,
@@ -6990,7 +6990,7 @@
         "family_name": "Leinkauf",
         "full_name": "Joel Leinkauf",
         "ORCID": "0000-0002-5237-4480",
-        "country": null
+        "country": "AT"
       },
       {
         "author_id": 590387,
@@ -6998,7 +6998,7 @@
         "family_name": "Rumbak",
         "full_name": "Rebeka Rumbak",
         "ORCID": null,
-        "country": null
+        "country": "AT"
       },
       {
         "author_id": 408635,
@@ -7006,7 +7006,7 @@
         "family_name": "Haider",
         "full_name": "Lukas Haider",
         "ORCID": "0000-0002-1556-1770",
-        "country": null
+        "country": "AT"
       },
       {
         "author_id": 155399,
@@ -7038,7 +7038,7 @@
         "family_name": "Grabner",
         "full_name": "Günther Grabner",
         "ORCID": "0000-0001-8330-8446",
-        "country": null
+        "country": "AT"
       },
       {
         "author_id": 382964,
@@ -7054,7 +7054,7 @@
         "family_name": "Berger",
         "full_name": "Thomas Berger",
         "ORCID": "0000-0001-5626-1144",
-        "country": null
+        "country": "AT"
       },
       {
         "author_id": 384059,
@@ -7062,7 +7062,7 @@
         "family_name": "Rommer",
         "full_name": "Paulus Rommer",
         "ORCID": "0000-0001-5209-6647",
-        "country": null
+        "country": "AT"
       },
       {
         "author_id": 383015,
@@ -7070,7 +7070,7 @@
         "family_name": "Dal-Bianco",
         "full_name": "Assunta Dal-Bianco",
         "ORCID": "0000-0002-4284-3335",
-        "country": null
+        "country": "AT"
       },
       {
         "author_id": 163860,
@@ -7078,7 +7078,7 @@
         "family_name": "Motyka",
         "full_name": "Stanislav Motyka",
         "ORCID": "0000-0002-6314-316X",
-        "country": null
+        "country": "AT"
       }
     ],
     "discovery_date": "2026-10-27T00:26:08.133876Z",
@@ -7196,7 +7196,7 @@
         "family_name": "Capobianco",
         "full_name": "Matteo Capobianco",
         "ORCID": "0009-0009-2969-8610",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 390202,
@@ -7204,7 +7204,7 @@
         "family_name": "Zeppieri",
         "full_name": "Marco Zeppieri",
         "ORCID": "0000-0003-0999-5545",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 590366,
@@ -7212,7 +7212,7 @@
         "family_name": "Nicolosi",
         "full_name": "Simonetta Gaia Nicolosi",
         "ORCID": "0009-0009-2073-3758",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 590367,
@@ -7220,7 +7220,7 @@
         "family_name": "Castellino",
         "full_name": "Niccolò Castellino",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 540496,
@@ -7236,7 +7236,7 @@
         "family_name": "Gattazzo",
         "full_name": "Irene Gattazzo",
         "ORCID": "0000-0003-0069-0171",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 390201,
@@ -7244,7 +7244,7 @@
         "family_name": "Gagliano",
         "full_name": "Caterina Gagliano",
         "ORCID": "0000-0001-8424-0068",
-        "country": null
+        "country": "IT"
       }
     ],
     "discovery_date": "2026-10-27T00:25:49.265833Z",
@@ -7358,7 +7358,7 @@
         "family_name": "Elidar",
         "full_name": "Gozde Elidar",
         "ORCID": "0009-0005-9883-3311",
-        "country": null
+        "country": "TR"
       },
       {
         "author_id": 286881,
@@ -7366,7 +7366,7 @@
         "family_name": "Albayrak",
         "full_name": "Sait Albayrak",
         "ORCID": null,
-        "country": null
+        "country": "TR"
       },
       {
         "author_id": 604181,
@@ -7374,7 +7374,7 @@
         "family_name": "Goktas",
         "full_name": "Omer Faruk Goktas",
         "ORCID": "0000-0002-2021-4052",
-        "country": null
+        "country": "TR"
       },
       {
         "author_id": 604168,
@@ -7382,7 +7382,7 @@
         "family_name": "Tuncer",
         "full_name": "Turker Tuncer",
         "ORCID": "0000-0002-5126-6445",
-        "country": null
+        "country": "TR"
       },
       {
         "author_id": 604167,
@@ -7398,7 +7398,7 @@
         "family_name": "Algul",
         "full_name": "Fatma Ebru Algul",
         "ORCID": null,
-        "country": null
+        "country": "TR"
       },
       {
         "author_id": 323111,
@@ -7414,7 +7414,7 @@
         "family_name": "Dogan",
         "full_name": "Sengul Dogan",
         "ORCID": "0000-0001-9677-5684",
-        "country": null
+        "country": "TR"
       }
     ],
     "discovery_date": "2026-11-26T12:32:55.407281Z",
@@ -7495,7 +7495,7 @@
         "family_name": "Malik",
         "full_name": "Ayesha Malik",
         "ORCID": null,
-        "country": null
+        "country": "GB"
       },
       {
         "author_id": 589432,
@@ -7503,7 +7503,7 @@
         "family_name": "Ferdousi",
         "full_name": "Maryam Ferdousi",
         "ORCID": null,
-        "country": null
+        "country": "GB"
       },
       {
         "author_id": 589433,
@@ -7511,7 +7511,7 @@
         "family_name": "Azmi",
         "full_name": "Shazli Azmi",
         "ORCID": null,
-        "country": null
+        "country": "GB"
       },
       {
         "author_id": 197947,
@@ -7519,7 +7519,7 @@
         "family_name": "Malik",
         "full_name": "Rayaz A. Malik",
         "ORCID": "0000-0002-7188-8903",
-        "country": null
+        "country": "QA"
       }
     ],
     "discovery_date": "2026-10-24T11:26:12.326420Z",
@@ -7650,7 +7650,7 @@
         "family_name": "Ong",
         "full_name": "Dylan Ong",
         "ORCID": "0009-0005-2506-6780",
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 405420,
@@ -7658,7 +7658,7 @@
         "family_name": "Piccirillo",
         "full_name": "Christopher Piccirillo",
         "ORCID": null,
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 405421,
@@ -7666,7 +7666,7 @@
         "family_name": "Schwartz",
         "full_name": "Hannah Schwartz",
         "ORCID": null,
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 405422,
@@ -7674,7 +7674,7 @@
         "family_name": "Jaywant",
         "full_name": "Abhishek Jaywant",
         "ORCID": null,
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 387542,
@@ -7690,7 +7690,7 @@
         "family_name": "Jamison",
         "full_name": "Keith Jamison",
         "ORCID": "0000-0001-7139-6661",
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 387544,
@@ -7698,7 +7698,7 @@
         "family_name": "Gauthier",
         "full_name": "Susan A. Gauthier",
         "ORCID": "0000-0002-4015-1781",
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 387543,
@@ -7706,7 +7706,7 @@
         "family_name": "Kuceyeski",
         "full_name": "Amy Kuceyeski",
         "ORCID": "0000-0002-5050-8342",
-        "country": null
+        "country": "US"
       }
     ],
     "discovery_date": "2026-10-23T17:25:30.252740Z",
@@ -7939,7 +7939,7 @@
         "family_name": "White",
         "full_name": "Alexandra J. White",
         "ORCID": "0000-0003-4704-6578",
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 254409,
@@ -7947,7 +7947,7 @@
         "family_name": "Jones",
         "full_name": "Stephen E. Jones",
         "ORCID": null,
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 588571,
@@ -7955,7 +7955,7 @@
         "family_name": "Constantini",
         "full_name": "Jay Constantini",
         "ORCID": null,
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 393799,
@@ -7963,7 +7963,7 @@
         "family_name": "Elliott",
         "full_name": "Colm Elliott",
         "ORCID": "0000-0002-3004-523X",
-        "country": null
+        "country": "CA"
       },
       {
         "author_id": 383273,
@@ -8081,7 +8081,7 @@
         "family_name": "Guadalupi",
         "full_name": "Giulia Guadalupi",
         "ORCID": "0000-0002-0448-276X",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 591020,
@@ -8097,7 +8097,7 @@
         "family_name": "Piras",
         "full_name": "Chiara Piras",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 591022,
@@ -8105,7 +8105,7 @@
         "family_name": "Pisano",
         "full_name": "Giada Pisano",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 591023,
@@ -8113,7 +8113,7 @@
         "family_name": "Lai",
         "full_name": "Greca Lai",
         "ORCID": "0009-0002-6908-3433",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 591024,
@@ -8121,7 +8121,7 @@
         "family_name": "Castagnola",
         "full_name": "Massimo Castagnola",
         "ORCID": "0000-0002-0959-7259",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 591025,
@@ -8129,7 +8129,7 @@
         "family_name": "Messana",
         "full_name": "Irene Messana",
         "ORCID": "0000-0002-1436-6105",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 591026,
@@ -8137,7 +8137,7 @@
         "family_name": "Diaz",
         "full_name": "Giacomo Diaz",
         "ORCID": "0000-0003-1214-2383",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 591027,
@@ -8145,7 +8145,7 @@
         "family_name": "Cabras",
         "full_name": "Tiziana Cabras",
         "ORCID": "0000-0001-7535-9825",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 591028,
@@ -8153,7 +8153,7 @@
         "family_name": "Olianas",
         "full_name": "Alessandra Olianas",
         "ORCID": "0000-0003-4238-3233",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 391744,
@@ -8161,7 +8161,7 @@
         "family_name": "Cocco",
         "full_name": "Eleonora Cocco",
         "ORCID": "0000-0002-3878-8820",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 591029,
@@ -8169,7 +8169,7 @@
         "family_name": "Manconi",
         "full_name": "Barbara Manconi",
         "ORCID": "0000-0002-2880-9915",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 383747,
@@ -8177,7 +8177,7 @@
         "family_name": "Lorefice",
         "full_name": "Lorena Lorefice",
         "ORCID": "0000-0003-2050-2908",
-        "country": null
+        "country": "IT"
       }
     ],
     "discovery_date": "2026-10-27T18:31:51.849316Z",
@@ -8329,7 +8329,7 @@
         "family_name": "Zhou",
         "full_name": "Xiaoyuan Zhou",
         "ORCID": null,
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 284515,
@@ -8337,7 +8337,7 @@
         "family_name": "Zhang",
         "full_name": "Yixuan Zhang",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 591030,
@@ -8345,7 +8345,7 @@
         "family_name": "Xu",
         "full_name": "Youzhi Xu",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 591031,
@@ -8353,7 +8353,7 @@
         "family_name": "Huo",
         "full_name": "Chunyue Huo",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       }
     ],
     "discovery_date": "2026-10-27T18:31:55.133500Z",
@@ -8432,7 +8432,7 @@
         "family_name": "Altas",
         "full_name": "Bekir Altas",
         "ORCID": null,
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 587001,
@@ -8440,7 +8440,7 @@
         "family_name": "Georgiou",
         "full_name": "Polymnia Georgiou",
         "ORCID": null,
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 155422,
@@ -8448,7 +8448,7 @@
         "family_name": "Onisiforou",
         "full_name": "Anna Onisiforou",
         "ORCID": "0000-0003-3380-7356",
-        "country": null
+        "country": "CY"
       }
     ],
     "discovery_date": "2026-10-18T23:26:50.034148Z",
@@ -8649,7 +8649,7 @@
         "family_name": "Lee",
         "full_name": "Seung Hoon Lee",
         "ORCID": null,
-        "country": null
+        "country": "HK"
       },
       {
         "author_id": 584325,
@@ -8657,7 +8657,7 @@
         "family_name": "Wong",
         "full_name": "Lun Matthew Wong",
         "ORCID": null,
-        "country": null
+        "country": "HK"
       },
       {
         "author_id": 507967,
@@ -8665,7 +8665,7 @@
         "family_name": "So",
         "full_name": "Tiffany Y. So",
         "ORCID": "0000-0001-8268-0721",
-        "country": null
+        "country": "HK"
       }
     ],
     "discovery_date": "2026-10-14T17:26:47.334153Z",
@@ -8829,7 +8829,7 @@
         "family_name": "Iaffaldano",
         "full_name": "P. Iaffaldano",
         "ORCID": "0000-0003-2308-1731",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 584435,
@@ -8845,7 +8845,7 @@
         "family_name": "Lucisano",
         "full_name": "Giuseppe Lucisano",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 176748,
@@ -8861,7 +8861,7 @@
         "family_name": "Guerra",
         "full_name": "Tommaso Guerra",
         "ORCID": "0000-0002-5248-5981",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 380001,
@@ -8869,7 +8869,7 @@
         "family_name": "Rocca",
         "full_name": "Maria A Rocca",
         "ORCID": "0000-0003-2358-4320",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 379175,
@@ -8877,7 +8877,7 @@
         "family_name": "Patti",
         "full_name": "Francesco Patti",
         "ORCID": "0000-0002-6923-0846",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 219806,
@@ -8893,7 +8893,7 @@
         "family_name": "Ferraro",
         "full_name": "Diana Ferraro",
         "ORCID": "0000-0003-4818-3806",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 388961,
@@ -8901,7 +8901,7 @@
         "family_name": "Totaro",
         "full_name": "Rocco Totaro",
         "ORCID": "0000-0001-5852-7743",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 413348,
@@ -8909,7 +8909,7 @@
         "family_name": "Morra",
         "full_name": "Vincenzo Brescia Morra",
         "ORCID": "0000-0003-0462-9618",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 178531,
@@ -8925,7 +8925,7 @@
         "family_name": "Portaccio",
         "full_name": "Emilio Portaccio",
         "ORCID": "0000-0002-9662-1762",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 408521,
@@ -8957,7 +8957,7 @@
         "family_name": "Caputo",
         "full_name": "Francesca Caputo",
         "ORCID": "0000-0002-6734-0523",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 388962,
@@ -8973,7 +8973,7 @@
         "family_name": "Della Porta",
         "full_name": "Matteo G. Della Porta",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 482061,
@@ -8981,7 +8981,7 @@
         "family_name": "Savevski",
         "full_name": "Victor Savevski",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 482062,
@@ -9005,7 +9005,7 @@
         "family_name": "Sauta",
         "full_name": "Elisabetta Sauta",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 380311,
@@ -9021,7 +9021,7 @@
         "family_name": "Filippi",
         "full_name": "Massimo Filippi",
         "ORCID": "0000-0002-5485-0479",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 152739,
@@ -9029,7 +9029,7 @@
         "family_name": "Trojano",
         "full_name": "Maria Trojano",
         "ORCID": "0000-0002-6329-8946",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 244318,
@@ -9037,7 +9037,7 @@
         "family_name": "Battaglia",
         "full_name": "M A Battaglia",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 335502,
@@ -9045,7 +9045,7 @@
         "family_name": "Coniglio",
         "full_name": "Maria Gabriella Coniglio",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       }
     ],
     "discovery_date": "2026-10-14T23:27:32.467773Z",
@@ -9180,7 +9180,7 @@
         "family_name": "Cao",
         "full_name": "Zijian Cao",
         "ORCID": "0009-0003-7847-7351",
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 481260,
@@ -9188,7 +9188,7 @@
         "family_name": "Zheng",
         "full_name": "Pei Zheng",
         "ORCID": "0000-0002-5170-3123",
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 481264,
@@ -9196,7 +9196,7 @@
         "family_name": "Qi",
         "full_name": "Zhihui Qi",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 361297,
@@ -9204,7 +9204,7 @@
         "family_name": "Yao",
         "full_name": "Yang Yao",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 584869,
@@ -9212,7 +9212,7 @@
         "family_name": "Xie",
         "full_name": "Donglin Xie",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 584870,
@@ -9220,7 +9220,7 @@
         "family_name": "He",
         "full_name": "Yazi He",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 438537,
@@ -9228,7 +9228,7 @@
         "family_name": "Zong",
         "full_name": "Shenghua Zong",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 584871,
@@ -9236,7 +9236,7 @@
         "family_name": "Zhang",
         "full_name": "Zongjiu Zhang",
         "ORCID": "0000-0002-8131-4014",
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 402498,
@@ -9496,7 +9496,7 @@
         "family_name": "Lv",
         "full_name": "Minli Lv",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 583110,
@@ -9504,7 +9504,7 @@
         "family_name": "Wei",
         "full_name": "Hongen Wei",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 583111,
@@ -9512,7 +9512,7 @@
         "family_name": "Zhao",
         "full_name": "Jiajia Zhao",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 360750,
@@ -9520,7 +9520,7 @@
         "family_name": "Li",
         "full_name": "Man Li",
         "ORCID": "0000-0003-4041-0437",
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 583112,
@@ -9528,7 +9528,7 @@
         "family_name": "Ma",
         "full_name": "Liansheng Ma",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 583113,
@@ -9536,7 +9536,7 @@
         "family_name": "Gao",
         "full_name": "Huizhong Gao",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       }
     ],
     "discovery_date": "2026-10-10T05:26:53.766033Z",
@@ -9770,7 +9770,7 @@
         "family_name": "Giugliano",
         "full_name": "Salvatore Giugliano",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 582412,
@@ -9778,7 +9778,7 @@
         "family_name": "Sannino",
         "full_name": "Giovanna Sannino",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       }
     ],
     "discovery_date": "2026-10-08T17:27:01.509874Z",
@@ -9906,7 +9906,7 @@
         "family_name": "Mirbagheri",
         "full_name": "Saeedeh Mirbagheri",
         "ORCID": null,
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 587061,
@@ -10027,7 +10027,7 @@
         "family_name": "Turchi",
         "full_name": "Letizia Turchi",
         "ORCID": "0009-0003-1990-7649",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 348023,
@@ -10059,7 +10059,7 @@
         "family_name": "Rodegher",
         "full_name": "Mariaemma Rodegher",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 248950,
@@ -10067,7 +10067,7 @@
         "family_name": "Chiveri",
         "full_name": "Luca Chiveri",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       }
     ],
     "discovery_date": "2026-10-27T18:31:48.825752Z",
@@ -10147,7 +10147,7 @@
         "family_name": "Alves",
         "full_name": "Levy Bueno Alves",
         "ORCID": "0000-0002-0223-8982",
-        "country": null
+        "country": "BR"
       },
       {
         "author_id": 580450,
@@ -10155,7 +10155,7 @@
         "family_name": "Giuliatti",
         "full_name": "Silvana Giuliatti",
         "ORCID": null,
-        "country": null
+        "country": "BR"
       }
     ],
     "discovery_date": "2026-10-02T17:27:08.512901Z",
@@ -10281,7 +10281,7 @@
         "family_name": "Castrillo",
         "full_name": "Bruno Batitucci Castrillo",
         "ORCID": "0009-0006-5081-7045",
-        "country": null
+        "country": "BR"
       },
       {
         "author_id": 392021,
@@ -10289,7 +10289,7 @@
         "family_name": "Santiago",
         "full_name": "Raí dos Santos Santiago",
         "ORCID": "0009-0004-7183-5766",
-        "country": null
+        "country": "BR"
       },
       {
         "author_id": 392023,
@@ -10297,7 +10297,7 @@
         "family_name": "Nascimento",
         "full_name": "Márcia Helena Cassago Nascimento",
         "ORCID": "0000-0001-5252-586X",
-        "country": null
+        "country": "BR"
       },
       {
         "author_id": 392022,
@@ -10305,7 +10305,7 @@
         "family_name": "Araújo",
         "full_name": "Jaya Miranda Carvalho de Araújo",
         "ORCID": "0009-0002-3806-2218",
-        "country": null
+        "country": "BR"
       },
       {
         "author_id": 392028,
@@ -10313,7 +10313,7 @@
         "family_name": "Dias",
         "full_name": "Paula Zago Melo Dias",
         "ORCID": "0000-0002-0770-2385",
-        "country": null
+        "country": "BR"
       },
       {
         "author_id": 580477,
@@ -10337,7 +10337,7 @@
         "family_name": "Barauna",
         "full_name": "Valerio Garrone Barauna",
         "ORCID": "0000-0003-2832-0922",
-        "country": null
+        "country": "BR"
       },
       {
         "author_id": 392032,
@@ -10345,7 +10345,7 @@
         "family_name": "Rodrigues",
         "full_name": "Lívia Carla de Melo Rodrigues",
         "ORCID": "0000-0002-6004-7981",
-        "country": null
+        "country": "BR"
       },
       {
         "author_id": 392030,
@@ -10472,7 +10472,7 @@
         "family_name": "De Rosa",
         "full_name": "Alessandro Pasquale De Rosa",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 295377,
@@ -10480,7 +10480,7 @@
         "family_name": "Assemlal",
         "full_name": "Haz-Edine Assemlal",
         "ORCID": null,
-        "country": null
+        "country": "CA"
       },
       {
         "author_id": 197077,
@@ -10488,7 +10488,7 @@
         "family_name": "Fetco",
         "full_name": "Dumitru Fetco",
         "ORCID": "0000-0003-1335-8274",
-        "country": null
+        "country": "CA"
       },
       {
         "author_id": 523002,
@@ -10496,7 +10496,7 @@
         "family_name": "Araujo",
         "full_name": "David Araujo",
         "ORCID": "0000-0002-1600-6138",
-        "country": null
+        "country": "CA"
       },
       {
         "author_id": 406620,
@@ -10504,7 +10504,7 @@
         "family_name": "Schindler",
         "full_name": "Matthew K. Schindler",
         "ORCID": "0000-0003-0157-5669",
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 416358,
@@ -10512,7 +10512,7 @@
         "family_name": "Beck",
         "full_name": "Erin S Beck",
         "ORCID": "0000-0001-7839-7958",
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 400302,
@@ -10544,7 +10544,7 @@
         "family_name": "Narayanan",
         "full_name": "Sridar Narayanan",
         "ORCID": "0000-0002-6283-150X",
-        "country": null
+        "country": "CA"
       },
       {
         "author_id": 393800,
@@ -10568,7 +10568,7 @@
         "family_name": "Reich",
         "full_name": "Daniel S Reich",
         "ORCID": "0000-0002-2628-4334",
-        "country": null
+        "country": "US"
       }
     ],
     "discovery_date": "2026-10-01T23:27:00.322111Z",
@@ -10727,7 +10727,7 @@
         "family_name": "Xu",
         "full_name": "Haifeng Xu",
         "ORCID": "0000-0003-0165-6709",
-        "country": null
+        "country": "FI"
       },
       {
         "author_id": 579109,
@@ -10735,7 +10735,7 @@
         "family_name": "Venäläinen",
         "full_name": "Mikko S. Venäläinen",
         "ORCID": "0000-0003-1777-4259",
-        "country": null
+        "country": "FI"
       },
       {
         "author_id": 219345,
@@ -10743,7 +10743,7 @@
         "family_name": "Berge",
         "full_name": "Tone Berge",
         "ORCID": "0000-0002-5297-2034",
-        "country": null
+        "country": "NO"
       },
       {
         "author_id": 579110,
@@ -10751,7 +10751,7 @@
         "family_name": "Elo",
         "full_name": "Laura L. Elo",
         "ORCID": null,
-        "country": null
+        "country": "FI"
       }
     ],
     "discovery_date": "2026-09-30T05:27:18.102163Z",
@@ -10939,7 +10939,7 @@
         "family_name": "Flanagan",
         "full_name": "Eoin P. Flanagan",
         "ORCID": "0000-0002-6661-2910",
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 440493,
@@ -10947,7 +10947,7 @@
         "family_name": "Banwell",
         "full_name": "Brenda L. Banwell",
         "ORCID": "0000-0001-6354-6770",
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 380836,
@@ -10955,7 +10955,7 @@
         "family_name": "Cacciaguerra",
         "full_name": "Laura Cacciaguerra",
         "ORCID": "0000-0001-9342-2410",
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 396019,
@@ -10971,7 +10971,7 @@
         "family_name": "Chen",
         "full_name": "John J. Chen",
         "ORCID": "0000-0003-3644-7528",
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 390210,
@@ -10979,7 +10979,7 @@
         "family_name": "Cortese",
         "full_name": "Rosa Cortese",
         "ORCID": "0000-0002-9803-7914",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 404818,
@@ -10987,7 +10987,7 @@
         "family_name": "Fadda",
         "full_name": "Giulia Fadda",
         "ORCID": "0000-0001-9658-815X",
-        "country": null
+        "country": "CA"
       },
       {
         "author_id": 409434,
@@ -10995,7 +10995,7 @@
         "family_name": "Fujihara",
         "full_name": "Kazuo Fujihara",
         "ORCID": "0000-0002-3096-4156",
-        "country": null
+        "country": "JP"
       },
       {
         "author_id": 399693,
@@ -11003,7 +11003,7 @@
         "family_name": "Geraldes",
         "full_name": "Ruth Geraldes",
         "ORCID": "0000-0001-5829-808X",
-        "country": null
+        "country": "GB"
       },
       {
         "author_id": 381055,
@@ -11011,7 +11011,7 @@
         "family_name": "Hacohen",
         "full_name": "Yael Hacohen",
         "ORCID": "0000-0001-8490-9657",
-        "country": null
+        "country": "GB"
       },
       {
         "author_id": 382851,
@@ -11019,7 +11019,7 @@
         "family_name": "Kim",
         "full_name": "Ho Jin Kim",
         "ORCID": "0000-0002-8672-8419",
-        "country": null
+        "country": "KR"
       },
       {
         "author_id": 228428,
@@ -11027,7 +11027,7 @@
         "family_name": "Juryńczyk",
         "full_name": "Maciej Juryńczyk",
         "ORCID": "0000-0002-5081-9677",
-        "country": null
+        "country": "PL"
       },
       {
         "author_id": 438129,
@@ -11035,7 +11035,7 @@
         "family_name": "Mankad",
         "full_name": "Kshitij Mankad",
         "ORCID": "0000-0001-5979-9337",
-        "country": null
+        "country": "GB"
       },
       {
         "author_id": 384729,
@@ -11043,7 +11043,7 @@
         "family_name": "Marignier",
         "full_name": "Romain Marignier",
         "ORCID": "0000-0002-5967-2800",
-        "country": null
+        "country": "FR"
       },
       {
         "author_id": 204209,
@@ -11067,7 +11067,7 @@
         "family_name": "Ramanathan",
         "full_name": "Sudarshini Ramanathan",
         "ORCID": "0000-0002-0294-9768",
-        "country": null
+        "country": "AU"
       },
       {
         "author_id": 380844,
@@ -11075,7 +11075,7 @@
         "family_name": "Sechi",
         "full_name": "Elia Sechi",
         "ORCID": "0000-0003-4698-663X",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 269926,
@@ -11083,7 +11083,7 @@
         "family_name": "Tenembaum",
         "full_name": "Silvia Tenembaum",
         "ORCID": null,
-        "country": null
+        "country": "AR"
       },
       {
         "author_id": 387091,
@@ -11091,7 +11091,7 @@
         "family_name": "Levy",
         "full_name": "M Levy",
         "ORCID": "0000-0002-7969-8346",
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 381042,
@@ -11099,7 +11099,7 @@
         "family_name": "Palace",
         "full_name": "Jaqueline Palace",
         "ORCID": "0000-0003-4779-6133",
-        "country": null
+        "country": "GB"
       },
       {
         "author_id": 381049,
@@ -11107,7 +11107,7 @@
         "family_name": "Rovira",
         "full_name": "Alex Rovira",
         "ORCID": "0000-0002-2132-6750",
-        "country": null
+        "country": "ES"
       }
     ],
     "discovery_date": "2026-09-28T23:26:50.878427Z",
@@ -11275,7 +11275,7 @@
         "family_name": "Lu",
         "full_name": "Haishan Lu",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 587905,
@@ -11283,7 +11283,7 @@
         "family_name": "Zhao",
         "full_name": "Yiheng Zhao",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 395523,
@@ -11291,7 +11291,7 @@
         "family_name": "Huang",
         "full_name": "Hong Huang",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 587906,
@@ -11299,7 +11299,7 @@
         "family_name": "Yi",
         "full_name": "Tingzhuang Yi",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       }
     ],
     "discovery_date": "2026-10-21T20:11:39.304184Z",
@@ -11494,7 +11494,7 @@
         "family_name": "Zhang",
         "full_name": "Xin Zhang",
         "ORCID": "0000-0002-0675-6891",
-        "country": null
+        "country": "AU"
       },
       {
         "author_id": 380026,
@@ -11502,7 +11502,7 @@
         "family_name": "van der Walt",
         "full_name": "Anneke van der Walt",
         "ORCID": "0000-0002-4278-7003",
-        "country": null
+        "country": "AU"
       },
       {
         "author_id": 383113,
@@ -11518,7 +11518,7 @@
         "family_name": "Monif",
         "full_name": "Mastura Monif",
         "ORCID": "0000-0001-6404-9768",
-        "country": null
+        "country": "AU"
       },
       {
         "author_id": 383112,
@@ -11526,7 +11526,7 @@
         "family_name": "Lechner-Scott",
         "full_name": "Jeanette Lechner-Scott",
         "ORCID": "0000-0002-3850-447X",
-        "country": null
+        "country": "AU"
       },
       {
         "author_id": 398554,
@@ -11534,7 +11534,7 @@
         "family_name": "Buzzard",
         "full_name": "Katherine Buzzard",
         "ORCID": "0000-0003-4039-9303",
-        "country": null
+        "country": "AU"
       },
       {
         "author_id": 398556,
@@ -11542,7 +11542,7 @@
         "family_name": "Kilpatrick",
         "full_name": "Trevor Kilpatrick",
         "ORCID": "0000-0003-3999-085X",
-        "country": null
+        "country": "AU"
       },
       {
         "author_id": 396620,
@@ -11550,7 +11550,7 @@
         "family_name": "Barnett",
         "full_name": "Michael Barnett",
         "ORCID": "0000-0002-2156-8864",
-        "country": null
+        "country": "AU"
       },
       {
         "author_id": 451997,
@@ -11566,7 +11566,7 @@
         "family_name": "Gresle",
         "full_name": "Melissa Gresle",
         "ORCID": "0000-0003-0738-1136",
-        "country": null
+        "country": "AU"
       },
       {
         "author_id": 398557,
@@ -11574,7 +11574,7 @@
         "family_name": "Darby",
         "full_name": "David Darby",
         "ORCID": "0000-0002-7660-8800",
-        "country": null
+        "country": "AU"
       },
       {
         "author_id": 577328,
@@ -11582,7 +11582,7 @@
         "family_name": "Mehta",
         "full_name": "Deval Mehta",
         "ORCID": null,
-        "country": null
+        "country": "AU"
       },
       {
         "author_id": 529032,
@@ -11606,7 +11606,7 @@
         "family_name": "Merlo",
         "full_name": "Daniel Merlo",
         "ORCID": "0000-0001-8766-3453",
-        "country": null
+        "country": "AU"
       },
       {
         "author_id": 380027,
@@ -11614,7 +11614,7 @@
         "family_name": "Kalinicik",
         "full_name": "Tomas Kalinicik",
         "ORCID": "0000-0003-3778-1376",
-        "country": null
+        "country": "AU"
       },
       {
         "author_id": 380508,
@@ -11622,7 +11622,7 @@
         "family_name": "Jokubaitis",
         "full_name": "Vilija G. Jokubaitis",
         "ORCID": "0000-0002-3942-4340",
-        "country": null
+        "country": "AU"
       }
     ],
     "discovery_date": "2026-09-25T23:26:52.978449Z",
@@ -11735,7 +11735,7 @@
         "family_name": "Tekeli",
         "full_name": "Mustafa Tekeli",
         "ORCID": "0000-0003-4962-3359",
-        "country": null
+        "country": "TR"
       },
       {
         "author_id": 577254,
@@ -11743,7 +11743,7 @@
         "family_name": "Cezayirli",
         "full_name": "Enis Cezayirli",
         "ORCID": "0000-0002-7746-7464",
-        "country": null
+        "country": "GB"
       },
       {
         "author_id": 577255,
@@ -11751,7 +11751,7 @@
         "family_name": "Çevik",
         "full_name": "Yiğit Çevik",
         "ORCID": "0000-0002-2691-3284",
-        "country": null
+        "country": "TR"
       },
       {
         "author_id": 577256,
@@ -11759,7 +11759,7 @@
         "family_name": "Kiliç",
         "full_name": "Nazire Kiliç",
         "ORCID": "0000-0003-1521-5437",
-        "country": null
+        "country": "TR"
       },
       {
         "author_id": 577257,
@@ -11767,7 +11767,7 @@
         "family_name": "Dik",
         "full_name": "Berkay Dik",
         "ORCID": "0009-0001-0936-9758",
-        "country": null
+        "country": "TR"
       },
       {
         "author_id": 406548,
@@ -11775,7 +11775,7 @@
         "family_name": "Yücel",
         "full_name": "Sevinç Püren Yücel",
         "ORCID": "0000-0002-5768-3549",
-        "country": null
+        "country": "TR"
       },
       {
         "author_id": 577258,
@@ -11783,7 +11783,7 @@
         "family_name": "Tekeli",
         "full_name": "Rabia Tekeli",
         "ORCID": null,
-        "country": null
+        "country": "TR"
       },
       {
         "author_id": 190938,
@@ -11791,7 +11791,7 @@
         "family_name": "BALAL",
         "full_name": "Mehmet BALAL",
         "ORCID": "0000-0001-8320-6597",
-        "country": null
+        "country": "TR"
       },
       {
         "author_id": 577259,
@@ -11799,7 +11799,7 @@
         "family_name": "Kaya",
         "full_name": "Ömer Kaya",
         "ORCID": "0000-0001-7998-0686",
-        "country": null
+        "country": "TR"
       },
       {
         "author_id": 577260,
@@ -11807,7 +11807,7 @@
         "family_name": "Erdem",
         "full_name": "Hüseyin Erdem",
         "ORCID": "0000-0003-3951-5186",
-        "country": null
+        "country": "TR"
       },
       {
         "author_id": 577261,
@@ -11815,7 +11815,7 @@
         "family_name": "Boyan",
         "full_name": "Neslihan Boyan",
         "ORCID": "0000-0001-9524-9535",
-        "country": null
+        "country": "TR"
       },
       {
         "author_id": 577262,
@@ -11823,7 +11823,7 @@
         "family_name": "Oğuz",
         "full_name": "Özkan Oğuz",
         "ORCID": "0000-0002-3081-1467",
-        "country": null
+        "country": "TR"
       }
     ],
     "discovery_date": "2026-09-25T23:26:07.816442Z",
@@ -11942,7 +11942,7 @@
         "family_name": "Bedenik",
         "full_name": "Tina Bedenik",
         "ORCID": "0000-0002-5865-0263",
-        "country": null
+        "country": "IE"
       },
       {
         "author_id": 576966,
@@ -12159,7 +12159,7 @@
         "family_name": "Zeppieri",
         "full_name": "Marco Zeppieri",
         "ORCID": "0000-0003-0999-5545",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 590365,
@@ -12167,7 +12167,7 @@
         "family_name": "Capobianco",
         "full_name": "Matteo Capobianco",
         "ORCID": "0009-0009-2969-8610",
-        "country": null
+        "country": "IT"
       }
     ],
     "discovery_date": "2026-09-24T23:27:17.360804Z",
@@ -12294,7 +12294,7 @@
         "family_name": "Demir",
         "full_name": "Cimen Olcay Demir",
         "ORCID": "0009-0008-1047-1101",
-        "country": null
+        "country": "TR"
       },
       {
         "author_id": 459613,
@@ -12302,7 +12302,7 @@
         "family_name": "Turutgen",
         "full_name": "Nisa Turutgen",
         "ORCID": "0000-0003-2047-5321",
-        "country": null
+        "country": "TR"
       },
       {
         "author_id": 401840,
@@ -12318,7 +12318,7 @@
         "family_name": "Donmez",
         "full_name": "Simge Donmez",
         "ORCID": "0000-0003-4072-4460",
-        "country": null
+        "country": "TR"
       }
     ],
     "discovery_date": "2026-09-25T05:28:17.419995Z",
@@ -12511,7 +12511,7 @@
         "family_name": "Hyotylainen",
         "full_name": "Tuulia Hyotylainen",
         "ORCID": "0000-0002-1389-8302",
-        "country": null
+        "country": "SE"
       },
       {
         "author_id": 576313,
@@ -12519,7 +12519,7 @@
         "family_name": "Artosalo",
         "full_name": "Matti Artosalo",
         "ORCID": null,
-        "country": null
+        "country": "FI"
       },
       {
         "author_id": 576314,
@@ -12527,7 +12527,7 @@
         "family_name": "Östberg",
         "full_name": "Anna Östberg",
         "ORCID": null,
-        "country": null
+        "country": "FI"
       },
       {
         "author_id": 576315,
@@ -12535,7 +12535,7 @@
         "family_name": "Tenovuo",
         "full_name": "Olli Tenovuo",
         "ORCID": null,
-        "country": null
+        "country": "FI"
       },
       {
         "author_id": 576316,
@@ -12543,7 +12543,7 @@
         "family_name": "Roine",
         "full_name": "Timo Roine",
         "ORCID": null,
-        "country": null
+        "country": "FI"
       },
       {
         "author_id": 511605,
@@ -12551,7 +12551,7 @@
         "family_name": "Mohammadian",
         "full_name": "Mehrbod Mohammadian",
         "ORCID": null,
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 576317,
@@ -12559,7 +12559,7 @@
         "family_name": "Kallonen",
         "full_name": "Teemu Kallonen",
         "ORCID": null,
-        "country": null
+        "country": "FI"
       },
       {
         "author_id": 576318,
@@ -12567,7 +12567,7 @@
         "family_name": "Salminen",
         "full_name": "Kimmo Salminen",
         "ORCID": null,
-        "country": null
+        "country": "FI"
       },
       {
         "author_id": 576319,
@@ -12575,7 +12575,7 @@
         "family_name": "Stenholm",
         "full_name": "Teppo Stenholm",
         "ORCID": null,
-        "country": null
+        "country": "FI"
       },
       {
         "author_id": 576320,
@@ -12583,7 +12583,7 @@
         "family_name": "Hakanen",
         "full_name": "Antti Hakanen",
         "ORCID": null,
-        "country": null
+        "country": "FI"
       },
       {
         "author_id": 500966,
@@ -12591,7 +12591,7 @@
         "family_name": "Sainio",
         "full_name": "Teija Sainio",
         "ORCID": null,
-        "country": null
+        "country": "FI"
       },
       {
         "author_id": 500967,
@@ -12599,7 +12599,7 @@
         "family_name": "Hirvonen",
         "full_name": "Jussi Hirvonen",
         "ORCID": null,
-        "country": null
+        "country": "FI"
       },
       {
         "author_id": 576321,
@@ -12607,7 +12607,7 @@
         "family_name": "Dickens",
         "full_name": "Alex M Dickens",
         "ORCID": null,
-        "country": null
+        "country": "FI"
       },
       {
         "author_id": 570871,
@@ -12615,7 +12615,7 @@
         "family_name": "Buki",
         "full_name": "Andras Buki",
         "ORCID": "0000-0002-2190-9278",
-        "country": null
+        "country": "SE"
       },
       {
         "author_id": 570873,
@@ -12623,7 +12623,7 @@
         "family_name": "Menon",
         "full_name": "David K. Menon",
         "ORCID": "0000-0002-3228-9692",
-        "country": null
+        "country": "GB"
       },
       {
         "author_id": 576324,
@@ -12631,7 +12631,7 @@
         "family_name": "Newcombe",
         "full_name": "Virginia Newcombe",
         "ORCID": "0000-0001-6044-9035",
-        "country": null
+        "country": "GB"
       },
       {
         "author_id": 576325,
@@ -12639,7 +12639,7 @@
         "family_name": "Chiollaz",
         "full_name": "Anne-Cécile Chiollaz",
         "ORCID": null,
-        "country": null
+        "country": "CH"
       },
       {
         "author_id": 576326,
@@ -12647,7 +12647,7 @@
         "family_name": "Sanchez",
         "full_name": "Jean-Charles Sanchez",
         "ORCID": null,
-        "country": null
+        "country": "CH"
       },
       {
         "author_id": 576327,
@@ -12671,7 +12671,7 @@
         "family_name": "Posti",
         "full_name": "Jussi P. Posti",
         "ORCID": "0000-0002-5925-5193",
-        "country": null
+        "country": "FI"
       },
       {
         "author_id": 570874,
@@ -12914,7 +12914,7 @@
         "family_name": "Clarelli",
         "full_name": "Ferdinando Clarelli",
         "ORCID": "0000-0001-9561-4360",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 415907,
@@ -12922,7 +12922,7 @@
         "family_name": "Pagani",
         "full_name": "Elisabetta Pagani",
         "ORCID": "0000-0002-1850-1175",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 343640,
@@ -12946,7 +12946,7 @@
         "family_name": "Esposito",
         "full_name": "Federica Esposito",
         "ORCID": "0000-0003-2550-0805",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 381037,
@@ -12962,7 +12962,7 @@
         "family_name": "d'Ambrosio",
         "full_name": "Alessandro d'Ambrosio",
         "ORCID": "0000-0001-7729-4885",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 380002,
@@ -12970,7 +12970,7 @@
         "family_name": "Filippi",
         "full_name": "Massimo Filippi",
         "ORCID": "0000-0002-5485-0479",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 380001,
@@ -12978,7 +12978,7 @@
         "family_name": "Rocca",
         "full_name": "Maria A Rocca",
         "ORCID": "0000-0003-2358-4320",
-        "country": null
+        "country": "IT"
       }
     ],
     "discovery_date": "2026-09-23T11:27:33.116256Z",
@@ -13271,7 +13271,7 @@
         "family_name": "Huang",
         "full_name": "Lihong Huang",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 575791,
@@ -13279,7 +13279,7 @@
         "family_name": "Cheng",
         "full_name": "Peng Cheng",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 575792,
@@ -13287,7 +13287,7 @@
         "family_name": "Liu",
         "full_name": "Guangdong Liu",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 573173,
@@ -13295,7 +13295,7 @@
         "family_name": "Xiang",
         "full_name": "Yang Xiang",
         "ORCID": "0000-0002-9112-1021",
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 395112,
@@ -13303,7 +13303,7 @@
         "family_name": "Hong",
         "full_name": "Zhen Hong",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 338245,
@@ -13311,7 +13311,7 @@
         "family_name": "Le",
         "full_name": "Weidong Le",
         "ORCID": "0000-0001-7459-2705",
-        "country": null
+        "country": "CN"
       }
     ],
     "discovery_date": "2026-09-22T17:27:38.634163Z",
@@ -13514,7 +13514,7 @@
         "family_name": "Kumari",
         "full_name": "Nainsi Kumari",
         "ORCID": "0009-0007-2113-5587",
-        "country": null
+        "country": "IN"
       },
       {
         "author_id": 575737,
@@ -13522,7 +13522,7 @@
         "family_name": "Dwivedi",
         "full_name": "Shruti Dwivedi",
         "ORCID": null,
-        "country": null
+        "country": "IN"
       },
       {
         "author_id": 575738,
@@ -13538,7 +13538,7 @@
         "family_name": "Kosey",
         "full_name": "Sourabh Kosey",
         "ORCID": "0000-0002-3102-0069",
-        "country": null
+        "country": "IN"
       }
     ],
     "discovery_date": "2026-09-22T17:27:08.857381Z",
@@ -13674,7 +13674,7 @@
         "family_name": "Maiese",
         "full_name": "Kenneth Maiese",
         "ORCID": "0000-0002-5049-9116",
-        "country": null
+        "country": "US"
       }
     ],
     "discovery_date": "2026-09-22T05:26:29.249863Z",
@@ -13898,7 +13898,7 @@
         "family_name": "Nakagawa",
         "full_name": "Yutaka Nakagawa",
         "ORCID": "0000-0002-0323-1504",
-        "country": null
+        "country": "JP"
       },
       {
         "author_id": 575020,
@@ -13906,7 +13906,7 @@
         "family_name": "Yamada",
         "full_name": "Shizuo Yamada",
         "ORCID": null,
-        "country": null
+        "country": "JP"
       }
     ],
     "discovery_date": "2026-09-20T05:26:44.865515Z",
@@ -14152,7 +14152,7 @@
         "family_name": "Budil",
         "full_name": "Martin Budil",
         "ORCID": null,
-        "country": null
+        "country": "CZ"
       },
       {
         "author_id": 575029,
@@ -14160,7 +14160,7 @@
         "family_name": "Rožánek",
         "full_name": "Martin Rožánek",
         "ORCID": null,
-        "country": null
+        "country": "CZ"
       },
       {
         "author_id": 575030,
@@ -14348,7 +14348,7 @@
         "family_name": "Kaufhold",
         "full_name": "Gelsomina Kaufhold",
         "ORCID": null,
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 573551,
@@ -14356,7 +14356,7 @@
         "family_name": "Bartolomaeus",
         "full_name": "Theda U. P. Bartolomaeus",
         "ORCID": null,
-        "country": null
+        "country": "NO"
       },
       {
         "author_id": 573552,
@@ -14372,7 +14372,7 @@
         "family_name": "Schütte",
         "full_name": "Till Schütte",
         "ORCID": null,
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 573554,
@@ -14380,7 +14380,7 @@
         "family_name": "Kamboj",
         "full_name": "Sakshi Kamboj",
         "ORCID": null,
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 573555,
@@ -14388,7 +14388,7 @@
         "family_name": "Löber",
         "full_name": "Ulrike Löber",
         "ORCID": null,
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 573556,
@@ -14396,7 +14396,7 @@
         "family_name": "Rahn",
         "full_name": "Gabriele Rahn",
         "ORCID": null,
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 573557,
@@ -14404,7 +14404,7 @@
         "family_name": "McParland",
         "full_name": "Victoria McParland",
         "ORCID": null,
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 573558,
@@ -14412,7 +14412,7 @@
         "family_name": "Braun",
         "full_name": "Lena Braun",
         "ORCID": null,
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 573559,
@@ -14420,7 +14420,7 @@
         "family_name": "Markó",
         "full_name": "Lajos Markó",
         "ORCID": null,
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 573560,
@@ -14428,7 +14428,7 @@
         "family_name": "Mammadli",
         "full_name": "Matanat Mammadli",
         "ORCID": null,
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 445045,
@@ -14436,7 +14436,7 @@
         "family_name": "Krannich",
         "full_name": "Alexander Krannich",
         "ORCID": null,
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 327316,
@@ -14444,7 +14444,7 @@
         "family_name": "Bahr",
         "full_name": "Lina S. Bahr",
         "ORCID": null,
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 237109,
@@ -14460,7 +14460,7 @@
         "family_name": "Ducarmon",
         "full_name": "Quinten R. Ducarmon",
         "ORCID": null,
-        "country": null
+        "country": "NL"
       },
       {
         "author_id": 153685,
@@ -14476,7 +14476,7 @@
         "family_name": "Mesnage",
         "full_name": "Robin Mesnage",
         "ORCID": null,
-        "country": null
+        "country": "GB"
       },
       {
         "author_id": 318702,
@@ -14492,7 +14492,7 @@
         "family_name": "Zernecke",
         "full_name": "Alma Zernecke",
         "ORCID": null,
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 573565,
@@ -14500,7 +14500,7 @@
         "family_name": "Oefner",
         "full_name": "Peter J. Oefner",
         "ORCID": null,
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 573566,
@@ -14508,7 +14508,7 @@
         "family_name": "Gronwald",
         "full_name": "Wolfram Gronwald",
         "ORCID": null,
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 164243,
@@ -14524,7 +14524,7 @@
         "family_name": "Forslund-Startceva",
         "full_name": "Sofia K. Forslund-Startceva",
         "ORCID": null,
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 573568,
@@ -14532,7 +14532,7 @@
         "family_name": "Bähring",
         "full_name": "Sylvia Bähring",
         "ORCID": null,
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 573569,
@@ -14540,7 +14540,7 @@
         "family_name": "Bartolomaeus",
         "full_name": "Hendrik Bartolomaeus",
         "ORCID": null,
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 245334,
@@ -14548,7 +14548,7 @@
         "family_name": "Siebert",
         "full_name": "Nadja Siebert",
         "ORCID": null,
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 580814,
@@ -14775,7 +14775,7 @@
         "family_name": "Aghababaei",
         "full_name": "Ali Aghababaei",
         "ORCID": null,
-        "country": null
+        "country": "IR"
       },
       {
         "author_id": 404729,
@@ -14783,7 +14783,7 @@
         "family_name": "Etemadifar",
         "full_name": "Masoud Etemadifar",
         "ORCID": "0000-0002-0066-3782",
-        "country": null
+        "country": "IR"
       },
       {
         "author_id": 573425,
@@ -14791,7 +14791,7 @@
         "family_name": "Atapour-Abarghouei",
         "full_name": "Amir Atapour-Abarghouei",
         "ORCID": null,
-        "country": null
+        "country": "GB"
       },
       {
         "author_id": 573426,
@@ -14799,7 +14799,7 @@
         "family_name": "Innes",
         "full_name": "William Innes",
         "ORCID": null,
-        "country": null
+        "country": "GB"
       },
       {
         "author_id": 573427,
@@ -14807,7 +14807,7 @@
         "family_name": "Fard",
         "full_name": "Masoud Aghsaei Fard",
         "ORCID": null,
-        "country": null
+        "country": "IR"
       },
       {
         "author_id": 237109,
@@ -14823,7 +14823,7 @@
         "family_name": "Rabbani",
         "full_name": "Hossein Rabbani",
         "ORCID": null,
-        "country": null
+        "country": "IR"
       },
       {
         "author_id": 350024,
@@ -14831,7 +14831,7 @@
         "family_name": "Kafieh",
         "full_name": "Raheleh Kafieh",
         "ORCID": "0000-0003-0087-9476",
-        "country": null
+        "country": "GB"
       }
     ],
     "discovery_date": "2026-09-16T05:26:35.103473Z",
@@ -15014,7 +15014,7 @@
         "family_name": "Raynaud",
         "full_name": "Marc Raynaud",
         "ORCID": null,
-        "country": null
+        "country": "FR"
       },
       {
         "author_id": 571365,
@@ -15022,7 +15022,7 @@
         "family_name": "Trayanova",
         "full_name": "Natalia Trayanova",
         "ORCID": null,
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 571366,
@@ -15030,7 +15030,7 @@
         "family_name": "Mannon",
         "full_name": "Roslyn B. Mannon",
         "ORCID": "0000-0003-1776-3680",
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 571367,
@@ -15038,7 +15038,7 @@
         "family_name": "André",
         "full_name": "Fabrice André",
         "ORCID": null,
-        "country": null
+        "country": "FR"
       },
       {
         "author_id": 571368,
@@ -15046,7 +15046,7 @@
         "family_name": "Doraiswamy",
         "full_name": "P. Murali Doraiswamy",
         "ORCID": null,
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 571369,
@@ -15054,7 +15054,7 @@
         "family_name": "Loupy",
         "full_name": "Alexandre Loupy",
         "ORCID": "0000-0003-3388-7747",
-        "country": null
+        "country": "FR"
       }
     ],
     "discovery_date": "2026-09-10T05:26:19.707920Z",
@@ -15182,7 +15182,7 @@
         "family_name": "Afkhamian",
         "full_name": "Alireza Afkhamian",
         "ORCID": null,
-        "country": null
+        "country": "IR"
       },
       {
         "author_id": 571430,
@@ -15190,7 +15190,7 @@
         "family_name": "Saffari Natanzi",
         "full_name": "Abolfazl Saffari Natanzi",
         "ORCID": null,
-        "country": null
+        "country": "IR"
       },
       {
         "author_id": 571431,
@@ -15198,7 +15198,7 @@
         "family_name": "Jafaridarabjerdi",
         "full_name": "Mahin Jafaridarabjerdi",
         "ORCID": null,
-        "country": null
+        "country": "IR"
       },
       {
         "author_id": 571432,
@@ -15206,7 +15206,7 @@
         "family_name": "Aghaei",
         "full_name": "Sara Aghaei",
         "ORCID": null,
-        "country": null
+        "country": "IR"
       },
       {
         "author_id": 571433,
@@ -15214,7 +15214,7 @@
         "family_name": "Haghjou",
         "full_name": "Ali Haghjou",
         "ORCID": null,
-        "country": null
+        "country": "IR"
       },
       {
         "author_id": 326948,
@@ -15222,7 +15222,7 @@
         "family_name": "Shafiei",
         "full_name": "Mohammadreza Shafiei",
         "ORCID": null,
-        "country": null
+        "country": "IR"
       },
       {
         "author_id": 571434,
@@ -15230,7 +15230,7 @@
         "family_name": "Bashkandi",
         "full_name": "Aysa Hasanzade Bashkandi",
         "ORCID": null,
-        "country": null
+        "country": "IR"
       },
       {
         "author_id": 571435,
@@ -15238,7 +15238,7 @@
         "family_name": "Shahraki",
         "full_name": "Sajjad Shahraki",
         "ORCID": null,
-        "country": null
+        "country": "IR"
       },
       {
         "author_id": 564527,
@@ -15246,7 +15246,7 @@
         "family_name": "Reiter",
         "full_name": "Russel J. Reiter",
         "ORCID": null,
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 571436,
@@ -15254,7 +15254,7 @@
         "family_name": "Haddad Kashani",
         "full_name": "Hamed Haddad Kashani",
         "ORCID": null,
-        "country": null
+        "country": "IR"
       },
       {
         "author_id": 571437,
@@ -15262,7 +15262,7 @@
         "family_name": "Yang",
         "full_name": "Yanchao Yang",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       }
     ],
     "discovery_date": "2026-09-10T17:26:32.375476Z",
@@ -15428,7 +15428,7 @@
         "family_name": "Farooq",
         "full_name": "Redwan Farooq",
         "ORCID": null,
-        "country": null
+        "country": "GB"
       },
       {
         "author_id": 571198,
@@ -15436,7 +15436,7 @@
         "family_name": "Cutler",
         "full_name": "Brian Cutler",
         "ORCID": null,
-        "country": null
+        "country": "GB"
       },
       {
         "author_id": 398561,
@@ -15444,7 +15444,7 @@
         "family_name": "Pisa",
         "full_name": "Marco Pisa",
         "ORCID": "0000-0001-9409-6864",
-        "country": null
+        "country": "GB"
       },
       {
         "author_id": 147050,
@@ -15452,7 +15452,7 @@
         "family_name": "Gold",
         "full_name": "Ralf Gold",
         "ORCID": "0000-0002-7223-3052",
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 411651,
@@ -15460,7 +15460,7 @@
         "family_name": "Fugger",
         "full_name": "Lars Fugger",
         "ORCID": "0000-0003-2883-3226",
-        "country": null
+        "country": "DK"
       },
       {
         "author_id": 571201,
@@ -15468,7 +15468,7 @@
         "family_name": "Attfield",
         "full_name": "Kathrine E Attfield",
         "ORCID": null,
-        "country": null
+        "country": "GB"
       },
       {
         "author_id": 349140,
@@ -15476,7 +15476,7 @@
         "family_name": "Theis",
         "full_name": "Fabian J. Theis",
         "ORCID": "0000-0002-2419-1943",
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 381042,
@@ -15484,7 +15484,7 @@
         "family_name": "Palace",
         "full_name": "Jaqueline Palace",
         "ORCID": "0000-0003-4779-6133",
-        "country": null
+        "country": "GB"
       },
       {
         "author_id": 503707,
@@ -15492,7 +15492,7 @@
         "family_name": "Kuttikkatte",
         "full_name": "Subita Balaram Kuttikkatte",
         "ORCID": null,
-        "country": null
+        "country": "GB"
       },
       {
         "author_id": 403809,
@@ -15500,7 +15500,7 @@
         "family_name": "DeLuca",
         "full_name": "G.C. DeLuca",
         "ORCID": "0000-0003-0342-5197",
-        "country": null
+        "country": "GB"
       }
     ],
     "discovery_date": "2026-09-09T17:28:42.296417Z",
@@ -15645,7 +15645,7 @@
         "family_name": "Lasek",
         "full_name": "Julia Lasek",
         "ORCID": "0000-0003-2516-1823",
-        "country": null
+        "country": "PL"
       },
       {
         "author_id": 571007,
@@ -15661,7 +15661,7 @@
         "family_name": "Wnuk",
         "full_name": "Marcin Wnuk",
         "ORCID": "0000-0002-1090-7496",
-        "country": null
+        "country": "PL"
       },
       {
         "author_id": 250133,
@@ -15669,7 +15669,7 @@
         "family_name": "Marona",
         "full_name": "Monika Marona",
         "ORCID": null,
-        "country": null
+        "country": "PL"
       },
       {
         "author_id": 462501,
@@ -15677,7 +15677,7 @@
         "family_name": "Kaczówka",
         "full_name": "Klaudia Kaczówka",
         "ORCID": null,
-        "country": null
+        "country": "PL"
       },
       {
         "author_id": 250132,
@@ -15685,7 +15685,7 @@
         "family_name": "Słowik",
         "full_name": "Agnieszka Słowik",
         "ORCID": null,
-        "country": null
+        "country": "PL"
       },
       {
         "author_id": 571008,
@@ -15960,7 +15960,7 @@
         "family_name": "Schönenberger",
         "full_name": "Lukas Schönenberger",
         "ORCID": "0009-0006-0744-4968",
-        "country": null
+        "country": "CH"
       },
       {
         "author_id": 570560,
@@ -15968,7 +15968,7 @@
         "family_name": "Egli",
         "full_name": "Laurin Egli",
         "ORCID": null,
-        "country": null
+        "country": "CH"
       },
       {
         "author_id": 397511,
@@ -15976,7 +15976,7 @@
         "family_name": "Stadelmann",
         "full_name": "Christine Stadelmann",
         "ORCID": "0000-0003-1766-5458",
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 382965,
@@ -15992,7 +15992,7 @@
         "family_name": "Gkotsoulias",
         "full_name": "Dimitrios G. Gkotsoulias",
         "ORCID": null,
-        "country": null
+        "country": "CH"
       }
     ],
     "discovery_date": "2026-09-08T11:26:59.830257Z",
@@ -16183,7 +16183,7 @@
         "family_name": "Hu",
         "full_name": "Minzhe Hu",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 416316,
@@ -16191,7 +16191,7 @@
         "family_name": "Wang",
         "full_name": "Qianchang Wang",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 466679,
@@ -16207,7 +16207,7 @@
         "family_name": "Qin",
         "full_name": "Danqing Qin",
         "ORCID": "0000-0002-4493-1347",
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 396368,
@@ -16215,7 +16215,7 @@
         "family_name": "Shen",
         "full_name": "Yin Shen",
         "ORCID": "0000-0001-9901-5613",
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 570217,
@@ -16223,7 +16223,7 @@
         "family_name": "Yi",
         "full_name": "Xin Yi",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 303620,
@@ -16231,7 +16231,7 @@
         "family_name": "Fu",
         "full_name": "Xiaoqin Fu",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 327818,
@@ -16239,7 +16239,7 @@
         "family_name": "Wang",
         "full_name": "Chunjuan Wang",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 570218,
@@ -16561,7 +16561,7 @@
         "family_name": "Calabrese",
         "full_name": "Massimiliano Calabrese",
         "ORCID": "0000-0002-3362-7403",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 391423,
@@ -16569,7 +16569,7 @@
         "family_name": "Magliozzi",
         "full_name": "Roberta Magliozzi",
         "ORCID": "0000-0001-8284-7763",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 408522,
@@ -16577,7 +16577,7 @@
         "family_name": "Tamanti",
         "full_name": "Agnese Tamanti",
         "ORCID": "0000-0001-9972-4348",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 406733,
@@ -16593,7 +16593,7 @@
         "family_name": "Eccher",
         "full_name": "Chiara Eccher",
         "ORCID": "0009-0006-8654-5360",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 519897,
@@ -16601,7 +16601,7 @@
         "family_name": "Biasi",
         "full_name": "Pietro Biasi",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 231057,
@@ -16609,7 +16609,7 @@
         "family_name": "Pizzini",
         "full_name": "Francesca Benedetta Pizzini",
         "ORCID": "0000-0002-6285-0989",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 408520,
@@ -16617,7 +16617,7 @@
         "family_name": "Marastoni",
         "full_name": "Damiano Marastoni",
         "ORCID": "0000-0003-0358-9431",
-        "country": null
+        "country": "IT"
       }
     ],
     "discovery_date": "2026-09-07T17:25:26.542002Z",
@@ -16822,7 +16822,7 @@
         "family_name": "El Mohyne",
         "full_name": "Hoda El Mohyne",
         "ORCID": null,
-        "country": null
+        "country": "FR"
       },
       {
         "author_id": 393759,
@@ -16830,7 +16830,7 @@
         "family_name": "David",
         "full_name": "Thierry David",
         "ORCID": null,
-        "country": null
+        "country": "FR"
       },
       {
         "author_id": 590989,
@@ -16838,7 +16838,7 @@
         "family_name": "Mairot",
         "full_name": "Kevin Mairot",
         "ORCID": null,
-        "country": null
+        "country": "FR"
       },
       {
         "author_id": 590990,
@@ -16846,7 +16846,7 @@
         "family_name": "Appukuttan",
         "full_name": "Shailesh Appukuttan",
         "ORCID": null,
-        "country": null
+        "country": "FR"
       },
       {
         "author_id": 590991,
@@ -16854,7 +16854,7 @@
         "family_name": "Borrelli",
         "full_name": "Mario Borrelli",
         "ORCID": null,
-        "country": null
+        "country": "FR"
       },
       {
         "author_id": 384728,
@@ -16862,7 +16862,7 @@
         "family_name": "Audoin",
         "full_name": "Bertrand Audoin",
         "ORCID": "0000-0002-9860-7657",
-        "country": null
+        "country": "FR"
       },
       {
         "author_id": 384063,
@@ -16870,7 +16870,7 @@
         "family_name": "Stellmann",
         "full_name": "Jan-Patrick Stellmann",
         "ORCID": "0000-0003-2565-2833",
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 399447,
@@ -16878,7 +16878,7 @@
         "family_name": "Demortiere",
         "full_name": "Sarah Demortiere",
         "ORCID": "0000-0002-8513-5443",
-        "country": null
+        "country": "FR"
       }
     ],
     "discovery_date": "2026-10-27T18:31:26.947273Z",
@@ -16956,7 +16956,7 @@
         "family_name": "Levien",
         "full_name": "Patrick M. F. Levien",
         "ORCID": null,
-        "country": null
+        "country": "CH"
       },
       {
         "author_id": 448479,
@@ -16964,7 +16964,7 @@
         "family_name": "Pannek",
         "full_name": "Jürgen Pannek",
         "ORCID": null,
-        "country": null
+        "country": "CH"
       }
     ],
     "discovery_date": "2026-09-04T17:27:27.313196Z",
@@ -17101,7 +17101,7 @@
         "family_name": "Luque",
         "full_name": "Adrián Arés Luque",
         "ORCID": "0000-0001-5193-3001",
-        "country": null
+        "country": "ES"
       },
       {
         "author_id": 395882,
@@ -17109,7 +17109,7 @@
         "family_name": "Agüera-Morales",
         "full_name": "Eduardo Agüera-Morales",
         "ORCID": "0000-0002-8604-2054",
-        "country": null
+        "country": "ES"
       },
       {
         "author_id": 165067,
@@ -17117,7 +17117,7 @@
         "family_name": "Aladro-Benito",
         "full_name": "Yolanda Aladro-Benito",
         "ORCID": "0000-0001-9459-5452",
-        "country": null
+        "country": "ES"
       },
       {
         "author_id": 393315,
@@ -17125,7 +17125,7 @@
         "family_name": "Alonso Torres",
         "full_name": "Ana Maria Alonso Torres",
         "ORCID": "0000-0002-7337-8384",
-        "country": null
+        "country": "ES"
       },
       {
         "author_id": 502113,
@@ -17133,7 +17133,7 @@
         "family_name": "Arroyo",
         "full_name": "Rafael Arroyo",
         "ORCID": "0000-0002-3137-6954",
-        "country": null
+        "country": "ES"
       },
       {
         "author_id": 399104,
@@ -17149,7 +17149,7 @@
         "family_name": "Calles",
         "full_name": "Carmen Calles",
         "ORCID": "0000-0002-2275-8416",
-        "country": null
+        "country": "ES"
       },
       {
         "author_id": 502115,
@@ -17157,7 +17157,7 @@
         "family_name": "Caminero",
         "full_name": "Ana Belén Caminero",
         "ORCID": "0009-0006-7121-4112",
-        "country": null
+        "country": "ES"
       },
       {
         "author_id": 160172,
@@ -17165,7 +17165,7 @@
         "family_name": "Castillo-Trivino",
         "full_name": "Tamara Castillo-Trivino",
         "ORCID": "0000-0002-9249-3185",
-        "country": null
+        "country": "ES"
       },
       {
         "author_id": 434208,
@@ -17173,7 +17173,7 @@
         "family_name": "Costa-Frossard",
         "full_name": "Lucienne Costa-Frossard",
         "ORCID": "0000-0002-6512-4413",
-        "country": null
+        "country": "ES"
       },
       {
         "author_id": 231776,
@@ -17181,7 +17181,7 @@
         "family_name": "Pascual",
         "full_name": "Lamberto Landete Pascual",
         "ORCID": "0000-0003-2836-129X",
-        "country": null
+        "country": "ES"
       },
       {
         "author_id": 568966,
@@ -17189,7 +17189,7 @@
         "family_name": "Llaneza",
         "full_name": "Miguel Llaneza",
         "ORCID": "0000-0001-9817-3230",
-        "country": null
+        "country": "ES"
       },
       {
         "author_id": 380826,
@@ -17197,7 +17197,7 @@
         "family_name": "Llufriu",
         "full_name": "Sara Llufriu",
         "ORCID": "0000-0003-4273-9121",
-        "country": null
+        "country": "ES"
       },
       {
         "author_id": 384710,
@@ -17205,7 +17205,7 @@
         "family_name": "Meca-Lallana",
         "full_name": "Jose E. Meca-Lallana",
         "ORCID": "0000-0001-5050-9890",
-        "country": null
+        "country": "ES"
       },
       {
         "author_id": 163613,
@@ -17213,7 +17213,7 @@
         "family_name": "Meca Lallana",
         "full_name": "Virginia Meca Lallana",
         "ORCID": "0000-0001-9418-4127",
-        "country": null
+        "country": "ES"
       },
       {
         "author_id": 390760,
@@ -17221,7 +17221,7 @@
         "family_name": "Monreal",
         "full_name": "Enric Monreal",
         "ORCID": "0000-0003-3293-0125",
-        "country": null
+        "country": "ES"
       },
       {
         "author_id": 502118,
@@ -17229,7 +17229,7 @@
         "family_name": "Moral",
         "full_name": "Ester Moral",
         "ORCID": "0000-0001-6243-9092",
-        "country": null
+        "country": "ES"
       },
       {
         "author_id": 405287,
@@ -17237,7 +17237,7 @@
         "family_name": "Oreja‐Guevara",
         "full_name": "Celia Oreja‐Guevara",
         "ORCID": "0000-0002-9221-5716",
-        "country": null
+        "country": "ES"
       },
       {
         "author_id": 502119,
@@ -17245,7 +17245,7 @@
         "family_name": "Prieto",
         "full_name": "José María Prieto",
         "ORCID": "0000-0002-8170-0724",
-        "country": null
+        "country": "ES"
       },
       {
         "author_id": 438258,
@@ -17253,7 +17253,7 @@
         "family_name": "Romero-Pinel",
         "full_name": "Lucía Romero-Pinel",
         "ORCID": "0000-0001-8054-0565",
-        "country": null
+        "country": "ES"
       },
       {
         "author_id": 381049,
@@ -17261,7 +17261,7 @@
         "family_name": "Rovira",
         "full_name": "Alex Rovira",
         "ORCID": "0000-0002-2132-6750",
-        "country": null
+        "country": "ES"
       },
       {
         "author_id": 166106,
@@ -17269,7 +17269,7 @@
         "family_name": "Rodríguez-Antigüedad",
         "full_name": "Alfredo Rodríguez-Antigüedad",
         "ORCID": "0000-0002-4566-2329",
-        "country": null
+        "country": "ES"
       },
       {
         "author_id": 160157,
@@ -17277,7 +17277,7 @@
         "family_name": "Eichau",
         "full_name": "Sara Madueño Eichau",
         "ORCID": "0000-0001-9159-3128",
-        "country": null
+        "country": "ES"
       }
     ],
     "discovery_date": "2026-09-03T23:26:56.834857Z",
@@ -17508,7 +17508,7 @@
         "family_name": "Hecker",
         "full_name": "Pascal Hecker",
         "ORCID": null,
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 537857,
@@ -17516,7 +17516,7 @@
         "family_name": "Gonzalez-Machorro",
         "full_name": "Monica Gonzalez-Machorro",
         "ORCID": null,
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 568833,
@@ -17524,7 +17524,7 @@
         "family_name": "Botelho",
         "full_name": "Catarina Botelho",
         "ORCID": null,
-        "country": null
+        "country": "PT"
       },
       {
         "author_id": 410189,
@@ -17532,7 +17532,7 @@
         "family_name": "Hammer",
         "full_name": "Helly Hammer",
         "ORCID": "0000-0003-3486-3448",
-        "country": null
+        "country": "CH"
       },
       {
         "author_id": 537861,
@@ -17572,7 +17572,7 @@
         "family_name": "Schuller",
         "full_name": "Björn W. Schuller",
         "ORCID": null,
-        "country": null
+        "country": "GB"
       },
       {
         "author_id": 303557,
@@ -17701,7 +17701,7 @@
         "family_name": "Noor",
         "full_name": "Hooria Noor",
         "ORCID": "0009-0007-1596-5269",
-        "country": null
+        "country": "PK"
       },
       {
         "author_id": 569059,
@@ -17709,7 +17709,7 @@
         "family_name": "Humayun",
         "full_name": "Shaafay Humayun",
         "ORCID": "0009-0006-1922-9501",
-        "country": null
+        "country": "PK"
       },
       {
         "author_id": 569060,
@@ -17717,7 +17717,7 @@
         "family_name": "Durrani",
         "full_name": "Abrahim Danish Durrani",
         "ORCID": null,
-        "country": null
+        "country": "PK"
       },
       {
         "author_id": 569061,
@@ -17725,7 +17725,7 @@
         "family_name": "Ahmad",
         "full_name": "Ahsan Ahmad",
         "ORCID": "0009-0003-3152-8414",
-        "country": null
+        "country": "PK"
       }
     ],
     "discovery_date": "2026-09-04T05:27:09.562960Z",
@@ -17875,7 +17875,7 @@
         "family_name": "Smith",
         "full_name": "Zachary A. Smith",
         "ORCID": null,
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 320855,
@@ -17883,7 +17883,7 @@
         "family_name": "Muhammad",
         "full_name": "Fauziyya Muhammad",
         "ORCID": null,
-        "country": null
+        "country": "US"
       }
     ],
     "discovery_date": "2026-09-03T05:27:54.954202Z",
@@ -18085,7 +18085,7 @@
         "family_name": "Wang",
         "full_name": "Siqi Wang",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 568612,
@@ -18093,7 +18093,7 @@
         "family_name": "Xie",
         "full_name": "Linli Xie",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 568613,
@@ -18101,7 +18101,7 @@
         "family_name": "Ma",
         "full_name": "Pan Ma",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       }
     ],
     "discovery_date": "2026-09-02T17:27:53.146920Z",
@@ -18275,7 +18275,7 @@
         "family_name": "Zhang",
         "full_name": "Jiahui Zhang",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 223533,
@@ -18283,7 +18283,7 @@
         "family_name": "Xu",
         "full_name": "Haoyou Xu",
         "ORCID": "0000-0002-2161-7611",
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 410512,
@@ -18291,7 +18291,7 @@
         "family_name": "Zhao",
         "full_name": "Min Zhao",
         "ORCID": "0000-0002-4551-043X",
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 230085,
@@ -18299,7 +18299,7 @@
         "family_name": "Zheng",
         "full_name": "Zequan Zheng",
         "ORCID": "0000-0002-4504-343X",
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 223540,
@@ -18473,7 +18473,7 @@
         "family_name": "Lehmann",
         "full_name": "Hillel Lehmann",
         "ORCID": "0000-0003-3446-5394",
-        "country": null
+        "country": "IL"
       },
       {
         "author_id": 587907,
@@ -18489,7 +18489,7 @@
         "family_name": "Hurvitz",
         "full_name": "Noa Hurvitz",
         "ORCID": null,
-        "country": null
+        "country": "IL"
       },
       {
         "author_id": 587909,
@@ -18497,7 +18497,7 @@
         "family_name": "Agus",
         "full_name": "Samuel Agus",
         "ORCID": null,
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 587910,
@@ -18505,7 +18505,7 @@
         "family_name": "Berg",
         "full_name": "Marc Berg",
         "ORCID": null,
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 588273,
@@ -18513,7 +18513,7 @@
         "family_name": "Ilan",
         "full_name": "Yaron Ilan",
         "ORCID": "0000-0003-0802-1220",
-        "country": null
+        "country": "IL"
       }
     ],
     "discovery_date": "2026-10-21T20:11:46.203741Z",
@@ -18600,7 +18600,7 @@
         "family_name": "Owji",
         "full_name": "Mahsa Owji",
         "ORCID": null,
-        "country": null
+        "country": "IR"
       },
       {
         "author_id": 246654,
@@ -18608,7 +18608,7 @@
         "family_name": "Rezaeimanesh",
         "full_name": "Nasim Rezaeimanesh",
         "ORCID": null,
-        "country": null
+        "country": "IR"
       },
       {
         "author_id": 386350,
@@ -18616,7 +18616,7 @@
         "family_name": "Moghadasi",
         "full_name": "Abdorreza Naser Moghadasi",
         "ORCID": "0000-0002-8598-0911",
-        "country": null
+        "country": "IR"
       }
     ],
     "discovery_date": "2026-08-30T11:26:56.549144Z",
@@ -18733,7 +18733,7 @@
         "family_name": "Hindsholm",
         "full_name": "Amalie Monberg Hindsholm",
         "ORCID": "0000-0002-0049-0842",
-        "country": null
+        "country": "DK"
       },
       {
         "author_id": 213849,
@@ -18741,7 +18741,7 @@
         "family_name": "Langkilde",
         "full_name": "Annika Reynberg Langkilde",
         "ORCID": "0000-0003-0848-5834",
-        "country": null
+        "country": "DK"
       },
       {
         "author_id": 424006,
@@ -18749,7 +18749,7 @@
         "family_name": "Frederiksen",
         "full_name": "Jette Lautrup Frederiksen",
         "ORCID": "0000-0003-1661-7438",
-        "country": null
+        "country": "DK"
       },
       {
         "author_id": 302740,
@@ -18757,7 +18757,7 @@
         "family_name": "Andersen",
         "full_name": "Flemming Littrup Andersen",
         "ORCID": null,
-        "country": null
+        "country": "DK"
       },
       {
         "author_id": 424005,
@@ -18773,7 +18773,7 @@
         "family_name": "Ladefoged",
         "full_name": "Claes Nøhr Ladefoged",
         "ORCID": null,
-        "country": null
+        "country": "DK"
       },
       {
         "author_id": 424007,
@@ -18781,7 +18781,7 @@
         "family_name": "Larsson",
         "full_name": "Henrik Bo Wiberg Larsson",
         "ORCID": "0000-0002-1348-7749",
-        "country": null
+        "country": "DK"
       }
     ],
     "discovery_date": "2026-08-27T17:27:34.093580Z",
@@ -18900,7 +18900,7 @@
         "family_name": "Cucu",
         "full_name": "Laura-Elena Cucu",
         "ORCID": "0009-0000-1544-1325",
-        "country": null
+        "country": "RO"
       },
       {
         "author_id": 532353,
@@ -18924,7 +18924,7 @@
         "family_name": "Ignat",
         "full_name": "Emilian Bogdan Ignat",
         "ORCID": "0000-0002-6952-9741",
-        "country": null
+        "country": "RO"
       },
       {
         "author_id": 532351,
@@ -18932,7 +18932,7 @@
         "family_name": "Săcărescu",
         "full_name": "Alina Săcărescu",
         "ORCID": null,
-        "country": null
+        "country": "RO"
       },
       {
         "author_id": 532352,
@@ -18940,7 +18940,7 @@
         "family_name": "Oancea",
         "full_name": "Andra Oancea",
         "ORCID": "0000-0003-1356-9581",
-        "country": null
+        "country": "RO"
       },
       {
         "author_id": 448490,
@@ -18948,7 +18948,7 @@
         "family_name": "Grosu",
         "full_name": "Cristina Grosu",
         "ORCID": null,
-        "country": null
+        "country": "RO"
       },
       {
         "author_id": 506345,
@@ -18956,7 +18956,7 @@
         "family_name": "Chirica",
         "full_name": "Costin Chirica",
         "ORCID": "0009-0004-4813-8057",
-        "country": null
+        "country": "RO"
       },
       {
         "author_id": 448496,
@@ -18972,7 +18972,7 @@
         "family_name": "Maștaleru",
         "full_name": "Alexandra Maștaleru",
         "ORCID": "0000-0002-0008-9696",
-        "country": null
+        "country": "RO"
       },
       {
         "author_id": 566064,
@@ -18996,7 +18996,7 @@
         "family_name": "Leon",
         "full_name": "Maria Magdalena Leon",
         "ORCID": "0000-0002-5836-1322",
-        "country": null
+        "country": "RO"
       },
       {
         "author_id": 516148,
@@ -19004,7 +19004,7 @@
         "family_name": "Bilcu",
         "full_name": "Robert-Valentin Bilcu",
         "ORCID": null,
-        "country": null
+        "country": "RO"
       }
     ],
     "discovery_date": "2026-08-26T23:27:33.140688Z",
@@ -19220,7 +19220,7 @@
         "family_name": "Shafi",
         "full_name": "Salliah Shafi",
         "ORCID": null,
-        "country": null
+        "country": "IN"
       },
       {
         "author_id": 564856,
@@ -19228,7 +19228,7 @@
         "family_name": "Ansari",
         "full_name": "Gufran Ahmad Ansari",
         "ORCID": null,
-        "country": null
+        "country": "SA"
       }
     ],
     "discovery_date": "2026-08-23T05:27:22.637652Z",
@@ -19346,7 +19346,7 @@
         "family_name": "Chen",
         "full_name": "Longkun Chen",
         "ORCID": "0009-0009-5000-9058",
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 564607,
@@ -19354,7 +19354,7 @@
         "family_name": "Yang",
         "full_name": "Qinqin Yang",
         "ORCID": "0000-0002-8927-3931",
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 564608,
@@ -19362,7 +19362,7 @@
         "family_name": "Huang",
         "full_name": "Shiwei Huang",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 564609,
@@ -19370,7 +19370,7 @@
         "family_name": "Ge",
         "full_name": "Nuowei Ge",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 564610,
@@ -19378,7 +19378,7 @@
         "family_name": "Wu",
         "full_name": "Zejun Wu",
         "ORCID": "0009-0007-9986-3066",
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 564611,
@@ -19386,7 +19386,7 @@
         "family_name": "Zhou",
         "full_name": "Jianjun Zhou",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 564612,
@@ -19394,7 +19394,7 @@
         "family_name": "Bao",
         "full_name": "Jianfeng Bao",
         "ORCID": "0000-0002-8281-9401",
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 564613,
@@ -19402,7 +19402,7 @@
         "family_name": "Bao",
         "full_name": "Lijun Bao",
         "ORCID": "0000-0001-8038-4056",
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 564614,
@@ -19410,7 +19410,7 @@
         "family_name": "Cheng",
         "full_name": "Yuanhao Cheng",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 562018,
@@ -19418,7 +19418,7 @@
         "family_name": "Chen",
         "full_name": "Jianfa Chen",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 562019,
@@ -19426,7 +19426,7 @@
         "family_name": "Cai",
         "full_name": "Shuhui Cai",
         "ORCID": "0000-0003-2767-9490",
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 237917,
@@ -19434,7 +19434,7 @@
         "family_name": "Chen",
         "full_name": "Zhong Chen",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 564615,
@@ -19442,7 +19442,7 @@
         "family_name": "Zhu",
         "full_name": "Liuhong Zhu",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 562020,
@@ -19450,7 +19450,7 @@
         "family_name": "Cai",
         "full_name": "Congbo Cai",
         "ORCID": "0000-0002-0600-8594",
-        "country": null
+        "country": "CN"
       }
     ],
     "discovery_date": "2026-08-22T05:27:24.555054Z",
@@ -19623,7 +19623,7 @@
         "family_name": "Zhou",
         "full_name": "Chicheng Zhou",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 550751,
@@ -19631,7 +19631,7 @@
         "family_name": "Zhu",
         "full_name": "Chunting Zhu",
         "ORCID": "0009-0009-3096-9457",
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 448505,
@@ -19639,7 +19639,7 @@
         "family_name": "Wang",
         "full_name": "Xueying Wang",
         "ORCID": "0000-0002-5804-8993",
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 470400,
@@ -19647,7 +19647,7 @@
         "family_name": "Yang",
         "full_name": "Yang Yang",
         "ORCID": "0000-0001-7432-4735",
-        "country": null
+        "country": "CN"
       },
       {
         "author_id": 564224,
@@ -19655,7 +19655,7 @@
         "family_name": "Wei",
         "full_name": "Jinhuan Wei",
         "ORCID": "0000-0003-2887-1564",
-        "country": null
+        "country": "CN"
       }
     ],
     "discovery_date": "2026-08-21T05:27:12.380939Z",
@@ -19928,7 +19928,7 @@
         "family_name": "Gadhave",
         "full_name": "Dnyandev G. Gadhave",
         "ORCID": "0000-0003-2557-3115",
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 563859,
@@ -19936,7 +19936,7 @@
         "family_name": "Jadhav",
         "full_name": "Ashish B. Jadhav",
         "ORCID": "0009-0006-3139-7487",
-        "country": null
+        "country": "IN"
       },
       {
         "author_id": 563860,
@@ -19944,7 +19944,7 @@
         "family_name": "Waghamode",
         "full_name": "Nitin B. Waghamode",
         "ORCID": null,
-        "country": null
+        "country": "IN"
       },
       {
         "author_id": 563861,
@@ -19952,7 +19952,7 @@
         "family_name": "Khot",
         "full_name": "Shubham Khot",
         "ORCID": "0000-0002-5599-6648",
-        "country": null
+        "country": "IN"
       },
       {
         "author_id": 563862,
@@ -19960,7 +19960,7 @@
         "family_name": "Khan",
         "full_name": "Rajiya Khan",
         "ORCID": null,
-        "country": null
+        "country": "IN"
       },
       {
         "author_id": 563863,
@@ -19968,7 +19968,7 @@
         "family_name": "Hole",
         "full_name": "Ravi Hole",
         "ORCID": null,
-        "country": null
+        "country": "IN"
       },
       {
         "author_id": 563864,
@@ -19976,7 +19976,7 @@
         "family_name": "Dhobale",
         "full_name": "Shankar M. Dhobale",
         "ORCID": "0000-0002-0557-7242",
-        "country": null
+        "country": "IN"
       },
       {
         "author_id": 563865,
@@ -19984,7 +19984,7 @@
         "family_name": "Aswar",
         "full_name": "Manoj Aswar",
         "ORCID": "0000-0001-7159-4326",
-        "country": null
+        "country": "IN"
       },
       {
         "author_id": 352937,
@@ -20213,7 +20213,7 @@
         "family_name": "Bruno",
         "full_name": "Antonio Bruno",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 563866,
@@ -20221,7 +20221,7 @@
         "family_name": "Conti",
         "full_name": "Matteo Conti",
         "ORCID": "0000-0003-2879-2209",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 352258,
@@ -20229,7 +20229,7 @@
         "family_name": "Dolcetti",
         "full_name": "Ettore Dolcetti",
         "ORCID": "0000-0002-4594-4895",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 266354,
@@ -20237,7 +20237,7 @@
         "family_name": "Azzolini",
         "full_name": "Federica Azzolini",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 297083,
@@ -20245,7 +20245,7 @@
         "family_name": "Borrelli",
         "full_name": "Angela Borrelli",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 216490,
@@ -20253,7 +20253,7 @@
         "family_name": "Fantozzi",
         "full_name": "Roberta Fantozzi",
         "ORCID": "0000-0002-7527-575X",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 259045,
@@ -20261,7 +20261,7 @@
         "family_name": "Galifi",
         "full_name": "Giovanni Galifi",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 563867,
@@ -20269,7 +20269,7 @@
         "family_name": "Maccarrone",
         "full_name": "Giuseppe Maccarrone",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 563868,
@@ -20277,7 +20277,7 @@
         "family_name": "Montaguti",
         "full_name": "Luca Montaguti",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 563869,
@@ -20285,7 +20285,7 @@
         "family_name": "Cervigni",
         "full_name": "Marco Cervigni",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 563870,
@@ -20293,7 +20293,7 @@
         "family_name": "Pozzo",
         "full_name": "Maddalena Dal Pozzo",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 403135,
@@ -20309,7 +20309,7 @@
         "family_name": "Finardi",
         "full_name": "Annamaria Finardi",
         "ORCID": "0000-0002-7909-2600",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 207541,
@@ -20317,7 +20317,7 @@
         "family_name": "Marfia",
         "full_name": "Girolama Alessandra Marfia",
         "ORCID": "0000-0001-5863-7758",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 404178,
@@ -20325,7 +20325,7 @@
         "family_name": "Salvetti",
         "full_name": "Marco Salvetti",
         "ORCID": "0000-0002-0501-8803",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 407333,
@@ -20341,7 +20341,7 @@
         "family_name": "Buttari",
         "full_name": "Fabio Buttari",
         "ORCID": "0000-0002-6089-4670",
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 387559,
@@ -20365,7 +20365,7 @@
         "family_name": "Stampanoni Bassi",
         "full_name": "M. Stampanoni Bassi",
         "ORCID": "0000-0003-4664-850X",
-        "country": null
+        "country": "IT"
       }
     ],
     "discovery_date": "2026-08-20T11:29:52.665708Z",
@@ -20483,7 +20483,7 @@
         "family_name": "Lauerer",
         "full_name": "Markus Lauerer",
         "ORCID": "0000-0002-5711-0054",
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 433704,
@@ -20491,7 +20491,7 @@
         "family_name": "Voon",
         "full_name": "Cui Ci Voon",
         "ORCID": "0000-0001-6928-5030",
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 433702,
@@ -20499,7 +20499,7 @@
         "family_name": "McGinnis",
         "full_name": "Julian McGinnis",
         "ORCID": "0009-0000-2224-7600",
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 267973,
@@ -20507,7 +20507,7 @@
         "family_name": "Sepp",
         "full_name": "Dominik Sepp",
         "ORCID": null,
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 564120,
@@ -20515,7 +20515,7 @@
         "family_name": "Meineke",
         "full_name": "Jakob Meineke",
         "ORCID": "0000-0001-8663-1468",
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 433701,
@@ -20523,7 +20523,7 @@
         "family_name": "Wiltgen",
         "full_name": "Tun Wiltgen",
         "ORCID": "0000-0002-2682-3641",
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 433703,
@@ -20531,7 +20531,7 @@
         "family_name": "Berg",
         "full_name": "Ronja Berg",
         "ORCID": "0000-0003-1722-437X",
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 405706,
@@ -20547,7 +20547,7 @@
         "family_name": "Wiestler",
         "full_name": "Benedikt Wiestler",
         "ORCID": "0000-0002-2963-7772",
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 263375,
@@ -20555,7 +20555,7 @@
         "family_name": "Engl",
         "full_name": "Christina Engl",
         "ORCID": null,
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 564121,
@@ -20563,7 +20563,7 @@
         "family_name": "Uibel",
         "full_name": "Paula Uibel",
         "ORCID": "0009-0004-7289-7854",
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 391050,
@@ -20571,7 +20571,7 @@
         "family_name": "Berthele",
         "full_name": "Achim Berthele",
         "ORCID": "0000-0001-9650-6222",
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 405705,
@@ -20587,7 +20587,7 @@
         "family_name": "Hemmer",
         "full_name": "Bernhard Hemmer",
         "ORCID": "0000-0001-5985-6784",
-        "country": null
+        "country": "DE"
       },
       {
         "author_id": 433707,
