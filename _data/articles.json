@@ -1,5 +1,286 @@
 [
   {
+    "article_id": 338120,
+    "title": "Validation of automated brain atrophy and white matter lesion volume assessment using low-field MRI in multiple sclerosis",
+    "summary": "<jats:sec>\n<jats:title>Purpose:</jats:title>\n<jats:p>Brain atrophy has emerged as an important marker of disease progression in multiple sclerosis, closely linked to disability accumulation. Using portable, low-field magnetic resonance imaging combined with an artificial intelligence algorithm, we evaluated brain volumes in patients with multiple sclerosis and examined relationships with disability.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Major findings:</jats:title>\n<jats:p>\n                      Fifty individuals were included in this study, of whom\n                      <jats:italic toggle=\"yes\">n</jats:italic>\n                       = 37 (74%) were female, with a mean age of 46.6 ± 15.3 years, and a median Expanded Disability Status Scale score of 2.0 [interquartile range 0.0, 3.5]. Artificial intelligence–derived volumetric measures were similar between low-field and high-field magnetic resonance imaging for whole brain, cortical gray matter, normal-appearing white matter, and white matter lesion volumes (Pearson\n                      <jats:italic toggle=\"yes\">r</jats:italic>\n                       = 0.85–0.91,\n                      <jats:italic toggle=\"yes\">p</jats:italic>\n                       &lt; 0.0001). In adjusted analyses, total brain volume (odds ratio = 0.99 per mL, 95% confidence interval = 0.984–1.000,\n                      <jats:italic toggle=\"yes\">p</jats:italic>\n                       = 0.043) and normal appearing white matter volume were inversely associated with Expanded Disability Status Scale score (odds ratio = 0.979, 95% confidence interval = 0.962–0.998,\n                      <jats:italic toggle=\"yes\">p</jats:italic>\n                       = 0.027).\n                    </jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Conclusion:</jats:title>\n<jats:p>Combining low-field magnetic resonance imaging with artificial intelligence algorithms enables accurate quantification of brain volumes and white matter lesion in patients with multiple sclerosis comparable to high-field magnetic resonance imaging. After multivariable adjustment, brain volumes were correlated with disability level. Further studies are needed to determine whether low-field magnetic resonance imaging with artificial intelligence imaging analysis could be used to prospectively monitor disease progression among multiple sclerosis patients.</jats:p>\n</jats:sec>",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43188844/?fc=20240915071900&ff=20261215072541&v=2.20.2",
+    "links": {
+      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/43188844/?fc=20240915071900&ff=20261215072541&v=2.20.2"
+    },
+    "published_date": "2026-12-15T11:00:00Z",
+    "sources": [
+      "PubMed | Multiple Sclerosis",
+      "PubMed | MS + AI (broad)",
+      "PubMed | MS + AI (narrow)"
+    ],
+    "teams": [
+      {
+        "id": 1,
+        "name": "Team Gregory",
+        "slug": "team-gregory",
+        "organization": 6,
+        "is_active": true
+      },
+      {
+        "id": 8,
+        "name": "iAIMS",
+        "slug": "iaims",
+        "organization": 6,
+        "is_active": true
+      }
+    ],
+    "subjects": [
+      {
+        "id": 1,
+        "subject_name": "Multiple Sclerosis",
+        "description": "Clinical Trials and Article for MS",
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
+      },
+      {
+        "id": 17,
+        "subject_name": "AI+MS",
+        "description": "",
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
+      }
+    ],
+    "publisher": "SAGE Publications",
+    "container_title": "Multiple Sclerosis Journal",
+    "authors": [
+      {
+        "author_id": 256117,
+        "given_name": "Stephen",
+        "family_name": "Bacchi",
+        "full_name": "Stephen Bacchi",
+        "ORCID": null,
+        "country": "AU"
+      },
+      {
+        "author_id": 447192,
+        "given_name": "Annabel",
+        "family_name": "Sorby-Adams",
+        "full_name": "Annabel Sorby-Adams",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 502056,
+        "given_name": "Matheus",
+        "family_name": "Mochetti",
+        "full_name": "Matheus Mochetti",
+        "ORCID": null,
+        "country": "US"
+      },
+      {
+        "author_id": 447193,
+        "given_name": "Jennifer",
+        "family_name": "Guo",
+        "full_name": "Jennifer Guo",
+        "ORCID": null,
+        "country": "US"
+      },
+      {
+        "author_id": 612669,
+        "given_name": "Ava",
+        "family_name": "Farnan",
+        "full_name": "Ava Farnan",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 612670,
+        "given_name": "Amelia",
+        "family_name": "Demopoulos",
+        "full_name": "Amelia Demopoulos",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 612671,
+        "given_name": "Jonathan W.",
+        "family_name": "Ramirez",
+        "full_name": "Jonathan W. Ramirez",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 612672,
+        "given_name": "Dina",
+        "family_name": "Zemlyanker",
+        "full_name": "Dina Zemlyanker",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 505161,
+        "given_name": "Adam",
+        "family_name": "de Havenon",
+        "full_name": "Adam de Havenon",
+        "ORCID": "0000-0001-8178-8597",
+        "country": "US"
+      },
+      {
+        "author_id": 612673,
+        "given_name": "Kevin N.",
+        "family_name": "Sheth",
+        "full_name": "Kevin N. Sheth",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 405224,
+        "given_name": "Erin E.",
+        "family_name": "Longbrake",
+        "full_name": "Erin E. Longbrake",
+        "ORCID": "0000-0002-1179-3937",
+        "country": "US"
+      },
+      {
+        "author_id": 447200,
+        "given_name": "Matthew S.",
+        "family_name": "Rosen",
+        "full_name": "Matthew S. Rosen",
+        "ORCID": null,
+        "country": "US"
+      },
+      {
+        "author_id": 612674,
+        "given_name": "J. Eugenio",
+        "family_name": "Iglesias",
+        "full_name": "J. Eugenio Iglesias",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 426653,
+        "given_name": "Farrah J",
+        "family_name": "Mateen",
+        "full_name": "Farrah J Mateen",
+        "ORCID": "0000-0002-4293-8115",
+        "country": "US"
+      },
+      {
+        "author_id": 502063,
+        "given_name": "W. Taylor",
+        "family_name": "Kimberly",
+        "full_name": "W. Taylor Kimberly",
+        "ORCID": "0000-0002-2519-8530",
+        "country": "US"
+      }
+    ],
+    "discovery_date": "2026-12-15T12:26:11.382959Z",
+    "last_updated": "2026-12-15T12:29:35.846175Z",
+    "article_subject_relevances": [],
+    "doi": "10.1177/13524585261500989",
+    "pmid": "43188844",
+    "pmcid": null,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "mesh": [],
+    "keywords": [
+      "artificial intelligence",
+      "brain volume",
+      "machine learning",
+      "magnetic resonance imaging",
+      "multiple sclerosis"
+    ],
+    "access": "unknown",
+    "categories": [
+      {
+        "id": 89,
+        "category_name": "Myelin",
+        "category_description": "Published research and clinical trials for myelin.\r\n\r\nThis category includes research on myelin structure, myelin sheath repair, remyelination processes, demyelination mechanisms, and myelin regeneration therapies. Key research areas include oligodendrocytes, oligodendrocyte progenitor cells (OPCs), Schwann cells, white matter pathology, CNS and PNS myelin, myelin proteins (MBP, PLP, MOG), and therapeutic approaches for myelin repair and remyelination.\r\n\r\nSearch terms: myelin,myelin sheath,myelin repair,remyelination,demyelination,myelin regeneration,axonal myelination,myelin integrity,oligodendrocytes,oligodendrocyte progenitor cells,OPCs,Schwann cells,white matter,CNS myelin,PNS myelin,myelin basic protein,MBP,proteolipid protein,PLP,myelin oligodendrocyte glycoprotein,MOG,galactocerebroside,myelin-associated glycoprotein,MAG,myelin repair therapy,remyelination agents,demyelination treatment,remyelination therapy,remyelination drug,CNS regeneration,neuroregeneration,myelin-promoting treatment.",
+        "category_slug": "myelin",
+        "category_terms": [
+          "myelin",
+          "myelin sheath",
+          "myelin repair",
+          "remyelination",
+          "demyelination",
+          "myelin regeneration",
+          "axonal myelination",
+          "myelin integrity",
+          "oligodendrocytes",
+          "oligodendrocyte progenitor cells",
+          "OPCs",
+          "Schwann cells",
+          "white matter",
+          "CNS myelin",
+          "PNS myelin",
+          "myelin basic protein",
+          "MBP",
+          "proteolipid protein",
+          "PLP",
+          "myelin oligodendrocyte glycoprotein",
+          "MOG",
+          "galactocerebroside",
+          "myelin-associated glycoprotein",
+          "MAG",
+          "myelin repair therapy",
+          "remyelination agents",
+          "demyelination treatment",
+          "remyelination therapy",
+          "remyelination drug",
+          "CNS regeneration",
+          "neuroregeneration",
+          "myelin-promoting treatment",
+          "remyelination",
+          "neural repair"
+        ],
+        "category_exclude_terms": [],
+        "category_type": "automatic",
+        "modality": "research_topic"
+      }
+    ],
+    "ml_predictions": [
+      {
+        "id": 348659,
+        "algorithm": "pubmed_bert",
+        "model_version": "20260705_2",
+        "probability_score": 4.0523638745071366e-05,
+        "predicted_relevant": false,
+        "created_date": "2026-12-15T13:06:33.912092Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      },
+      {
+        "id": 348679,
+        "algorithm": "lgbm_tfidf",
+        "model_version": "20260705",
+        "probability_score": 0.023155550234030934,
+        "predicted_relevant": false,
+        "created_date": "2026-12-15T13:06:35.052304Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      },
+      {
+        "id": 348699,
+        "algorithm": "lstm",
+        "model_version": "20260705_2",
+        "probability_score": 0.0018327313009649515,
+        "predicted_relevant": false,
+        "created_date": "2026-12-15T13:06:37.276665Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      }
+    ],
+    "ml_score": 0.008342935057913652,
+    "clinical_trials": []
+  },
+  {
     "article_id": 337580,
     "title": "Comment on “Large language model–enhanced decision tree framework for identifying multiple sclerosis diagnoses from clinical documentation”",
     "summary": "<div><p>Mult Scler Relat Disord. 2026 Nov 21;118:108093. doi: 10.1016/j.msard.2026.108093. Online ahead of print.</p><p><b>NO ABSTRACT</b></p><p>PMID:<a href=\"https://pubmed.ncbi.nlm.nih.gov/43171786/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1BcJI_Rc2aE63Ua-t3gl15SmXX-8TV87zIWQkV8W1THnDMqUZe&amp;fc=20240915071900&amp;ff=20261212012540&amp;v=2.20.2\">43171786</a> | DOI:<a href=\"https://doi.org/10.1016/j.msard.2026.108093\">10.1016/j.msard.2026.108093</a></p></div>",
@@ -34,13 +315,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Elsevier BV",
@@ -72,6 +357,7 @@
       }
     ],
     "discovery_date": "2026-12-12T06:25:59.130990Z",
+    "last_updated": "2026-12-12T06:28:33.398367Z",
     "article_subject_relevances": [],
     "doi": "10.1016/j.msard.2026.108093",
     "pmid": "43171786",
@@ -177,19 +463,25 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 16,
         "subject_name": "Oligodendroglia & Myelin Repair",
         "description": "",
-        "team_id": 7
+        "team_id": 7,
+        "created_at": "2026-10-17T23:34:54.435054Z",
+        "updated_at": "2026-10-17T23:34:54.435054Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Frontiers Media SA",
@@ -205,6 +497,7 @@
       }
     ],
     "discovery_date": "2026-12-06T06:26:12.403679Z",
+    "last_updated": "2026-12-07T00:25:27.757166Z",
     "article_subject_relevances": [],
     "doi": "10.3389/fcell.2026.1963036",
     "pmid": "43140768",
@@ -325,13 +618,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Elsevier BV",
@@ -419,6 +716,7 @@
       }
     ],
     "discovery_date": "2026-12-07T06:31:47.532354Z",
+    "last_updated": "2026-12-07T18:25:40.115110Z",
     "article_subject_relevances": [],
     "doi": "10.1016/j.msard.2026.108128",
     "pmid": "43144628",
@@ -507,7 +805,9 @@
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Elsevier BV",
@@ -659,6 +959,7 @@
       }
     ],
     "discovery_date": "2026-12-09T12:31:03.469747Z",
+    "last_updated": "2026-12-09T12:31:07.578284Z",
     "article_subject_relevances": [],
     "doi": "10.1016/j.msard.2026.108127",
     "pmid": "43153776",
@@ -715,13 +1016,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Frontiers Media SA",
@@ -809,6 +1114,7 @@
       }
     ],
     "discovery_date": "2026-12-03T18:26:12.845831Z",
+    "last_updated": "2026-12-03T18:32:18.656045Z",
     "article_subject_relevances": [],
     "doi": "10.3389/fneur.2026.1976979",
     "pmid": "43128793",
@@ -957,13 +1263,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Elsevier BV",
@@ -1027,6 +1337,7 @@
       }
     ],
     "discovery_date": "2026-12-03T06:25:52.569198Z",
+    "last_updated": "2026-12-03T13:43:58.631287Z",
     "article_subject_relevances": [],
     "doi": "10.1016/j.cmpb.2026.109734",
     "pmid": "43126110",
@@ -1142,13 +1453,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Frontiers Media SA",
@@ -1188,6 +1503,7 @@
       }
     ],
     "discovery_date": "2026-11-27T18:25:59.453981Z",
+    "last_updated": "2026-11-28T06:25:52.841776Z",
     "article_subject_relevances": [],
     "doi": "10.3389/fnins.2026.1975285",
     "pmid": "43101478",
@@ -1333,13 +1649,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "MDPI AG",
@@ -1411,6 +1731,7 @@
       }
     ],
     "discovery_date": "2026-11-26T12:26:40.658639Z",
+    "last_updated": "2026-11-26T12:32:59.704297Z",
     "article_subject_relevances": [],
     "doi": "10.3390/pharmaceutics18111485",
     "pmid": "43093769",
@@ -1562,13 +1883,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "MIT Press",
@@ -1704,6 +2029,7 @@
       }
     ],
     "discovery_date": "2026-11-26T18:26:08.195486Z",
+    "last_updated": "2026-11-27T00:25:37.385815Z",
     "article_subject_relevances": [],
     "doi": "10.1162/NETN.a.592",
     "pmid": "43095293",
@@ -1801,13 +2127,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "BMJ",
@@ -1847,6 +2177,7 @@
       }
     ],
     "discovery_date": "2026-11-27T06:26:05.884433Z",
+    "last_updated": "2026-11-27T06:28:47.688237Z",
     "article_subject_relevances": [],
     "doi": "10.1136/jnnp-2026-339729",
     "pmid": "43098720",
@@ -1942,13 +2273,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Bentham Science Publishers Ltd.",
@@ -2020,6 +2355,7 @@
       }
     ],
     "discovery_date": "2026-11-25T12:26:20.941165Z",
+    "last_updated": "2026-11-25T12:30:41.765490Z",
     "article_subject_relevances": [],
     "doi": "10.2174/0118715273515250261116101338",
     "pmid": "43079844",
@@ -2209,7 +2545,9 @@
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "MDPI AG",
@@ -2321,6 +2659,7 @@
       }
     ],
     "discovery_date": "2026-12-12T12:29:39.922411Z",
+    "last_updated": "2026-12-12T12:29:41.677027Z",
     "article_subject_relevances": [],
     "doi": "10.3390/ijms272310602",
     "pmid": "43176040",
@@ -2379,13 +2718,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Springer Science and Business Media LLC",
@@ -2441,6 +2784,7 @@
       }
     ],
     "discovery_date": "2026-11-20T12:25:34.840187Z",
+    "last_updated": "2026-11-21T18:25:38.331146Z",
     "article_subject_relevances": [],
     "doi": "10.1007/s00234-026-04272-6",
     "pmid": "43062681",
@@ -2530,7 +2874,9 @@
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "MDPI AG",
@@ -2594,6 +2940,7 @@
       }
     ],
     "discovery_date": "2026-11-26T12:32:41.881499Z",
+    "last_updated": "2026-11-26T12:32:59.906983Z",
     "article_subject_relevances": [],
     "doi": "10.3390/diagnostics16223888",
     "pmid": "43088969",
@@ -2647,7 +2994,9 @@
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "MDPI AG",
@@ -2687,6 +3036,7 @@
       }
     ],
     "discovery_date": "2026-11-26T12:32:47.308654Z",
+    "last_updated": "2026-11-26T12:33:00.111225Z",
     "article_subject_relevances": [],
     "doi": "10.3390/diagnostics16223867",
     "pmid": "43088948",
@@ -2735,7 +3085,9 @@
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "MDPI AG",
@@ -2823,6 +3175,7 @@
       }
     ],
     "discovery_date": "2026-11-26T12:32:49.937109Z",
+    "last_updated": "2026-11-26T12:33:00.376380Z",
     "article_subject_relevances": [],
     "doi": "10.3390/diagnostics16223866",
     "pmid": "43088947",
@@ -2880,13 +3233,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "MDPI AG",
@@ -2934,6 +3291,7 @@
       }
     ],
     "discovery_date": "2026-11-14T12:26:33.988697Z",
+    "last_updated": "2026-11-15T00:25:26.773691Z",
     "article_subject_relevances": [],
     "doi": "10.3390/diagnostics16213539",
     "pmid": "43028410",
@@ -3038,19 +3396,25 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 12,
         "subject_name": "Neuroinflammation",
         "description": "Peripheral Inflammation - CNS",
-        "team_id": 6
+        "team_id": 6,
+        "created_at": "2022-09-14T15:35:19.909417Z",
+        "updated_at": null
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Frontiers Media SA",
@@ -3066,6 +3430,7 @@
       }
     ],
     "discovery_date": "2026-11-13T18:26:29.734463Z",
+    "last_updated": "2026-11-15T00:26:13.166906Z",
     "article_subject_relevances": [],
     "doi": "10.3389/fmedt.2026.1958917",
     "pmid": "43022201",
@@ -3164,13 +3529,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Frontiers Media SA",
@@ -3194,6 +3563,7 @@
       }
     ],
     "discovery_date": "2026-11-13T18:26:04.934177Z",
+    "last_updated": "2026-11-14T06:25:41.500489Z",
     "article_subject_relevances": [],
     "doi": "10.3389/fmed.2026.1812134",
     "pmid": "43022614",
@@ -3295,13 +3665,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Springer Science and Business Media LLC",
@@ -3405,6 +3779,7 @@
       }
     ],
     "discovery_date": "2026-11-12T12:25:22.830348Z",
+    "last_updated": "2026-11-14T00:25:34.596191Z",
     "article_subject_relevances": [],
     "doi": "10.1007/s12021-026-09827-9",
     "pmid": "43018840",
@@ -3624,13 +3999,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Bentham Science Publishers Ltd.",
@@ -3678,6 +4057,7 @@
       }
     ],
     "discovery_date": "2026-11-11T18:25:55.437486Z",
+    "last_updated": "2026-11-12T00:25:50.534859Z",
     "article_subject_relevances": [],
     "doi": "10.2174/0115734056523075261026051524",
     "pmid": "43012281",
@@ -3799,13 +4179,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Elsevier BV",
@@ -3837,6 +4221,7 @@
       }
     ],
     "discovery_date": "2026-11-10T06:26:11.630487Z",
+    "last_updated": "2026-11-10T12:26:16.787797Z",
     "article_subject_relevances": [],
     "doi": "10.1016/j.jneuroim.2026.579117",
     "pmid": "43002898",
@@ -3941,19 +4326,25 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 16,
         "subject_name": "Oligodendroglia & Myelin Repair",
         "description": "",
-        "team_id": 7
+        "team_id": 7,
+        "created_at": "2026-10-17T23:34:54.435054Z",
+        "updated_at": "2026-10-17T23:34:54.435054Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Elsevier BV",
@@ -3985,6 +4376,7 @@
       }
     ],
     "discovery_date": "2026-11-08T06:25:55.969625Z",
+    "last_updated": "2026-11-09T12:25:56.440249Z",
     "article_subject_relevances": [],
     "doi": "10.1016/j.jneuroim.2026.579120",
     "pmid": "42998510",
@@ -4154,19 +4546,25 @@
         "id": 12,
         "subject_name": "Neuroinflammation",
         "description": "Peripheral Inflammation - CNS",
-        "team_id": 6
+        "team_id": 6,
+        "created_at": "2022-09-14T15:35:19.909417Z",
+        "updated_at": null
       },
       {
         "id": 16,
         "subject_name": "Oligodendroglia & Myelin Repair",
         "description": "",
-        "team_id": 7
+        "team_id": 7,
+        "created_at": "2026-10-17T23:34:54.435054Z",
+        "updated_at": "2026-10-17T23:34:54.435054Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Frontiers Media SA",
@@ -4254,6 +4652,7 @@
       }
     ],
     "discovery_date": "2026-11-08T06:27:21.713495Z",
+    "last_updated": "2026-11-11T00:27:14.030313Z",
     "article_subject_relevances": [],
     "doi": "10.3389/fonc.2026.1908830",
     "pmid": "42996505",
@@ -4314,13 +4713,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Wiley",
@@ -4456,6 +4859,7 @@
       }
     ],
     "discovery_date": "2026-11-06T18:25:40.298570Z",
+    "last_updated": "2026-11-08T00:25:28.130667Z",
     "article_subject_relevances": [],
     "doi": "10.1002/brb3.71873",
     "pmid": "42992946",
@@ -4583,7 +4987,9 @@
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "MDPI AG",
@@ -4655,6 +5061,7 @@
       }
     ],
     "discovery_date": "2026-11-26T12:32:58.268775Z",
+    "last_updated": "2026-11-26T12:33:01.126967Z",
     "article_subject_relevances": [],
     "doi": "10.3390/bioengineering13111315",
     "pmid": "43088040",
@@ -4713,13 +5120,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Ovid Technologies (Wolters Kluwer Health)",
@@ -4775,6 +5186,7 @@
       }
     ],
     "discovery_date": "2026-11-05T18:25:48.267617Z",
+    "last_updated": "2026-11-06T00:26:06.975588Z",
     "article_subject_relevances": [],
     "doi": "10.4103/jrms.jrms_151_26",
     "pmid": "42985656",
@@ -4870,13 +5282,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Elsevier BV",
@@ -4980,6 +5396,7 @@
       }
     ],
     "discovery_date": "2026-11-05T06:26:22.127567Z",
+    "last_updated": "2026-11-05T18:30:05.766596Z",
     "article_subject_relevances": [],
     "doi": "10.1016/j.compbiomed.2026.112041",
     "pmid": "42981649",
@@ -5118,13 +5535,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Frontiers Media SA",
@@ -5164,13 +5585,16 @@
       }
     ],
     "discovery_date": "2026-11-04T12:25:52.903305Z",
+    "last_updated": "2026-11-04T18:26:37.392947Z",
     "article_subject_relevances": [
       {
         "subject": {
           "id": 1,
           "subject_name": "Multiple Sclerosis",
           "description": "Clinical Trials and Article for MS",
-          "team_id": 1
+          "team_id": 1,
+          "created_at": "2021-01-03T01:00:00Z",
+          "updated_at": "2026-10-25T19:29:30.294299Z"
         },
         "is_relevant": false
       }
@@ -5310,7 +5734,9 @@
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "MDPI AG",
@@ -5326,6 +5752,7 @@
       }
     ],
     "discovery_date": "2026-11-26T12:32:52.954047Z",
+    "last_updated": "2026-11-26T12:33:00.565085Z",
     "article_subject_relevances": [],
     "doi": "10.3390/cimb48111163",
     "pmid": "43088464",
@@ -5388,13 +5815,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Informa UK Limited",
@@ -5498,6 +5929,7 @@
       }
     ],
     "discovery_date": "2026-11-02T12:26:07.321280Z",
+    "last_updated": "2026-11-03T06:26:21.027056Z",
     "article_subject_relevances": [],
     "doi": "10.1080/17582024.2026.2752856",
     "pmid": "42968545",
@@ -5597,13 +6029,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Springer Science and Business Media LLC",
@@ -5627,6 +6063,7 @@
       }
     ],
     "discovery_date": "2026-11-02T06:25:29.055526Z",
+    "last_updated": "2026-11-04T18:26:36.980624Z",
     "article_subject_relevances": [],
     "doi": "10.1007/s40203-026-00785-3",
     "pmid": "42978999",
@@ -5747,19 +6184,25 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 16,
         "subject_name": "Oligodendroglia & Myelin Repair",
         "description": "",
-        "team_id": 7
+        "team_id": 7,
+        "created_at": "2026-10-17T23:34:54.435054Z",
+        "updated_at": "2026-10-17T23:34:54.435054Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Springer Science and Business Media LLC",
@@ -5775,6 +6218,7 @@
       }
     ],
     "discovery_date": "2026-10-31T06:25:24.652316Z",
+    "last_updated": "2026-11-02T12:25:50.953467Z",
     "article_subject_relevances": [],
     "doi": "10.1007/s10142-026-02097-3",
     "pmid": "42963434",
@@ -5913,13 +6357,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "S. Karger AG",
@@ -5983,6 +6431,7 @@
       }
     ],
     "discovery_date": "2026-10-30T18:26:24.860873Z",
+    "last_updated": "2026-10-31T00:25:43.064076Z",
     "article_subject_relevances": [],
     "doi": "10.1159/dib/acpag001",
     "pmid": "42960104",
@@ -6079,13 +6528,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Oxford University Press (OUP)",
@@ -6125,6 +6578,7 @@
       }
     ],
     "discovery_date": "2026-10-28T18:26:28.968785Z",
+    "last_updated": "2026-10-29T06:26:08.340050Z",
     "article_subject_relevances": [],
     "doi": "10.1093/braincomms/fcag397",
     "pmid": "42948274",
@@ -6221,13 +6675,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "MDPI AG",
@@ -6275,6 +6733,7 @@
       }
     ],
     "discovery_date": "2026-10-27T18:25:51.602358Z",
+    "last_updated": "2026-11-27T00:31:17.907253Z",
     "article_subject_relevances": [],
     "doi": "10.3390/s26206582",
     "pmid": "42944443",
@@ -6418,13 +6877,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "MDPI AG",
@@ -6464,6 +6927,7 @@
       }
     ],
     "discovery_date": "2026-10-27T00:26:14.149790Z",
+    "last_updated": "2026-10-27T00:28:56.394286Z",
     "article_subject_relevances": [],
     "doi": "10.3390/jimaging12100472",
     "pmid": "42930623",
@@ -6565,13 +7029,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Ovid Technologies (Wolters Kluwer Health)",
@@ -6611,6 +7079,7 @@
       }
     ],
     "discovery_date": "2026-10-26T18:26:06.987324Z",
+    "last_updated": "2026-10-26T18:28:25.680855Z",
     "article_subject_relevances": [],
     "doi": "10.1097/WCO.0000000000001529",
     "pmid": "42929321",
@@ -6769,13 +7238,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "MDPI AG",
@@ -6839,6 +7312,7 @@
       }
     ],
     "discovery_date": "2026-10-27T00:26:11.229708Z",
+    "last_updated": "2026-10-27T00:28:56.202476Z",
     "article_subject_relevances": [],
     "doi": "10.3390/jimaging12100482",
     "pmid": "42930633",
@@ -6940,13 +7414,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "MDPI AG",
@@ -7082,6 +7560,7 @@
       }
     ],
     "discovery_date": "2026-10-27T00:26:08.133876Z",
+    "last_updated": "2026-10-27T06:26:09.532101Z",
     "article_subject_relevances": [],
     "doi": "10.3390/jimaging12100510",
     "pmid": "42930661",
@@ -7178,13 +7657,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "MDPI AG",
@@ -7248,6 +7731,7 @@
       }
     ],
     "discovery_date": "2026-10-27T00:25:49.265833Z",
+    "last_updated": "2026-10-27T06:26:08.366925Z",
     "article_subject_relevances": [],
     "doi": "10.3390/vision10040078",
     "pmid": "42931616",
@@ -7338,7 +7822,9 @@
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "MDPI AG",
@@ -7418,6 +7904,7 @@
       }
     ],
     "discovery_date": "2026-11-26T12:32:55.407281Z",
+    "last_updated": "2026-11-26T12:33:00.827095Z",
     "article_subject_relevances": [],
     "doi": "10.3390/brainsci16111160",
     "pmid": "43088276",
@@ -7477,13 +7964,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Springer Science and Business Media LLC",
@@ -7523,6 +8014,7 @@
       }
     ],
     "discovery_date": "2026-10-24T11:26:12.326420Z",
+    "last_updated": "2026-10-25T06:26:11.301075Z",
     "article_subject_relevances": [],
     "doi": "10.7759/cureus.116756",
     "pmid": "42920457",
@@ -7624,13 +8116,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Springer Science and Business Media LLC",
@@ -7710,6 +8206,7 @@
       }
     ],
     "discovery_date": "2026-10-23T17:25:30.252740Z",
+    "last_updated": "2026-12-15T12:26:41.313559Z",
     "article_subject_relevances": [],
     "doi": "10.1038/s41467-026-75827-7",
     "pmid": "43078850",
@@ -7921,13 +8418,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Consortium of Multiple Sclerosis Centers",
@@ -7983,6 +8484,7 @@
       }
     ],
     "discovery_date": "2026-10-22T17:27:56.630758Z",
+    "last_updated": "2026-10-22T23:30:12.044408Z",
     "article_subject_relevances": [],
     "doi": "10.7224/1537-2073.2024-051",
     "pmid": "42903003",
@@ -8069,7 +8571,9 @@
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "MDPI AG",
@@ -8181,6 +8685,7 @@
       }
     ],
     "discovery_date": "2026-10-27T18:31:51.849316Z",
+    "last_updated": "2026-11-27T00:31:15.114555Z",
     "article_subject_relevances": [],
     "doi": "10.3390/biom16101524",
     "pmid": "42939778",
@@ -8317,7 +8822,9 @@
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "MDPI AG",
@@ -8357,6 +8864,7 @@
       }
     ],
     "discovery_date": "2026-10-27T18:31:55.133500Z",
+    "last_updated": "2026-10-27T18:31:58.026723Z",
     "article_subject_relevances": [],
     "doi": "10.3390/cimb48101077",
     "pmid": "42939615",
@@ -8414,13 +8922,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Oxford University Press (OUP)",
@@ -8452,6 +8964,7 @@
       }
     ],
     "discovery_date": "2026-10-18T23:26:50.034148Z",
+    "last_updated": "2026-10-19T15:17:12.704154Z",
     "article_subject_relevances": [],
     "doi": "10.1093/bib/bbag568",
     "pmid": "42893563",
@@ -8631,13 +9144,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Frontiers Media SA",
@@ -8669,6 +9186,7 @@
       }
     ],
     "discovery_date": "2026-10-14T17:26:47.334153Z",
+    "last_updated": "2026-10-21T21:25:58.810775Z",
     "article_subject_relevances": [],
     "doi": "10.3389/fradi.2026.1868811",
     "pmid": "42871143",
@@ -8811,13 +9329,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "SAGE Publications",
@@ -9049,6 +9571,7 @@
       }
     ],
     "discovery_date": "2026-10-14T23:27:32.467773Z",
+    "last_updated": "2026-10-21T21:25:58.610277Z",
     "article_subject_relevances": [],
     "doi": "10.1177/13524585261492525",
     "pmid": "42873203",
@@ -9156,19 +9679,25 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 16,
         "subject_name": "Oligodendroglia & Myelin Repair",
         "description": "",
-        "team_id": 7
+        "team_id": 7,
+        "created_at": "2026-10-17T23:34:54.435054Z",
+        "updated_at": "2026-10-17T23:34:54.435054Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Springer Science and Business Media LLC",
@@ -9248,13 +9777,16 @@
       }
     ],
     "discovery_date": "2026-10-13T17:26:58.973421Z",
+    "last_updated": "2026-11-21T00:30:33.848020Z",
     "article_subject_relevances": [
       {
         "subject": {
           "id": 13,
           "subject_name": "Alzheimer's Disease",
           "description": "Clinical Trials for Alzheimer's Disease",
-          "team_id": 1
+          "team_id": 1,
+          "created_at": "2021-08-27T18:48:30Z",
+          "updated_at": "2026-10-25T19:29:40.143550Z"
         },
         "is_relevant": null
       },
@@ -9263,7 +9795,9 @@
           "id": 1,
           "subject_name": "Multiple Sclerosis",
           "description": "Clinical Trials and Article for MS",
-          "team_id": 1
+          "team_id": 1,
+          "created_at": "2021-01-03T01:00:00Z",
+          "updated_at": "2026-10-25T19:29:30.294299Z"
         },
         "is_relevant": null
       },
@@ -9272,7 +9806,9 @@
           "id": 16,
           "subject_name": "Oligodendroglia & Myelin Repair",
           "description": "",
-          "team_id": 7
+          "team_id": 7,
+          "created_at": "2026-10-17T23:34:54.435054Z",
+          "updated_at": "2026-10-17T23:34:54.435054Z"
         },
         "is_relevant": null
       },
@@ -9281,7 +9817,9 @@
           "id": 14,
           "subject_name": "Parkinson's Disease",
           "description": "All Clinical Trials for Parkinson's Disease across WHO and CTGov",
-          "team_id": 1
+          "team_id": 1,
+          "created_at": "2026-06-08T16:47:29.451207Z",
+          "updated_at": "2026-10-31T12:47:50.152609Z"
         },
         "is_relevant": null
       }
@@ -9478,13 +10016,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Elsevier BV",
@@ -9540,6 +10082,7 @@
       }
     ],
     "discovery_date": "2026-10-10T05:26:53.766033Z",
+    "last_updated": "2026-10-21T21:25:59.245941Z",
     "article_subject_relevances": [],
     "doi": "10.1016/j.gene.2026.150441",
     "pmid": "42855088",
@@ -9752,13 +10295,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Frontiers Media SA",
@@ -9782,6 +10329,7 @@
       }
     ],
     "discovery_date": "2026-10-08T17:27:01.509874Z",
+    "last_updated": "2026-10-21T21:25:59.777795Z",
     "article_subject_relevances": [],
     "doi": "10.3389/fmed.2026.1907567",
     "pmid": "42846083",
@@ -9880,13 +10428,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Springer Science and Business Media LLC",
@@ -9918,6 +10470,7 @@
       }
     ],
     "discovery_date": "2026-10-07T11:27:40.407842Z",
+    "last_updated": "2026-11-21T00:30:33.999851Z",
     "article_subject_relevances": [],
     "doi": "10.1007/s40120-026-01030-x",
     "pmid": "42839215",
@@ -10007,7 +10560,9 @@
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "MDPI AG",
@@ -10071,6 +10626,7 @@
       }
     ],
     "discovery_date": "2026-10-27T18:31:48.825752Z",
+    "last_updated": "2026-10-27T18:31:57.722376Z",
     "article_subject_relevances": [],
     "doi": "10.3390/biomedicines14102262",
     "pmid": "42940068",
@@ -10129,13 +10685,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "American Chemical Society (ACS)",
@@ -10159,6 +10719,7 @@
       }
     ],
     "discovery_date": "2026-10-02T17:27:08.512901Z",
+    "last_updated": "2026-10-21T21:26:00.392713Z",
     "article_subject_relevances": [],
     "doi": "10.1021/acsomega.6c06047",
     "pmid": "42825120",
@@ -10263,13 +10824,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Elsevier BV",
@@ -10357,6 +10922,7 @@
       }
     ],
     "discovery_date": "2026-10-02T17:27:26.725853Z",
+    "last_updated": "2026-10-21T21:26:00.647049Z",
     "article_subject_relevances": [],
     "doi": "10.1016/j.plabm.2026.e00553",
     "pmid": "42824704",
@@ -10454,13 +11020,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "openRxiv",
@@ -10572,6 +11142,7 @@
       }
     ],
     "discovery_date": "2026-10-01T23:27:00.322111Z",
+    "last_updated": "2026-10-21T21:26:00.891375Z",
     "article_subject_relevances": [],
     "doi": "10.64898/2026.09.03.26362180",
     "pmid": "42818837",
@@ -10709,13 +11280,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Elsevier BV",
@@ -10755,6 +11330,7 @@
       }
     ],
     "discovery_date": "2026-09-30T05:27:18.102163Z",
+    "last_updated": "2026-10-21T21:26:01.128788Z",
     "article_subject_relevances": [],
     "doi": "10.1016/j.msard.2026.107944",
     "pmid": "42810045",
@@ -10915,19 +11491,25 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 16,
         "subject_name": "Oligodendroglia & Myelin Repair",
         "description": "",
-        "team_id": 7
+        "team_id": 7,
+        "created_at": "2026-10-17T23:34:54.435054Z",
+        "updated_at": "2026-10-17T23:34:54.435054Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "American Medical Association (AMA)",
@@ -11111,6 +11693,7 @@
       }
     ],
     "discovery_date": "2026-09-28T23:26:50.878427Z",
+    "last_updated": "2026-10-21T21:26:01.667772Z",
     "article_subject_relevances": [],
     "doi": "10.1001/jamaneurol.2026.3196",
     "pmid": "42804180",
@@ -11239,7 +11822,9 @@
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Informa UK Limited",
@@ -11303,6 +11888,7 @@
       }
     ],
     "discovery_date": "2026-10-21T20:11:39.304184Z",
+    "last_updated": "2026-10-21T21:26:01.388686Z",
     "article_subject_relevances": [],
     "doi": "10.1080/16078454.2026.2737562",
     "pmid": "42804656",
@@ -11468,13 +12054,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Public Library of Science (PLoS)",
@@ -11626,6 +12216,7 @@
       }
     ],
     "discovery_date": "2026-09-25T23:26:52.978449Z",
+    "last_updated": "2026-10-21T21:26:02.545562Z",
     "article_subject_relevances": [],
     "doi": "10.1371/journal.pdig.0001722",
     "pmid": "42789556",
@@ -11717,13 +12308,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Springer Science and Business Media LLC",
@@ -11827,6 +12422,7 @@
       }
     ],
     "discovery_date": "2026-09-25T23:26:07.816442Z",
+    "last_updated": "2026-10-21T21:26:02.088608Z",
     "article_subject_relevances": [],
     "doi": "10.1007/s10278-026-02336-w",
     "pmid": "42791470",
@@ -11924,13 +12520,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "JMIR Publications Inc.",
@@ -11962,6 +12562,7 @@
       }
     ],
     "discovery_date": "2026-09-25T05:28:05.205433Z",
+    "last_updated": "2026-10-21T21:26:02.974524Z",
     "article_subject_relevances": [],
     "doi": "10.2196/87806",
     "pmid": "42785740",
@@ -12125,13 +12726,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Baishideng Publishing Group Inc.",
@@ -12171,6 +12776,7 @@
       }
     ],
     "discovery_date": "2026-09-24T23:27:17.360804Z",
+    "last_updated": "2026-10-21T21:26:03.643286Z",
     "article_subject_relevances": [],
     "doi": "10.5493/wjem.126036",
     "pmid": "42780607",
@@ -12268,13 +12874,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Elsevier BV",
@@ -12322,6 +12932,7 @@
       }
     ],
     "discovery_date": "2026-09-25T05:28:17.419995Z",
+    "last_updated": "2026-10-21T21:26:03.304304Z",
     "article_subject_relevances": [],
     "doi": "10.1016/j.msard.2026.107937",
     "pmid": "42785003",
@@ -12487,19 +13098,25 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 12,
         "subject_name": "Neuroinflammation",
         "description": "Peripheral Inflammation - CNS",
-        "team_id": 6
+        "team_id": 6,
+        "created_at": "2022-09-14T15:35:19.909417Z",
+        "updated_at": null
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "BMJ",
@@ -12683,6 +13300,7 @@
       }
     ],
     "discovery_date": "2026-09-24T05:25:31.665577Z",
+    "last_updated": "2026-10-21T21:26:04.044094Z",
     "article_subject_relevances": [],
     "doi": "10.1136/bmjopen-2026-120552",
     "pmid": "42778239",
@@ -12880,13 +13498,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Oxford University Press (OUP)",
@@ -12982,6 +13604,7 @@
       }
     ],
     "discovery_date": "2026-09-23T11:27:33.116256Z",
+    "last_updated": "2026-10-21T21:26:04.384747Z",
     "article_subject_relevances": [],
     "doi": "10.1093/brain/awag320",
     "pmid": "42773544",
@@ -13247,19 +13870,25 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 16,
         "subject_name": "Oligodendroglia & Myelin Repair",
         "description": "",
-        "team_id": 7
+        "team_id": 7,
+        "created_at": "2026-10-17T23:34:54.435054Z",
+        "updated_at": "2026-10-17T23:34:54.435054Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Wiley",
@@ -13315,6 +13944,7 @@
       }
     ],
     "discovery_date": "2026-09-22T17:27:38.634163Z",
+    "last_updated": "2026-10-21T21:26:04.992795Z",
     "article_subject_relevances": [],
     "doi": "10.1002/mco2.71017",
     "pmid": "42769555",
@@ -13496,13 +14126,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Bentham Science Publishers Ltd.",
@@ -13542,6 +14176,7 @@
       }
     ],
     "discovery_date": "2026-09-22T17:27:08.857381Z",
+    "last_updated": "2026-10-21T21:26:04.654655Z",
     "article_subject_relevances": [],
     "doi": "10.2174/0115672026502165260904054005",
     "pmid": "42770359",
@@ -13656,13 +14291,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Elsevier",
@@ -13678,6 +14317,7 @@
       }
     ],
     "discovery_date": "2026-09-22T05:26:29.249863Z",
+    "last_updated": "2026-10-21T21:26:05.276101Z",
     "article_subject_relevances": [],
     "doi": "10.1016/bs.irn.2026.08.015",
     "pmid": "42767717",
@@ -13874,19 +14514,25 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 16,
         "subject_name": "Oligodendroglia & Myelin Repair",
         "description": "",
-        "team_id": 7
+        "team_id": 7,
+        "created_at": "2026-10-17T23:34:54.435054Z",
+        "updated_at": "2026-10-17T23:34:54.435054Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Springer Science and Business Media LLC",
@@ -13910,6 +14556,7 @@
       }
     ],
     "discovery_date": "2026-09-20T05:26:44.865515Z",
+    "last_updated": "2026-10-21T21:26:05.600267Z",
     "article_subject_relevances": [],
     "doi": "10.1007/s12035-026-06217-9",
     "pmid": "42762287",
@@ -14134,13 +14781,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Frontiers Media SA",
@@ -14172,6 +14823,7 @@
       }
     ],
     "discovery_date": "2026-09-20T05:26:55.050462Z",
+    "last_updated": "2026-10-21T21:26:05.885483Z",
     "article_subject_relevances": [],
     "doi": "10.3389/fpubh.2026.1940704",
     "pmid": "42761728",
@@ -14330,13 +14982,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Springer Science and Business Media LLC",
@@ -14560,6 +15216,7 @@
       }
     ],
     "discovery_date": "2026-09-16T11:28:03.065824Z",
+    "last_updated": "2026-10-21T21:26:06.119845Z",
     "article_subject_relevances": [],
     "doi": "10.1186/s13073-026-01765-0",
     "pmid": "42754908",
@@ -14757,13 +15414,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Annual Reviews",
@@ -14835,6 +15496,7 @@
       }
     ],
     "discovery_date": "2026-09-16T05:26:35.103473Z",
+    "last_updated": "2026-10-21T21:26:06.572033Z",
     "article_subject_relevances": [],
     "doi": "10.1146/annurev-vision-110423-025837",
     "pmid": "42744757",
@@ -14996,13 +15658,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Springer Science and Business Media LLC",
@@ -15058,6 +15724,7 @@
       }
     ],
     "discovery_date": "2026-09-10T05:26:19.707920Z",
+    "last_updated": "2026-10-21T21:25:59.532450Z",
     "article_subject_relevances": [],
     "doi": "10.1038/s44222-026-00487-7",
     "pmid": "42847050",
@@ -15158,19 +15825,25 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 12,
         "subject_name": "Neuroinflammation",
         "description": "Peripheral Inflammation - CNS",
-        "team_id": 6
+        "team_id": 6,
+        "created_at": "2022-09-14T15:35:19.909417Z",
+        "updated_at": null
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Springer Science and Business Media LLC",
@@ -15266,6 +15939,7 @@
       }
     ],
     "discovery_date": "2026-09-10T17:26:32.375476Z",
+    "last_updated": "2026-10-21T21:26:06.929148Z",
     "article_subject_relevances": [],
     "doi": "10.1186/s12964-026-03067-9",
     "pmid": "42723086",
@@ -15410,13 +16084,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Oxford University Press (OUP)",
@@ -15504,6 +16182,7 @@
       }
     ],
     "discovery_date": "2026-09-09T17:28:42.296417Z",
+    "last_updated": "2026-10-21T21:26:07.188043Z",
     "article_subject_relevances": [],
     "doi": "10.1093/brain/awag303",
     "pmid": "42714077",
@@ -15627,13 +16306,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Elsevier BV",
@@ -15697,6 +16380,7 @@
       }
     ],
     "discovery_date": "2026-09-09T05:28:10.486273Z",
+    "last_updated": "2026-10-21T21:26:07.504532Z",
     "article_subject_relevances": [],
     "doi": "10.1016/j.nicl.2026.104057",
     "pmid": "42710457",
@@ -15942,13 +16626,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Springer Science and Business Media LLC",
@@ -15996,6 +16684,7 @@
       }
     ],
     "discovery_date": "2026-09-08T11:26:59.830257Z",
+    "last_updated": "2026-10-21T21:26:07.778219Z",
     "article_subject_relevances": [],
     "doi": "10.1007/s12021-026-09815-z",
     "pmid": "42709277",
@@ -16159,19 +16848,25 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 16,
         "subject_name": "Oligodendroglia & Myelin Repair",
         "description": "",
-        "team_id": 7
+        "team_id": 7,
+        "created_at": "2026-10-17T23:34:54.435054Z",
+        "updated_at": "2026-10-17T23:34:54.435054Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Springer Science and Business Media LLC",
@@ -16251,6 +16946,7 @@
       }
     ],
     "discovery_date": "2026-09-07T17:26:26.993986Z",
+    "last_updated": "2026-11-30T12:29:24.439034Z",
     "article_subject_relevances": [],
     "doi": "10.1007/s10753-026-02585-5",
     "pmid": "43108283",
@@ -16543,13 +17239,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Springer Science and Business Media LLC",
@@ -16621,6 +17321,7 @@
       }
     ],
     "discovery_date": "2026-09-07T17:25:26.542002Z",
+    "last_updated": "2026-12-15T12:26:43.010291Z",
     "article_subject_relevances": [],
     "doi": "10.1038/s41582-026-01263-2",
     "pmid": "42706420",
@@ -16804,13 +17505,17 @@
         "id": 16,
         "subject_name": "Oligodendroglia & Myelin Repair",
         "description": "",
-        "team_id": 7
+        "team_id": 7,
+        "created_at": "2026-10-17T23:34:54.435054Z",
+        "updated_at": "2026-10-17T23:34:54.435054Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Elsevier BV",
@@ -16882,6 +17587,7 @@
       }
     ],
     "discovery_date": "2026-10-27T18:31:26.947273Z",
+    "last_updated": "2026-10-27T18:31:58.201316Z",
     "article_subject_relevances": [],
     "doi": "10.1016/j.xops.2026.101401",
     "pmid": "42935570",
@@ -16938,13 +17644,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Frontiers Media SA",
@@ -16968,6 +17678,7 @@
       }
     ],
     "discovery_date": "2026-09-04T17:27:27.313196Z",
+    "last_updated": "2026-10-21T21:26:08.244088Z",
     "article_subject_relevances": [],
     "doi": "10.3389/fruro.2026.1931923",
     "pmid": "42694668",
@@ -17067,13 +17778,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "IMR Press",
@@ -17281,6 +17996,7 @@
       }
     ],
     "discovery_date": "2026-09-03T23:26:56.834857Z",
+    "last_updated": "2026-10-21T21:26:08.793521Z",
     "article_subject_relevances": [],
     "doi": "10.31083/RN51701",
     "pmid": "42689738",
@@ -17490,13 +18206,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Frontiers Media SA",
@@ -17584,6 +18304,7 @@
       }
     ],
     "discovery_date": "2026-09-03T17:27:07.189227Z",
+    "last_updated": "2026-10-21T21:26:09.041120Z",
     "article_subject_relevances": [],
     "doi": "10.3389/fdgth.2026.1870061",
     "pmid": "42688915",
@@ -17683,13 +18404,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Elsevier BV",
@@ -17729,6 +18454,7 @@
       }
     ],
     "discovery_date": "2026-09-04T05:27:09.562960Z",
+    "last_updated": "2026-10-21T21:26:08.504744Z",
     "article_subject_relevances": [],
     "doi": "10.1016/j.msard.2026.107891",
     "pmid": "42691811",
@@ -17857,13 +18583,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Elsevier BV",
@@ -17887,6 +18617,7 @@
       }
     ],
     "discovery_date": "2026-09-03T05:27:54.954202Z",
+    "last_updated": "2026-10-21T21:26:09.339141Z",
     "article_subject_relevances": [],
     "doi": "10.1016/j.nec.2026.05.006",
     "pmid": "42686282",
@@ -18067,13 +18798,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Frontiers Media SA",
@@ -18105,6 +18840,7 @@
       }
     ],
     "discovery_date": "2026-09-02T17:27:53.146920Z",
+    "last_updated": "2026-10-21T21:26:09.807699Z",
     "article_subject_relevances": [],
     "doi": "10.3389/fphar.2026.1882323",
     "pmid": "42682484",
@@ -18257,13 +18993,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Frontiers Media SA",
@@ -18311,6 +19051,7 @@
       }
     ],
     "discovery_date": "2026-09-02T17:27:49.862445Z",
+    "last_updated": "2026-10-21T21:26:09.607820Z",
     "article_subject_relevances": [],
     "doi": "10.3389/fneur.2026.1751426",
     "pmid": "42682514",
@@ -18461,7 +19202,9 @@
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Elsevier BV",
@@ -18517,6 +19260,7 @@
       }
     ],
     "discovery_date": "2026-10-21T20:11:46.203741Z",
+    "last_updated": "2026-10-21T21:26:06.296310Z",
     "article_subject_relevances": [],
     "doi": "10.1016/j.ibneur.2026.08.020",
     "pmid": "42751190",
@@ -18582,13 +19326,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": null,
@@ -18620,6 +19368,7 @@
       }
     ],
     "discovery_date": "2026-08-30T11:26:56.549144Z",
+    "last_updated": "2026-10-21T21:26:10.082491Z",
     "article_subject_relevances": [],
     "doi": "10.22088/cjim.17.2.242",
     "pmid": "42668702",
@@ -18715,13 +19464,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Frontiers Media SA",
@@ -18785,6 +19538,7 @@
       }
     ],
     "discovery_date": "2026-08-27T17:27:34.093580Z",
+    "last_updated": "2026-10-21T21:26:10.336305Z",
     "article_subject_relevances": [],
     "doi": "10.3389/fradi.2026.1758276",
     "pmid": "42656679",
@@ -18882,13 +19636,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "MDPI AG",
@@ -19008,6 +19766,7 @@
       }
     ],
     "discovery_date": "2026-08-26T23:27:33.140688Z",
+    "last_updated": "2026-10-21T21:26:10.919784Z",
     "article_subject_relevances": [],
     "doi": "10.3390/medsci14040483",
     "pmid": "42646617",
@@ -19202,13 +19961,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Frontiers Media SA",
@@ -19232,6 +19995,7 @@
       }
     ],
     "discovery_date": "2026-08-23T05:27:22.637652Z",
+    "last_updated": "2026-10-21T21:26:11.197024Z",
     "article_subject_relevances": [],
     "doi": "10.3389/fnins.2026.1894751",
     "pmid": "42630294",
@@ -19328,13 +20092,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "IOP Publishing",
@@ -19454,6 +20222,7 @@
       }
     ],
     "discovery_date": "2026-08-22T05:27:24.555054Z",
+    "last_updated": "2026-10-21T21:26:11.417805Z",
     "article_subject_relevances": [],
     "doi": "10.1088/1361-6560/ae9d11",
     "pmid": "42628565",
@@ -19605,13 +20374,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Elsevier BV",
@@ -19659,6 +20432,7 @@
       }
     ],
     "discovery_date": "2026-08-21T05:27:12.380939Z",
+    "last_updated": "2026-10-21T21:26:11.853346Z",
     "article_subject_relevances": [],
     "doi": "10.1016/j.ejphar.2026.179275",
     "pmid": "42624449",
@@ -19910,13 +20684,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Wiley",
@@ -19996,6 +20774,7 @@
       }
     ],
     "discovery_date": "2026-08-20T11:29:47.224366Z",
+    "last_updated": "2026-10-21T21:26:12.948731Z",
     "article_subject_relevances": [],
     "doi": "10.1002/adhm.71594",
     "pmid": "42619255",
@@ -20195,13 +20974,17 @@
         "id": 1,
         "subject_name": "Multiple Sclerosis",
         "description": "Clinical Trials and Article for MS",
-        "team_id": 1
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
       },
       {
         "id": 17,
         "subject_name": "AI+MS",
         "description": "",
-        "team_id": 8
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
       }
     ],
     "publisher": "Wiley",
@@ -20369,6 +21152,7 @@
       }
     ],
     "discovery_date": "2026-08-20T11:29:52.665708Z",
+    "last_updated": "2026-10-21T21:26:13.172799Z",
     "article_subject_relevances": [],
     "doi": "10.1002/acn3.70502",
     "pmid": "42618980",
@@ -20428,321 +21212,6 @@
       }
     ],
     "ml_score": 0.015684181147528394,
-    "clinical_trials": []
-  },
-  {
-    "article_id": 323580,
-    "title": "The Prognostic Value of Paramagnetic Rim Lesions in People With Multiple Sclerosis",
-    "summary": "<div><p>Neurology. 2026 Sep 22;107(6):e218428. doi: 10.1212/WNL.0000000000218428. Epub 2026 Aug 20.</p><p><b>ABSTRACT</b></p><p>BACKGROUND AND OBJECTIVES: Paramagnetic rim lesions (PRLs) have been established as a radiologic surrogate for chronic active inflammation in multiple sclerosis (MS). Although associations between PRLs and disability have been observed, data on their prognostic value for long-term risk of clinical worsening, especially in the form of progression independent of relapse activity (PIRA), remain limited. In this study, we assessed the association of PRLs with future disability accumulation over a median follow-up of 5 years and their relation to other (para) clinical parameters.</p><p>METHODS: From a large, ongoing single-center cohort study, people with MS were included according to the availability of susceptibility-sensitive MRI. PRLs were segmented on reconstructed quantitative susceptibility mapping scans using a deep learning-based segmentation model, visually inspected for plausibility, and corrected if necessary. Multivariable Cox proportional hazards models were used to investigate the prognostic value of PRLs for disability outcomes, including confirmed disability accumulation (CDA) and PIRA. Sensitivity analyses based on PRL count, MS diagnosis, prior disability accumulation, and treatment during follow-up were performed to evaluate the robustness of our findings. In addition, associations between PRL status and CSF parameters as well as future brain atrophy, measured by annual percentage brain volume change, were assessed in an exploratory manner.</p><p>RESULTS: Among 862 participants (mean age 40.3 years, 64.7% female), 395 (45.8%) had at least 1 PRL. Over a median follow-up of 5.1 years, 142 of 801 individuals with clinical follow-up for longitudinal analysis experienced CDA (17.7%), and 104 of these CDA events (73.2%) occurred as PIRA. The presence of PRLs was associated with a higher risk of PIRA (adjusted hazard ratio 1.8, 95% CI 1.1-2.8; <i>p</i> = 0.02). Exploratory subgroup analyses showed increased markers of chronic intrathecal inflammation in individuals with PRLs as well as a correlation between the number of PRLs and future brain atrophy (PBVC: <i>β</i> = -0.012%, 95% CI -0.018% to -0.005%; <i>p</i> &lt; 0.001).</p><p>DISCUSSION: PRLs are associated with an increased risk of future PIRA and accelerated rates of brain atrophy. These findings emphasize their potential as a prognostic biomarker for risk stratification in MS.</p><p>PMID:<a href=\"https://pubmed.ncbi.nlm.nih.gov/42623573/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1BcJI_Rc2aE63Ua-t3gl15SmXX-8TV87zIWQkV8W1THnDMqUZe&amp;fc=20240915071900&amp;ff=20260820192649&amp;v=2.20.1\">42623573</a> | DOI:<a href=\"https://doi.org/10.1212/WNL.0000000000218428\">10.1212/WNL.0000000000218428</a></p></div>",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/42623573/?fc=20240915071900&ff=20260820192649&v=2.20.1",
-    "links": {
-      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/42623573/?fc=20240915071900&ff=20260820192649&v=2.20.1"
-    },
-    "published_date": "2026-08-20T10:00:00Z",
-    "sources": [
-      "PubMed | Multiple Sclerosis",
-      "PubMed | MS + AI (broad)",
-      "PubMed | MS + AI (narrow)"
-    ],
-    "teams": [
-      {
-        "id": 1,
-        "name": "Team Gregory",
-        "slug": "team-gregory",
-        "organization": 6,
-        "is_active": true
-      },
-      {
-        "id": 8,
-        "name": "iAIMS",
-        "slug": "iaims",
-        "organization": 6,
-        "is_active": true
-      }
-    ],
-    "subjects": [
-      {
-        "id": 1,
-        "subject_name": "Multiple Sclerosis",
-        "description": "Clinical Trials and Article for MS",
-        "team_id": 1
-      },
-      {
-        "id": 17,
-        "subject_name": "AI+MS",
-        "description": "",
-        "team_id": 8
-      }
-    ],
-    "publisher": "Ovid Technologies (Wolters Kluwer Health)",
-    "container_title": "Neurology",
-    "authors": [
-      {
-        "author_id": 405704,
-        "given_name": "Markus",
-        "family_name": "Lauerer",
-        "full_name": "Markus Lauerer",
-        "ORCID": "0000-0002-5711-0054",
-        "country": "DE"
-      },
-      {
-        "author_id": 433704,
-        "given_name": "Cui Ci",
-        "family_name": "Voon",
-        "full_name": "Cui Ci Voon",
-        "ORCID": "0000-0001-6928-5030",
-        "country": "DE"
-      },
-      {
-        "author_id": 433702,
-        "given_name": "Julian",
-        "family_name": "McGinnis",
-        "full_name": "Julian McGinnis",
-        "ORCID": "0009-0000-2224-7600",
-        "country": "DE"
-      },
-      {
-        "author_id": 267973,
-        "given_name": "Dominik",
-        "family_name": "Sepp",
-        "full_name": "Dominik Sepp",
-        "ORCID": null,
-        "country": "DE"
-      },
-      {
-        "author_id": 564120,
-        "given_name": "Jakob",
-        "family_name": "Meineke",
-        "full_name": "Jakob Meineke",
-        "ORCID": "0000-0001-8663-1468",
-        "country": "DE"
-      },
-      {
-        "author_id": 433701,
-        "given_name": "Tun",
-        "family_name": "Wiltgen",
-        "full_name": "Tun Wiltgen",
-        "ORCID": "0000-0002-2682-3641",
-        "country": "DE"
-      },
-      {
-        "author_id": 433703,
-        "given_name": "Ronja",
-        "family_name": "Berg",
-        "full_name": "Ronja Berg",
-        "ORCID": "0000-0003-1722-437X",
-        "country": "DE"
-      },
-      {
-        "author_id": 405706,
-        "given_name": "Christine",
-        "family_name": "Preibisch",
-        "full_name": "Christine Preibisch",
-        "ORCID": "0000-0003-4067-1928",
-        "country": "DE"
-      },
-      {
-        "author_id": 433706,
-        "given_name": "Benedikt",
-        "family_name": "Wiestler",
-        "full_name": "Benedikt Wiestler",
-        "ORCID": "0000-0002-2963-7772",
-        "country": "DE"
-      },
-      {
-        "author_id": 263375,
-        "given_name": "Christina",
-        "family_name": "Engl",
-        "full_name": "Christina Engl",
-        "ORCID": null,
-        "country": "DE"
-      },
-      {
-        "author_id": 564121,
-        "given_name": "Paula",
-        "family_name": "Uibel",
-        "full_name": "Paula Uibel",
-        "ORCID": "0009-0004-7289-7854",
-        "country": "DE"
-      },
-      {
-        "author_id": 391050,
-        "given_name": "Achim",
-        "family_name": "Berthele",
-        "full_name": "Achim Berthele",
-        "ORCID": "0000-0001-9650-6222",
-        "country": "DE"
-      },
-      {
-        "author_id": 405705,
-        "given_name": "Jan S",
-        "family_name": "Kirschke",
-        "full_name": "Jan S Kirschke",
-        "ORCID": "0000-0002-7557-0003",
-        "country": "DE"
-      },
-      {
-        "author_id": 418957,
-        "given_name": "Bernhard",
-        "family_name": "Hemmer",
-        "full_name": "Bernhard Hemmer",
-        "ORCID": "0000-0001-5985-6784",
-        "country": "DE"
-      },
-      {
-        "author_id": 433707,
-        "given_name": "M.",
-        "family_name": "Mühlau",
-        "full_name": "M. Mühlau",
-        "ORCID": "0000-0002-9545-2709",
-        "country": "DE"
-      }
-    ],
-    "discovery_date": "2026-08-20T23:26:59.594213Z",
-    "article_subject_relevances": [],
-    "doi": "10.1212/WNL.0000000000218428",
-    "pmid": "42623573",
-    "pmcid": "PMC13528899",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "mesh": [
-      {
-        "descriptor": "Humans",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Female",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Prognosis",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Magnetic Resonance Imaging",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Multiple Sclerosis",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Multiple Sclerosis",
-        "qualifier": "diagnostic imaging",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Multiple Sclerosis",
-        "qualifier": "pathology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Multiple Sclerosis",
-        "qualifier": "cerebrospinal fluid",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Male",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Adult",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Brain",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Brain",
-        "qualifier": "diagnostic imaging",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Brain",
-        "qualifier": "pathology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Disease Progression",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Middle Aged",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Atrophy",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Cohort Studies",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Follow-Up Studies",
-        "qualifier": null,
-        "major_topic": false
-      }
-    ],
-    "keywords": [],
-    "access": "unknown",
-    "categories": [],
-    "ml_predictions": [
-      {
-        "id": 328444,
-        "algorithm": "pubmed_bert",
-        "model_version": "20260705_2",
-        "probability_score": 5.126810719957575e-06,
-        "predicted_relevant": false,
-        "created_date": "2026-08-20T23:31:43.712716Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 328456,
-        "algorithm": "lgbm_tfidf",
-        "model_version": "20260705",
-        "probability_score": 0.028704638311908424,
-        "predicted_relevant": false,
-        "created_date": "2026-08-20T23:31:45.268169Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 328468,
-        "algorithm": "lstm",
-        "model_version": "20260705_2",
-        "probability_score": 0.015682538971304893,
-        "predicted_relevant": false,
-        "created_date": "2026-08-20T23:31:47.997387Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      }
-    ],
-    "ml_score": 0.014797434697977757,
     "clinical_trials": []
   }
 ]
