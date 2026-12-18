@@ -1,5 +1,346 @@
 [
   {
+    "article_id": 338441,
+    "title": "Implementing digital twin-enabled neuroinformatics for multiple sclerosis within a translational learning health system",
+    "summary": "<jats:title>Abstract</jats:title>\n<jats:p>This Special Communication outlines a pragmatic, governance-aware schema for implementing digital twins (DTs) within a Learning Health System (LHS) and a companion Learning Research System (LRS), using multiple sclerosis (MS) as a translational model. Within the LHS, routine clinical data are transformed into actionable insights, while the LRS extends this process to discovery and iterative improvement. The NEurOinformatics Network (NEON) initiative initiated a DT framework for MS as a foundation for AI-enabled precision neurology. The DT integrates multimodal longitudinal data, including electronic health records, MRI, biomarkers, digital behavioral metrics, and registry datasets to model disease trajectories and guide individualized care. Synthetic data augment underrepresented cohorts, improving representativeness while safeguarding privacy. NEON’s multi-phase roadmap spans ideation through early clinical translation. Integrated within the Great Plains Institutional Development Award (GP IDeA) Clinical and Translational Research Network, the project advances data infrastructure, workforce development, and AI-driven translational science across IDeA states. Emerging insights highlight the importance of team science and institution-wide collaboration, while addressing barriers related to interoperability, digital biomarker validation, and limited AI workforce capacity. Collectively, this work positions DTs as scalable and generalizable assets for precision neurology within LHS and LRS environments.</jats:p>",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43201710/?fc=20240915071900&ff=20261217132527&v=2.20.2",
+    "links": {
+      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/43201710/?fc=20240915071900&ff=20261217132527&v=2.20.2"
+    },
+    "published_date": "2026-12-17T11:00:00Z",
+    "sources": [
+      "PubMed | Multiple Sclerosis",
+      "PubMed | MS + AI (broad)",
+      "PubMed | MS + AI (narrow)"
+    ],
+    "teams": [
+      {
+        "id": 1,
+        "name": "Team Gregory",
+        "slug": "team-gregory",
+        "organization": 6,
+        "is_active": true
+      },
+      {
+        "id": 8,
+        "name": "iAIMS",
+        "slug": "iaims",
+        "organization": 6,
+        "is_active": true
+      }
+    ],
+    "subjects": [
+      {
+        "id": 1,
+        "subject_name": "Multiple Sclerosis",
+        "description": "Clinical Trials and Article for MS",
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
+      },
+      {
+        "id": 17,
+        "subject_name": "AI+MS",
+        "description": "",
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
+      }
+    ],
+    "publisher": "Cambridge University Press (CUP)",
+    "container_title": "Journal of Clinical and Translational Science",
+    "authors": [
+      {
+        "author_id": 614166,
+        "given_name": "Carrie",
+        "family_name": "Bailey",
+        "full_name": "Carrie Bailey",
+        "ORCID": "0000-0002-7670-9505",
+        "country": "US"
+      },
+      {
+        "author_id": 614167,
+        "given_name": "Laura",
+        "family_name": "Lienemann",
+        "full_name": "Laura Lienemann",
+        "ORCID": "0009-0001-9738-2652",
+        "country": "US"
+      },
+      {
+        "author_id": 614168,
+        "given_name": "Elizabeth",
+        "family_name": "Hartman",
+        "full_name": "Elizabeth Hartman",
+        "ORCID": null,
+        "country": "US"
+      },
+      {
+        "author_id": 279766,
+        "given_name": "Lakshman",
+        "family_name": "Arcot Jayagopal",
+        "full_name": "Lakshman Arcot Jayagopal",
+        "ORCID": null,
+        "country": "US"
+      },
+      {
+        "author_id": 614169,
+        "given_name": "Matthew",
+        "family_name": "Rizzo",
+        "full_name": "Matthew Rizzo",
+        "ORCID": "0000-0003-3015-0184",
+        "country": "US"
+      }
+    ],
+    "discovery_date": "2026-12-17T18:26:01.152328Z",
+    "last_updated": "2026-12-17T18:29:06.540778Z",
+    "article_subject_relevances": [],
+    "doi": "10.1017/cts.2026.10856",
+    "pmid": "43201710",
+    "pmcid": "PMC13874887",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "mesh": [],
+    "keywords": [
+      "Artificial intelligence",
+      "Learning Health System",
+      "digital twin",
+      "multiple sclerosis",
+      "precision medicine"
+    ],
+    "access": "open",
+    "categories": [],
+    "ml_predictions": [
+      {
+        "id": 349126,
+        "algorithm": "pubmed_bert",
+        "model_version": "20260705_2",
+        "probability_score": 4.1695984691614285e-05,
+        "predicted_relevant": false,
+        "created_date": "2026-12-17T19:03:29.091636Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      },
+      {
+        "id": 349148,
+        "algorithm": "lgbm_tfidf",
+        "model_version": "20260705",
+        "probability_score": 0.016177806085116105,
+        "predicted_relevant": false,
+        "created_date": "2026-12-17T19:03:30.213062Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      },
+      {
+        "id": 349170,
+        "algorithm": "lstm",
+        "model_version": "20260705_2",
+        "probability_score": 0.0039632562547922134,
+        "predicted_relevant": false,
+        "created_date": "2026-12-17T19:03:32.444712Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      }
+    ],
+    "ml_score": 0.006727586108199977,
+    "clinical_trials": []
+  },
+  {
+    "article_id": 338273,
+    "title": "Genetic algorithms in neuroradiology: a systematic review",
+    "summary": "Introduction The algorithmic revolution, artificial intelligence and computational processing capacity has allowed progress in different technical challenges in medical sciences, one of the most prosperous being the field of radiology. The objective of this research was to systematize all the studies that have applied genetic algorithms (GAs) in medical image analysis in neuroradiology. Methods We searched the bibliographic databases Embase, MEDLINE, SciELO and LILACS. We summarized the main results descriptively and assessed the risk of bias of each included article using the STARD checklist. The protocol document for this systematic review literature was registered in Prospero with No. CRD42023494283. Results Of the 2,481 records initially identified, 2,177 remained after removing duplicates, and 102 studies were ultimately included. The most common health conditions where GAs have been applied in neuroradiology were Alzheimer’s disease, brain tumours and multiple sclerosis, with magnetic resonance imaging being the most prevalent imaging type. Optimisation was the most frequent algorithmic task in GAs applications, followed by feature selection. The operators used in descending order of frequency were encoding, selection, crossover, and mutation. Accuracy, specificity and sensitivity stood out as the main performance metrics. On the other hand, MATLAB was the most common software. Conclusion This review maps the existing applications of GAs in neuroradiology, highlighting their main uses in medical image analysis and their potential contribution to the development of artificial intelligence applications. It also discusses the main challenges and opportunities for their implementation, including the need for improved reporting and validation in future research.",
+    "link": "https://link.springer.com/article/10.1186/s42490-026-00125-8",
+    "links": {
+      "link.springer.com": "https://link.springer.com/article/10.1186/s42490-026-00125-8",
+      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/43200125/?fc=20240915071900&ff=20261217072553&v=2.20.2"
+    },
+    "published_date": "2026-12-16T00:00:00Z",
+    "sources": [
+      "Springer | Multiple Sclerosis",
+      "PubMed | Multiple Sclerosis",
+      "PubMed | MS + AI (broad)",
+      "PubMed | MS + AI (narrow)"
+    ],
+    "teams": [
+      {
+        "id": 1,
+        "name": "Team Gregory",
+        "slug": "team-gregory",
+        "organization": 6,
+        "is_active": true
+      },
+      {
+        "id": 8,
+        "name": "iAIMS",
+        "slug": "iaims",
+        "organization": 6,
+        "is_active": true
+      }
+    ],
+    "subjects": [
+      {
+        "id": 1,
+        "subject_name": "Multiple Sclerosis",
+        "description": "Clinical Trials and Article for MS",
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
+      },
+      {
+        "id": 17,
+        "subject_name": "AI+MS",
+        "description": "",
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
+      }
+    ],
+    "publisher": "Springer Science and Business Media LLC",
+    "container_title": "BMC Biomedical Engineering",
+    "authors": [
+      {
+        "author_id": 613337,
+        "given_name": "Gabriela",
+        "family_name": "Puentes",
+        "full_name": "Gabriela Puentes",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 613338,
+        "given_name": "Oscar",
+        "family_name": "Espinosa",
+        "full_name": "Oscar Espinosa",
+        "ORCID": "0000-0003-4893-0509",
+        "country": null
+      },
+      {
+        "author_id": 613339,
+        "given_name": "Jhonathan",
+        "family_name": "Rodríguez",
+        "full_name": "Jhonathan Rodríguez",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 613340,
+        "given_name": "Felipe",
+        "family_name": "Rojas",
+        "full_name": "Felipe Rojas",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 613341,
+        "given_name": "Sanjay",
+        "family_name": "Aneja",
+        "full_name": "Sanjay Aneja",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 502797,
+        "given_name": "Suyash",
+        "family_name": "Mohan",
+        "full_name": "Suyash Mohan",
+        "ORCID": null,
+        "country": "US"
+      }
+    ],
+    "discovery_date": "2026-12-16T12:25:39.674452Z",
+    "last_updated": "2026-12-17T12:29:43.407684Z",
+    "article_subject_relevances": [],
+    "doi": "10.1186/s42490-026-00125-8",
+    "pmid": "43200125",
+    "pmcid": null,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "mesh": [],
+    "keywords": [
+      "Artificial intelligence",
+      "Genetic algorithms",
+      "Neuroradiology",
+      "Systematic review literature"
+    ],
+    "access": "unknown",
+    "categories": [
+      {
+        "id": 97,
+        "category_name": "MS Reviews",
+        "category_description": "Papers on MS that match any of these terms in title: systematic review, meta-analysis, meta analysis, metaanalysis, network meta-analysis, scoping review, umbrella review, rapid review, evidence synthesis, pooled analysis",
+        "category_slug": "multiple-sclerosis-reviews",
+        "category_terms": [
+          "systematic review",
+          "meta-analysis",
+          "meta analysis",
+          "metaanalysis",
+          "network meta-analysis",
+          "scoping review",
+          "umbrella review",
+          "rapid review",
+          "evidence synthesis",
+          "pooled analysis"
+        ],
+        "category_exclude_terms": [],
+        "category_type": "automatic",
+        "modality": "research_topic"
+      }
+    ],
+    "ml_predictions": [
+      {
+        "id": 348875,
+        "algorithm": "pubmed_bert",
+        "model_version": "20260705_2",
+        "probability_score": 1.0212146662524901e-05,
+        "predicted_relevant": false,
+        "created_date": "2026-12-16T12:53:49.796536Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      },
+      {
+        "id": 348896,
+        "algorithm": "lgbm_tfidf",
+        "model_version": "20260705",
+        "probability_score": 0.06862268899531965,
+        "predicted_relevant": false,
+        "created_date": "2026-12-16T12:53:51.099576Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      },
+      {
+        "id": 348917,
+        "algorithm": "lstm",
+        "model_version": "20260705_2",
+        "probability_score": 0.0024875146336853504,
+        "predicted_relevant": false,
+        "created_date": "2026-12-16T12:53:54.254656Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      }
+    ],
+    "ml_score": 0.02370680525855584,
+    "clinical_trials": []
+  },
+  {
     "article_id": 338120,
     "title": "Validation of automated brain atrophy and white matter lesion volume assessment using low-field MRI in multiple sclerosis",
     "summary": "<jats:sec>\n<jats:title>Purpose:</jats:title>\n<jats:p>Brain atrophy has emerged as an important marker of disease progression in multiple sclerosis, closely linked to disability accumulation. Using portable, low-field magnetic resonance imaging combined with an artificial intelligence algorithm, we evaluated brain volumes in patients with multiple sclerosis and examined relationships with disability.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Major findings:</jats:title>\n<jats:p>\n                      Fifty individuals were included in this study, of whom\n                      <jats:italic toggle=\"yes\">n</jats:italic>\n                       = 37 (74%) were female, with a mean age of 46.6 ± 15.3 years, and a median Expanded Disability Status Scale score of 2.0 [interquartile range 0.0, 3.5]. Artificial intelligence–derived volumetric measures were similar between low-field and high-field magnetic resonance imaging for whole brain, cortical gray matter, normal-appearing white matter, and white matter lesion volumes (Pearson\n                      <jats:italic toggle=\"yes\">r</jats:italic>\n                       = 0.85–0.91,\n                      <jats:italic toggle=\"yes\">p</jats:italic>\n                       &lt; 0.0001). In adjusted analyses, total brain volume (odds ratio = 0.99 per mL, 95% confidence interval = 0.984–1.000,\n                      <jats:italic toggle=\"yes\">p</jats:italic>\n                       = 0.043) and normal appearing white matter volume were inversely associated with Expanded Disability Status Scale score (odds ratio = 0.979, 95% confidence interval = 0.962–0.998,\n                      <jats:italic toggle=\"yes\">p</jats:italic>\n                       = 0.027).\n                    </jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Conclusion:</jats:title>\n<jats:p>Combining low-field magnetic resonance imaging with artificial intelligence algorithms enables accurate quantification of brain volumes and white matter lesion in patients with multiple sclerosis comparable to high-field magnetic resonance imaging. After multivariable adjustment, brain volumes were correlated with disability level. Further studies are needed to determine whether low-field magnetic resonance imaging with artificial intelligence imaging analysis could be used to prospectively monitor disease progression among multiple sclerosis patients.</jats:p>\n</jats:sec>",
@@ -59,14 +400,6 @@
         "country": "AU"
       },
       {
-        "author_id": 447192,
-        "given_name": "Annabel",
-        "family_name": "Sorby-Adams",
-        "full_name": "Annabel Sorby-Adams",
-        "ORCID": null,
-        "country": null
-      },
-      {
         "author_id": 502056,
         "given_name": "Matheus",
         "family_name": "Mochetti",
@@ -88,7 +421,7 @@
         "family_name": "Farnan",
         "full_name": "Ava Farnan",
         "ORCID": null,
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 612670,
@@ -96,7 +429,7 @@
         "family_name": "Demopoulos",
         "full_name": "Amelia Demopoulos",
         "ORCID": null,
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 612671,
@@ -104,7 +437,7 @@
         "family_name": "Ramirez",
         "full_name": "Jonathan W. Ramirez",
         "ORCID": null,
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 612672,
@@ -112,7 +445,7 @@
         "family_name": "Zemlyanker",
         "full_name": "Dina Zemlyanker",
         "ORCID": null,
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 505161,
@@ -121,14 +454,6 @@
         "full_name": "Adam de Havenon",
         "ORCID": "0000-0001-8178-8597",
         "country": "US"
-      },
-      {
-        "author_id": 612673,
-        "given_name": "Kevin N.",
-        "family_name": "Sheth",
-        "full_name": "Kevin N. Sheth",
-        "ORCID": null,
-        "country": null
       },
       {
         "author_id": 405224,
@@ -147,14 +472,6 @@
         "country": "US"
       },
       {
-        "author_id": 612674,
-        "given_name": "J. Eugenio",
-        "family_name": "Iglesias",
-        "full_name": "J. Eugenio Iglesias",
-        "ORCID": null,
-        "country": null
-      },
-      {
         "author_id": 426653,
         "given_name": "Farrah J",
         "family_name": "Mateen",
@@ -168,6 +485,30 @@
         "family_name": "Kimberly",
         "full_name": "W. Taylor Kimberly",
         "ORCID": "0000-0002-2519-8530",
+        "country": "US"
+      },
+      {
+        "author_id": 259377,
+        "given_name": "Juan Eugenio",
+        "family_name": "Iglesias",
+        "full_name": "Juan Eugenio Iglesias",
+        "ORCID": null,
+        "country": "US"
+      },
+      {
+        "author_id": 502057,
+        "given_name": "Annabel",
+        "family_name": "Sorby Adams",
+        "full_name": "Annabel Sorby Adams",
+        "ORCID": "0000-0003-1648-3898",
+        "country": "AU"
+      },
+      {
+        "author_id": 585901,
+        "given_name": "Kevin N",
+        "family_name": "Sheth",
+        "full_name": "Kevin N Sheth",
+        "ORCID": "0000-0003-2003-5473",
         "country": "US"
       }
     ],
@@ -8206,7 +8547,7 @@
       }
     ],
     "discovery_date": "2026-10-23T17:25:30.252740Z",
-    "last_updated": "2026-12-17T00:26:16.792029Z",
+    "last_updated": "2026-12-18T00:26:43.403461Z",
     "article_subject_relevances": [],
     "doi": "10.1038/s41467-026-75827-7",
     "pmid": "43078850",
@@ -17321,7 +17662,7 @@
       }
     ],
     "discovery_date": "2026-09-07T17:25:26.542002Z",
-    "last_updated": "2026-12-17T00:26:18.657655Z",
+    "last_updated": "2026-12-18T00:26:45.040845Z",
     "article_subject_relevances": [],
     "doi": "10.1038/s41582-026-01263-2",
     "pmid": "42706420",
@@ -20647,571 +20988,6 @@
       }
     ],
     "ml_score": 0.2430443784842268,
-    "clinical_trials": []
-  },
-  {
-    "article_id": 323526,
-    "title": "Mitochondria‐Targeted Nanotherapies in Aging Neurodegenerative Disorders: Emerging Prospects and Clinical Potential",
-    "summary": "<jats:title>ABSTRACT</jats:title>\n<jats:p>Aging is a significant risk factor of neurodegenerative disorders (NDs) such as Huntington's, Alzheimer's, Parkinson's, amyotrophic lateral sclerosis (ALS), and multiple sclerosis (MS). Although several clinical, neuroimaging, and biomarker‐based diagnostic approaches are available for NDs, their limited sensitivity for early‐stage detection, disease specificity, and prediction of disease progression continue to present significant clinical challenges, often resulting in delayed diagnosis and therapeutic intervention. According to previously published works, the preliminary pathological feature of such disorders is mitochondrial dysfunction. This may lead to elevated oxidative stress, impaired mitophagy, unbalanced mitochondrial function, and bioenergetic failure. This review examines how mitochondria‐targeted nanotherapeutic approaches can overcome these pathological barriers and improve therapeutic outcomes in aging‐associated neurodegeneration. Targeted delivery of drug‐loaded nanocarriers, such as gene‐delivery, lipid‐based, metallic, and polymeric nanoparticles, has emerged as a potential platform to deliver medication directly to defective mitochondria. It may increase mitochondrial biogenesis, maintain redox balance, and protect against neuronal degeneration. This work incorporates disease‐specific mitochondrial pathology with current progress in targeted nanotherapeutics, age‐associated delivery barriers, clinical revolution, and emerging artificial intelligence (AI)‐enabled precision therapeutic approaches. Mitochondria‐targeted nanotherapeutics depict a potential disease‐modifying strategy for aging‐related NDs. However, further advancements in targeting efficacy, scalable production, long‐term safety, and clinical validation can facilitate a successful clinical revolution.</jats:p>",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/42619255/?fc=20240915071900&ff=20260820072942&v=2.20.1",
-    "links": {
-      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/42619255/?fc=20240915071900&ff=20260820072942&v=2.20.1"
-    },
-    "published_date": "2026-08-20T10:00:00Z",
-    "sources": [
-      "PubMed | Multiple Sclerosis",
-      "PubMed | MS + AI (broad)",
-      "PubMed | MS + AI (narrow)"
-    ],
-    "teams": [
-      {
-        "id": 1,
-        "name": "Team Gregory",
-        "slug": "team-gregory",
-        "organization": 6,
-        "is_active": true
-      },
-      {
-        "id": 8,
-        "name": "iAIMS",
-        "slug": "iaims",
-        "organization": 6,
-        "is_active": true
-      }
-    ],
-    "subjects": [
-      {
-        "id": 1,
-        "subject_name": "Multiple Sclerosis",
-        "description": "Clinical Trials and Article for MS",
-        "team_id": 1,
-        "created_at": "2021-01-03T01:00:00Z",
-        "updated_at": "2026-10-25T19:29:30.294299Z"
-      },
-      {
-        "id": 17,
-        "subject_name": "AI+MS",
-        "description": "",
-        "team_id": 8,
-        "created_at": "2026-10-19T15:11:15.772158Z",
-        "updated_at": "2026-10-19T15:11:15.772158Z"
-      }
-    ],
-    "publisher": "Wiley",
-    "container_title": "Advanced Healthcare Materials",
-    "authors": [
-      {
-        "author_id": 334348,
-        "given_name": "Dnyandev G.",
-        "family_name": "Gadhave",
-        "full_name": "Dnyandev G. Gadhave",
-        "ORCID": "0000-0003-2557-3115",
-        "country": "US"
-      },
-      {
-        "author_id": 563859,
-        "given_name": "Ashish B.",
-        "family_name": "Jadhav",
-        "full_name": "Ashish B. Jadhav",
-        "ORCID": "0009-0006-3139-7487",
-        "country": "IN"
-      },
-      {
-        "author_id": 563860,
-        "given_name": "Nitin B.",
-        "family_name": "Waghamode",
-        "full_name": "Nitin B. Waghamode",
-        "ORCID": null,
-        "country": "IN"
-      },
-      {
-        "author_id": 563861,
-        "given_name": "Shubham",
-        "family_name": "Khot",
-        "full_name": "Shubham Khot",
-        "ORCID": "0000-0002-5599-6648",
-        "country": "IN"
-      },
-      {
-        "author_id": 563862,
-        "given_name": "Rajiya",
-        "family_name": "Khan",
-        "full_name": "Rajiya Khan",
-        "ORCID": null,
-        "country": "IN"
-      },
-      {
-        "author_id": 563863,
-        "given_name": "Ravi",
-        "family_name": "Hole",
-        "full_name": "Ravi Hole",
-        "ORCID": null,
-        "country": "IN"
-      },
-      {
-        "author_id": 563864,
-        "given_name": "Shankar M.",
-        "family_name": "Dhobale",
-        "full_name": "Shankar M. Dhobale",
-        "ORCID": "0000-0002-0557-7242",
-        "country": "IN"
-      },
-      {
-        "author_id": 563865,
-        "given_name": "Manoj",
-        "family_name": "Aswar",
-        "full_name": "Manoj Aswar",
-        "ORCID": "0000-0001-7159-4326",
-        "country": "IN"
-      },
-      {
-        "author_id": 352937,
-        "given_name": "Keshav Raj",
-        "family_name": "Paudel",
-        "full_name": "Keshav Raj Paudel",
-        "ORCID": "0000-0002-3591-2080",
-        "country": "AU"
-      }
-    ],
-    "discovery_date": "2026-08-20T11:29:47.224366Z",
-    "last_updated": "2026-10-21T21:26:12.948731Z",
-    "article_subject_relevances": [],
-    "doi": "10.1002/adhm.71594",
-    "pmid": "42619255",
-    "pmcid": "PMC13612936",
-    "publication_types": [
-      "Journal Article",
-      "Review"
-    ],
-    "mesh": [
-      {
-        "descriptor": "Humans",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Neurodegenerative Diseases",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Neurodegenerative Diseases",
-        "qualifier": "drug therapy",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Neurodegenerative Diseases",
-        "qualifier": "metabolism",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Neurodegenerative Diseases",
-        "qualifier": "pathology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Neurodegenerative Diseases",
-        "qualifier": "therapy",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Mitochondria",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Mitochondria",
-        "qualifier": "metabolism",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Mitochondria",
-        "qualifier": "drug effects",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Mitochondria",
-        "qualifier": "pathology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Aging",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Aging",
-        "qualifier": "pathology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Aging",
-        "qualifier": "metabolism",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Animals",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Nanoparticles",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Nanoparticles",
-        "qualifier": "chemistry",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Nanomedicine",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Nanomedicine",
-        "qualifier": "methods",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Drug Delivery Systems",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Drug Delivery Systems",
-        "qualifier": "methods",
-        "major_topic": false
-      }
-    ],
-    "keywords": [
-      "blood–brain barrier",
-      "clinical insights",
-      "mechanistic insights",
-      "mitochondrial dysfunction",
-      "nanotechnology",
-      "neurodegenerative disorders"
-    ],
-    "access": "unknown",
-    "categories": [],
-    "ml_predictions": [
-      {
-        "id": 328312,
-        "algorithm": "pubmed_bert",
-        "model_version": "20260705_2",
-        "probability_score": 0.005387451034039259,
-        "predicted_relevant": false,
-        "created_date": "2026-08-20T11:33:07.733401Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 328325,
-        "algorithm": "lgbm_tfidf",
-        "model_version": "20260705",
-        "probability_score": 0.350399603726988,
-        "predicted_relevant": false,
-        "created_date": "2026-08-20T11:33:17.807517Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 328338,
-        "algorithm": "lstm",
-        "model_version": "20260705_2",
-        "probability_score": 0.008378560654819012,
-        "predicted_relevant": false,
-        "created_date": "2026-08-20T11:33:42.434650Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      }
-    ],
-    "ml_score": 0.12138853847194875,
-    "clinical_trials": []
-  },
-  {
-    "article_id": 323527,
-    "title": "<scp>CSF</scp>\n                    Cytokine Network Organization Predicts Progression Independent of Relapse and\n                    <scp>MRI</scp>\n                    Activity in Multiple Sclerosis",
-    "summary": "<jats:title>ABSTRACT</jats:title>\n<jats:sec>\n<jats:title>Objective</jats:title>\n<jats:p>Progression independent of relapse activity is a major determinant of long‐term disability in multiple sclerosis, but its immunopathologic basis remains incompletely understood. We investigated whether relapse‐independent progression in radiologically stable relapsing–remitting multiple sclerosis is associated with distinct cerebrospinal fluid inflammatory profiles and whether cytokine‐network features provide information beyond single‐mediator levels.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Methods</jats:title>\n<jats:p>\n                      In this prospective observational cohort study, baseline cerebrospinal fluid cytokine and chemokine profiling was performed in 346 RRMS patients, 61 primary progressive multiple sclerosis (PPMS) patients, and 196 neurological controls without inflammatory or neurodegenerative central nervous system disease. After 2‐year clinical and MRI follow‐up, 37 RRMS patients with clinical relapse and/or MRI activity were excluded, leaving 309 relapse‐free and MRI‐stable RRMS patients classified as stable RRMS (\n                      <jats:italic>n</jats:italic>\n                       = 241) or RRMS with PIRMA (\n                      <jats:italic>n</jats:italic>\n                       = 68). Cytokines were analyzed using two‐part hurdle models, cytokine interactomes, and machine‐learning classifiers.\n                    </jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Results</jats:title>\n<jats:p>Quantitative cytokine analyses distinguished multiple sclerosis from controls but showed substantial overlap across multiple sclerosis phenotypes. RRMS with PIRMA showed higher cerebrospinal fluid levels of tumor necrosis factor‐α, interleukin‐17, and RANTES than stable RRMS. Network analyses showed a more integrated cytokine interactome in RRMS with PIRMA. The network‐level model best distinguished RRMS with PIRMA from stable RRMS, with an area under the curve of 0.86, sensitivity of 77%, and specificity of 76%.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Interpretation</jats:title>\n<jats:p>Relapse‐independent progression in multiple sclerosis is associated with selective cytokine changes and broader reorganization of inflammatory network architecture, supporting cerebrospinal fluid cytokine interactome profiling as a translational approach to immune stratification.</jats:p>\n</jats:sec>",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/42618980/?fc=20240915071900&ff=20260820072942&v=2.20.1",
-    "links": {
-      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/42618980/?fc=20240915071900&ff=20260820072942&v=2.20.1"
-    },
-    "published_date": "2026-08-20T10:00:00Z",
-    "sources": [
-      "PubMed | Multiple Sclerosis",
-      "PubMed | MS + AI (broad)",
-      "PubMed | MS + AI (narrow)"
-    ],
-    "teams": [
-      {
-        "id": 1,
-        "name": "Team Gregory",
-        "slug": "team-gregory",
-        "organization": 6,
-        "is_active": true
-      },
-      {
-        "id": 8,
-        "name": "iAIMS",
-        "slug": "iaims",
-        "organization": 6,
-        "is_active": true
-      }
-    ],
-    "subjects": [
-      {
-        "id": 1,
-        "subject_name": "Multiple Sclerosis",
-        "description": "Clinical Trials and Article for MS",
-        "team_id": 1,
-        "created_at": "2021-01-03T01:00:00Z",
-        "updated_at": "2026-10-25T19:29:30.294299Z"
-      },
-      {
-        "id": 17,
-        "subject_name": "AI+MS",
-        "description": "",
-        "team_id": 8,
-        "created_at": "2026-10-19T15:11:15.772158Z",
-        "updated_at": "2026-10-19T15:11:15.772158Z"
-      }
-    ],
-    "publisher": "Wiley",
-    "container_title": "Annals of Clinical and Translational Neurology",
-    "authors": [
-      {
-        "author_id": 259048,
-        "given_name": "Antonio",
-        "family_name": "Bruno",
-        "full_name": "Antonio Bruno",
-        "ORCID": null,
-        "country": "IT"
-      },
-      {
-        "author_id": 563866,
-        "given_name": "Matteo",
-        "family_name": "Conti",
-        "full_name": "Matteo Conti",
-        "ORCID": "0000-0003-2879-2209",
-        "country": "IT"
-      },
-      {
-        "author_id": 352258,
-        "given_name": "Ettore",
-        "family_name": "Dolcetti",
-        "full_name": "Ettore Dolcetti",
-        "ORCID": "0000-0002-4594-4895",
-        "country": "IT"
-      },
-      {
-        "author_id": 266354,
-        "given_name": "Federica",
-        "family_name": "Azzolini",
-        "full_name": "Federica Azzolini",
-        "ORCID": null,
-        "country": "IT"
-      },
-      {
-        "author_id": 297083,
-        "given_name": "Angela",
-        "family_name": "Borrelli",
-        "full_name": "Angela Borrelli",
-        "ORCID": null,
-        "country": "IT"
-      },
-      {
-        "author_id": 216490,
-        "given_name": "Roberta",
-        "family_name": "Fantozzi",
-        "full_name": "Roberta Fantozzi",
-        "ORCID": "0000-0002-7527-575X",
-        "country": "IT"
-      },
-      {
-        "author_id": 259045,
-        "given_name": "Giovanni",
-        "family_name": "Galifi",
-        "full_name": "Giovanni Galifi",
-        "ORCID": null,
-        "country": "IT"
-      },
-      {
-        "author_id": 563867,
-        "given_name": "Giuseppe",
-        "family_name": "Maccarrone",
-        "full_name": "Giuseppe Maccarrone",
-        "ORCID": null,
-        "country": "IT"
-      },
-      {
-        "author_id": 563868,
-        "given_name": "Luca",
-        "family_name": "Montaguti",
-        "full_name": "Luca Montaguti",
-        "ORCID": null,
-        "country": "IT"
-      },
-      {
-        "author_id": 563869,
-        "given_name": "Marco",
-        "family_name": "Cervigni",
-        "full_name": "Marco Cervigni",
-        "ORCID": null,
-        "country": "IT"
-      },
-      {
-        "author_id": 563870,
-        "given_name": "Maddalena Dal",
-        "family_name": "Pozzo",
-        "full_name": "Maddalena Dal Pozzo",
-        "ORCID": null,
-        "country": "IT"
-      },
-      {
-        "author_id": 403135,
-        "given_name": "Roberto",
-        "family_name": "Furlan",
-        "full_name": "Roberto Furlan",
-        "ORCID": "0000-0001-7376-9425",
-        "country": "IT"
-      },
-      {
-        "author_id": 413343,
-        "given_name": "Annamaria",
-        "family_name": "Finardi",
-        "full_name": "Annamaria Finardi",
-        "ORCID": "0000-0002-7909-2600",
-        "country": "IT"
-      },
-      {
-        "author_id": 207541,
-        "given_name": "Girolama Alessandra",
-        "family_name": "Marfia",
-        "full_name": "Girolama Alessandra Marfia",
-        "ORCID": "0000-0001-5863-7758",
-        "country": "IT"
-      },
-      {
-        "author_id": 404178,
-        "given_name": "Marco",
-        "family_name": "Salvetti",
-        "full_name": "Marco Salvetti",
-        "ORCID": "0000-0002-0501-8803",
-        "country": "IT"
-      },
-      {
-        "author_id": 407333,
-        "given_name": "Antonella",
-        "family_name": "Conte",
-        "full_name": "Antonella Conte",
-        "ORCID": "0000-0002-6338-2961",
-        "country": "IT"
-      },
-      {
-        "author_id": 390470,
-        "given_name": "Fabio",
-        "family_name": "Buttari",
-        "full_name": "Fabio Buttari",
-        "ORCID": "0000-0002-6089-4670",
-        "country": "IT"
-      },
-      {
-        "author_id": 387559,
-        "given_name": "Diego",
-        "family_name": "Centonze",
-        "full_name": "Diego Centonze",
-        "ORCID": "0000-0002-8390-8545",
-        "country": "IT"
-      },
-      {
-        "author_id": 216489,
-        "given_name": "Luana",
-        "family_name": "Gilio",
-        "full_name": "Luana Gilio",
-        "ORCID": "0000-0001-7132-9098",
-        "country": "IT"
-      },
-      {
-        "author_id": 490990,
-        "given_name": "M.",
-        "family_name": "Stampanoni Bassi",
-        "full_name": "M. Stampanoni Bassi",
-        "ORCID": "0000-0003-4664-850X",
-        "country": "IT"
-      }
-    ],
-    "discovery_date": "2026-08-20T11:29:52.665708Z",
-    "last_updated": "2026-10-21T21:26:13.172799Z",
-    "article_subject_relevances": [],
-    "doi": "10.1002/acn3.70502",
-    "pmid": "42618980",
-    "pmcid": "PMC13490313",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "mesh": [],
-    "keywords": [
-      "PIRMA",
-      "autoimmunity",
-      "cytokines",
-      "multiple sclerosis",
-      "neuroinflammation"
-    ],
-    "access": "unknown",
-    "categories": [],
-    "ml_predictions": [
-      {
-        "id": 328311,
-        "algorithm": "pubmed_bert",
-        "model_version": "20260705_2",
-        "probability_score": 0.004050489515066147,
-        "predicted_relevant": false,
-        "created_date": "2026-08-20T11:33:07.733396Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 328324,
-        "algorithm": "lgbm_tfidf",
-        "model_version": "20260705",
-        "probability_score": 0.03995885799627812,
-        "predicted_relevant": false,
-        "created_date": "2026-08-20T11:33:17.807510Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 328337,
-        "algorithm": "lstm",
-        "model_version": "20260705_2",
-        "probability_score": 0.0030431959312409163,
-        "predicted_relevant": false,
-        "created_date": "2026-08-20T11:33:42.434641Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      }
-    ],
-    "ml_score": 0.015684181147528394,
     "clinical_trials": []
   }
 ]
