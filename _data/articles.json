@@ -1,5 +1,177 @@
 [
   {
+    "article_id": 338858,
+    "title": "Hybrid deep-feature-based classification of multiple sclerosis ataxia using plantar-pressure images",
+    "summary": "<jats:sec>\n<jats:title>Background</jats:title>\n<jats:p>Multiple sclerosis (MS) can impair balance and gait. Plantar-pressure images provide a potential basis for objective assessment of MS-related ataxia.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Objective</jats:title>\n<jats:p>To evaluate a hybrid deep-feature framework for distinguishing MS ataxia from healthy controls.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Methods</jats:title>\n<jats:p>The single-centre public dataset comprised 226 images from 105 participants: 43 with MS ataxia and 62 controls, with 126 and 100 images, respectively. Features from 19 pretrained convolutional neural networks were screened, and five representations were fused. Iterative neighbourhood component analysis (INCA) reduced the fused vector. Nested participant-grouped cross-validation used ten outer folds and five inner folds for model selection. Support vector machine (SVM) and k-nearest neighbour (kNN) classifiers were evaluated. Participant labels were obtained by majority voting, with ties assigned to controls. An overlay-masking probe tested whether overlays drive classification.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Results</jats:title>\n<jats:p>Pooled image-level accuracy was 96.46% for kNN and 95.58% for SVM. Participant-level kNN accuracy was 96.19% (101/105; Wilson 95% confidence interval, 90.61–98.51%), with 97.67% sensitivity, 95.16% specificity and 96.42% balanced accuracy. Participant-level SVM accuracy was 98.10% (103/105) with ties assigned to controls and 96.19% (101/105) with ties assigned to MS. In the probe, overlay-only images gave near-chance accuracy, and training on masked images gave accuracy similar to training on original images.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Conclusion</jats:title>\n<jats:p>The framework achieved high internal performance for separating MS ataxia from healthy controls in one cohort. The overlays alone carried little class information, but accuracy depended on how repeated images were grouped. Audited participant identifiers, external validation and comparison with other balance disorders are required before clinical use.</jats:p>\n</jats:sec>",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43208871/?fc=20240915071900&ff=20261218132531&v=2.20.2",
+    "links": {
+      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/43208871/?fc=20240915071900&ff=20261218132531&v=2.20.2"
+    },
+    "published_date": "2026-12-18T11:00:00Z",
+    "sources": [
+      "PubMed | Multiple Sclerosis",
+      "PubMed | MS + AI (broad)",
+      "PubMed | MS + AI (narrow)"
+    ],
+    "teams": [
+      {
+        "id": 1,
+        "name": "Team Gregory",
+        "slug": "team-gregory",
+        "organization": 6,
+        "is_active": true
+      },
+      {
+        "id": 8,
+        "name": "iAIMS",
+        "slug": "iaims",
+        "organization": 6,
+        "is_active": true
+      }
+    ],
+    "subjects": [
+      {
+        "id": 1,
+        "subject_name": "Multiple Sclerosis",
+        "description": "Clinical Trials and Article for MS",
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
+      },
+      {
+        "id": 17,
+        "subject_name": "AI+MS",
+        "description": "",
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
+      }
+    ],
+    "publisher": "SAGE Publications",
+    "container_title": "Technology and Health Care",
+    "authors": [
+      {
+        "author_id": 570892,
+        "given_name": "İrem",
+        "family_name": "Taşcı",
+        "full_name": "İrem Taşcı",
+        "ORCID": "0000-0001-7069-769X",
+        "country": "TR"
+      },
+      {
+        "author_id": 323111,
+        "given_name": "Burak",
+        "family_name": "Tasci",
+        "full_name": "Burak Tasci",
+        "ORCID": "0000-0002-4490-0946",
+        "country": "TR"
+      },
+      {
+        "author_id": 615826,
+        "given_name": "Prabal Datta",
+        "family_name": "Barua",
+        "full_name": "Prabal Datta Barua",
+        "ORCID": "0000-0001-5117-8333",
+        "country": null
+      },
+      {
+        "author_id": 400968,
+        "given_name": "Sengul",
+        "family_name": "Dogan",
+        "full_name": "Sengul Dogan",
+        "ORCID": "0000-0001-9677-5684",
+        "country": "TR"
+      },
+      {
+        "author_id": 604168,
+        "given_name": "Turker",
+        "family_name": "Tuncer",
+        "full_name": "Turker Tuncer",
+        "ORCID": "0000-0002-5126-6445",
+        "country": "TR"
+      },
+      {
+        "author_id": 615827,
+        "given_name": "Subrata",
+        "family_name": "Chakraborty",
+        "full_name": "Subrata Chakraborty",
+        "ORCID": "0000-0002-0102-5424",
+        "country": null
+      },
+      {
+        "author_id": 615828,
+        "given_name": "U. R.",
+        "family_name": "Acharya",
+        "full_name": "U. R. Acharya",
+        "ORCID": "0000-0003-2689-8552",
+        "country": null
+      }
+    ],
+    "discovery_date": "2026-12-18T18:25:35.608378Z",
+    "last_updated": "2026-12-19T00:25:49.656939Z",
+    "article_subject_relevances": [],
+    "doi": "10.1177/09287329261514771",
+    "pmid": "43208871",
+    "pmcid": null,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "mesh": [],
+    "keywords": [
+      "ataxia",
+      "deep feature fusion",
+      "feature selection",
+      "multiple sclerosis",
+      "participant-grouped validation",
+      "plantar pressure"
+    ],
+    "access": "unknown",
+    "categories": [],
+    "ml_predictions": [
+      {
+        "id": 349331,
+        "algorithm": "pubmed_bert",
+        "model_version": "20260705_2",
+        "probability_score": 0.06258019059896469,
+        "predicted_relevant": false,
+        "created_date": "2026-12-18T19:12:49.176403Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      },
+      {
+        "id": 349338,
+        "algorithm": "lgbm_tfidf",
+        "model_version": "20260705",
+        "probability_score": 0.05935123041547373,
+        "predicted_relevant": false,
+        "created_date": "2026-12-18T19:12:50.089800Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      },
+      {
+        "id": 349345,
+        "algorithm": "lstm",
+        "model_version": "20260705_2",
+        "probability_score": 0.025513533502817154,
+        "predicted_relevant": false,
+        "created_date": "2026-12-18T19:12:52.120026Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      }
+    ],
+    "ml_score": 0.04914831817241853,
+    "clinical_trials": []
+  },
+  {
     "article_id": 338441,
     "title": "Implementing digital twin-enabled neuroinformatics for multiple sclerosis within a translational learning health system",
     "summary": "<jats:title>Abstract</jats:title>\n<jats:p>This Special Communication outlines a pragmatic, governance-aware schema for implementing digital twins (DTs) within a Learning Health System (LHS) and a companion Learning Research System (LRS), using multiple sclerosis (MS) as a translational model. Within the LHS, routine clinical data are transformed into actionable insights, while the LRS extends this process to discovery and iterative improvement. The NEurOinformatics Network (NEON) initiative initiated a DT framework for MS as a foundation for AI-enabled precision neurology. The DT integrates multimodal longitudinal data, including electronic health records, MRI, biomarkers, digital behavioral metrics, and registry datasets to model disease trajectories and guide individualized care. Synthetic data augment underrepresented cohorts, improving representativeness while safeguarding privacy. NEON’s multi-phase roadmap spans ideation through early clinical translation. Integrated within the Great Plains Institutional Development Award (GP IDeA) Clinical and Translational Research Network, the project advances data infrastructure, workforce development, and AI-driven translational science across IDeA states. Emerging insights highlight the importance of team science and institution-wide collaboration, while addressing barriers related to interoperability, digital biomarker validation, and limited AI workforce capacity. Collectively, this work positions DTs as scalable and generalizable assets for precision neurology within LHS and LRS environments.</jats:p>",
@@ -213,7 +385,7 @@
         "family_name": "Puentes",
         "full_name": "Gabriela Puentes",
         "ORCID": null,
-        "country": null
+        "country": "KR"
       },
       {
         "author_id": 613338,
@@ -221,7 +393,7 @@
         "family_name": "Espinosa",
         "full_name": "Oscar Espinosa",
         "ORCID": "0000-0003-4893-0509",
-        "country": null
+        "country": "KR"
       },
       {
         "author_id": 613339,
@@ -229,7 +401,7 @@
         "family_name": "Rodríguez",
         "full_name": "Jhonathan Rodríguez",
         "ORCID": null,
-        "country": null
+        "country": "CO"
       },
       {
         "author_id": 613340,
@@ -237,7 +409,7 @@
         "family_name": "Rojas",
         "full_name": "Felipe Rojas",
         "ORCID": null,
-        "country": null
+        "country": "IT"
       },
       {
         "author_id": 613341,
@@ -245,7 +417,7 @@
         "family_name": "Aneja",
         "full_name": "Sanjay Aneja",
         "ORCID": null,
-        "country": null
+        "country": "US"
       },
       {
         "author_id": 502797,
@@ -8547,7 +8719,7 @@
       }
     ],
     "discovery_date": "2026-10-23T17:25:30.252740Z",
-    "last_updated": "2026-12-18T00:26:43.403461Z",
+    "last_updated": "2026-12-19T00:26:09.053119Z",
     "article_subject_relevances": [],
     "doi": "10.1038/s41467-026-75827-7",
     "pmid": "43078850",
@@ -17662,7 +17834,7 @@
       }
     ],
     "discovery_date": "2026-09-07T17:25:26.542002Z",
-    "last_updated": "2026-12-18T00:26:45.040845Z",
+    "last_updated": "2026-12-19T00:26:10.706499Z",
     "article_subject_relevances": [],
     "doi": "10.1038/s41582-026-01263-2",
     "pmid": "42706420",
@@ -20678,316 +20850,6 @@
       }
     ],
     "ml_score": 0.006444680031516774,
-    "clinical_trials": []
-  },
-  {
-    "article_id": 323599,
-    "title": "Therapeutic targeting of G protein-coupled receptors in central nervous system disorders: from novel mechanisms to precision pharmacology",
-    "summary": "<div><p>Eur J Pharmacol. 2026 Aug 20:179275. doi: 10.1016/j.ejphar.2026.179275. Online ahead of print.</p><p><b>ABSTRACT</b></p><p>G protein-coupled receptors (GPCRs) are major therapeutic targets for central nervous system disorders, with more than 500 approved drugs targeting this receptor family worldwide. This review comprehensively examines the pathophysiological roles and therapeutic potential of GPCRs in major neurological and psychiatric disorders, including Parkinson's disease (PD), Alzheimer's disease (AD), multiple sclerosis (MS), and depression. We highlight how dysregulated signaling through specific GPCRs, including dopamine and adenosine A2A receptors in PD, the mGlu5 receptor and muscarinic acetylcholine receptors in AD, S1P and GPR17 receptors in MS, and 5-HT1A and GPR39 receptors in depression, contributes to disease pathogenesis. Beyond canonical monomeric activation, this review emphasizes emerging concepts in GPCR heterodimerization (e.g., the 5-HT1A/orexin 1 receptor complex activating Gαs pathways), biased signaling, and allosteric modulation, which provide opportunities to develop therapeutics with greater specificity and fewer adverse effects. We also evaluate the therapeutic potential of targeting these mechanisms using specific pharmacological agents, including synthetic compounds and structurally defined natural product-derived molecules. The chemical structures of key natural products-including paeoniflorin, rosmarinic acid, and ergothioneine-are presented, with their GPCR interactions and critical pharmacophores highlighted. Finally, we discuss future directions involving advanced technologies, including cryo-electron microscopy, induced pluripotent stem cell-derived brain organoids, structural biology, and artificial intelligence, to improve understanding of complex GPCR signaling. The development of biased ligands, stage-specific interventions, and GPCR-based biomarkers represents a critical step toward personalized and more effective treatments for neurological disorders.</p><p>PMID:<a href=\"https://pubmed.ncbi.nlm.nih.gov/42624449/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1BcJI_Rc2aE63Ua-t3gl15SmXX-8TV87zIWQkV8W1THnDMqUZe&amp;fc=20240915071900&amp;ff=20260821012706&amp;v=2.20.1\">42624449</a> | DOI:<a href=\"https://doi.org/10.1016/j.ejphar.2026.179275\">10.1016/j.ejphar.2026.179275</a></p></div>",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/42624449/?fc=20240915071900&ff=20260821012706&v=2.20.1",
-    "links": {
-      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/42624449/?fc=20240915071900&ff=20260821012706&v=2.20.1"
-    },
-    "published_date": "2026-08-20T10:00:00Z",
-    "sources": [
-      "PubMed | Multiple Sclerosis",
-      "PubMed | MS + AI (broad)",
-      "PubMed | MS + AI (narrow)"
-    ],
-    "teams": [
-      {
-        "id": 1,
-        "name": "Team Gregory",
-        "slug": "team-gregory",
-        "organization": 6,
-        "is_active": true
-      },
-      {
-        "id": 8,
-        "name": "iAIMS",
-        "slug": "iaims",
-        "organization": 6,
-        "is_active": true
-      }
-    ],
-    "subjects": [
-      {
-        "id": 1,
-        "subject_name": "Multiple Sclerosis",
-        "description": "Clinical Trials and Article for MS",
-        "team_id": 1,
-        "created_at": "2021-01-03T01:00:00Z",
-        "updated_at": "2026-10-25T19:29:30.294299Z"
-      },
-      {
-        "id": 17,
-        "subject_name": "AI+MS",
-        "description": "",
-        "team_id": 8,
-        "created_at": "2026-10-19T15:11:15.772158Z",
-        "updated_at": "2026-10-19T15:11:15.772158Z"
-      }
-    ],
-    "publisher": "Elsevier BV",
-    "container_title": "European Journal of Pharmacology",
-    "authors": [
-      {
-        "author_id": 564223,
-        "given_name": "Chicheng",
-        "family_name": "Zhou",
-        "full_name": "Chicheng Zhou",
-        "ORCID": null,
-        "country": "CN"
-      },
-      {
-        "author_id": 550751,
-        "given_name": "Chunting",
-        "family_name": "Zhu",
-        "full_name": "Chunting Zhu",
-        "ORCID": "0009-0009-3096-9457",
-        "country": "CN"
-      },
-      {
-        "author_id": 448505,
-        "given_name": "Xueying",
-        "family_name": "Wang",
-        "full_name": "Xueying Wang",
-        "ORCID": "0000-0002-5804-8993",
-        "country": "CN"
-      },
-      {
-        "author_id": 470400,
-        "given_name": "Yang",
-        "family_name": "Yang",
-        "full_name": "Yang Yang",
-        "ORCID": "0000-0001-7432-4735",
-        "country": "CN"
-      },
-      {
-        "author_id": 564224,
-        "given_name": "Jinhuan",
-        "family_name": "Wei",
-        "full_name": "Jinhuan Wei",
-        "ORCID": "0000-0003-2887-1564",
-        "country": "CN"
-      }
-    ],
-    "discovery_date": "2026-08-21T05:27:12.380939Z",
-    "last_updated": "2026-10-21T21:26:11.853346Z",
-    "article_subject_relevances": [],
-    "doi": "10.1016/j.ejphar.2026.179275",
-    "pmid": "42624449",
-    "pmcid": null,
-    "publication_types": [
-      "Journal Article",
-      "Review"
-    ],
-    "mesh": [
-      {
-        "descriptor": "Humans",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Receptors, G-Protein-Coupled",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Receptors, G-Protein-Coupled",
-        "qualifier": "metabolism",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Receptors, G-Protein-Coupled",
-        "qualifier": "antagonists & inhibitors",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Animals",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Central Nervous System Diseases",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Central Nervous System Diseases",
-        "qualifier": "drug therapy",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Central Nervous System Diseases",
-        "qualifier": "metabolism",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Signal Transduction",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Signal Transduction",
-        "qualifier": "drug effects",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Molecular Targeted Therapy",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Precision Medicine",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Precision Medicine",
-        "qualifier": "methods",
-        "major_topic": false
-      }
-    ],
-    "keywords": [
-      "Alzheimer's disease",
-      "Depression",
-      "G protein-coupled receptors",
-      "Multiple sclerosis",
-      "Natural products",
-      "Parkinson's disease"
-    ],
-    "access": "unknown",
-    "categories": [
-      {
-        "id": 9,
-        "category_name": "ALL Stem Cell Research",
-        "category_description": "Research into stem cells and cell-based approaches to repairing or replacing damaged tissue. This umbrella category brings together haematopoietic stem cell transplantation (HSCT and AHSCT), mesenchymal stem and stromal cells (MSCs), transplanted neural and oligodendrocyte progenitor cells, induced pluripotent stem cells (iPSCs), and the cell therapy products derived from them.",
-        "category_slug": "stem-cells",
-        "category_terms": [
-          "stem cell",
-          "stem cells",
-          "stem-cell",
-          "stem-cells",
-          "mesenchymal stromal cell",
-          "mesenchymal stromal cells",
-          "stromal vascular fraction",
-          "olfactory ensheathing cell",
-          "olfactory ensheathing cells",
-          "bone marrow transplant",
-          "bone marrow transplantation",
-          "cord blood",
-          "umbilical cord blood",
-          "haploidentical",
-          "CD34",
-          "HSCT",
-          "AHSCT",
-          "ASCT",
-          "auto-HSCT",
-          "allo-HSCT",
-          "auto-SCT",
-          "allo-SCT",
-          "BMT",
-          "PBSC",
-          "HSPC",
-          "MSC",
-          "MSCs",
-          "iPSC",
-          "iPSCs",
-          "iPS cell",
-          "iPS cells",
-          "hiPSC",
-          "hESC",
-          "hESCs",
-          "pluripotent",
-          "multipotent",
-          "regenerative medicine",
-          "NurOwn",
-          "MSC-NTF",
-          "remestemcel",
-          "lenzumestrocel",
-          "stemirac",
-          "darvadstrocel",
-          "cell transplantation",
-          "cell transplant",
-          "cell graft",
-          "cell grafts",
-          "OPC transplantation",
-          "OPC transplant",
-          "transplanted OPCs",
-          "engrafted OPCs"
-        ],
-        "category_exclude_terms": [
-          "endogenous remyelination",
-          "endogenous OPCs",
-          "endogenous oligodendrocyte",
-          "resident OPCs",
-          "astrocyte-conditioned medium",
-          "OPC-intrinsic"
-        ],
-        "category_type": "automatic",
-        "modality": "cell_gene_therapy"
-      },
-      {
-        "id": 70,
-        "category_name": "GPR17",
-        "category_description": "GPR17 is an orphan G-protein-coupled receptor (physiological agonist unknown) that brakes OPC differentiation; its blockade enables remyelination, making it a promising MS drug target. Selective tool compounds and antagonist patents have surged, yielding the first clinical candidate, PTD802. A cryo-EM structure now supports structure-based design. Source: Trends Pharmacol Sci 2025, PMID 40544085.",
-        "category_slug": "gpr17",
-        "category_terms": [
-          "GPR17",
-          "PTD802",
-          "G protein-coupled receptor 17",
-          "PTD-802",
-          "galinex",
-          "MDL29,951"
-        ],
-        "category_exclude_terms": [],
-        "category_type": "automatic",
-        "modality": "research_topic"
-      }
-    ],
-    "ml_predictions": [
-      {
-        "id": 328490,
-        "algorithm": "pubmed_bert",
-        "model_version": "20260705_2",
-        "probability_score": 0.0010872341226786375,
-        "predicted_relevant": false,
-        "created_date": "2026-08-21T05:31:45.080926Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 328503,
-        "algorithm": "lgbm_tfidf",
-        "model_version": "20260705",
-        "probability_score": 0.20643152859974664,
-        "predicted_relevant": false,
-        "created_date": "2026-08-21T05:31:47.163901Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 328516,
-        "algorithm": "lstm",
-        "model_version": "20260705_2",
-        "probability_score": 0.5216143727302551,
-        "predicted_relevant": false,
-        "created_date": "2026-08-21T05:31:49.243164Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      }
-    ],
-    "ml_score": 0.2430443784842268,
     "clinical_trials": []
   }
 ]
