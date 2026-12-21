@@ -72,7 +72,7 @@
         "family_name": "Barua",
         "full_name": "Prabal Datta Barua",
         "ORCID": "0000-0001-5117-8333",
-        "country": null
+        "country": "AU"
       },
       {
         "author_id": 400968,
@@ -96,7 +96,7 @@
         "family_name": "Chakraborty",
         "full_name": "Subrata Chakraborty",
         "ORCID": "0000-0002-0102-5424",
-        "country": null
+        "country": "AU"
       },
       {
         "author_id": 615828,
@@ -104,7 +104,7 @@
         "family_name": "Acharya",
         "full_name": "U. R. Acharya",
         "ORCID": "0000-0003-2689-8552",
-        "country": null
+        "country": "AU"
       }
     ],
     "discovery_date": "2026-12-18T18:25:35.608378Z",
@@ -8748,7 +8748,7 @@
       }
     ],
     "discovery_date": "2026-10-23T17:25:30.252740Z",
-    "last_updated": "2026-12-20T00:25:32.129823Z",
+    "last_updated": "2026-12-21T00:26:32.857686Z",
     "article_subject_relevances": [],
     "doi": "10.1038/s41467-026-75827-7",
     "pmid": "43078850",
@@ -12241,9 +12241,76 @@
     "pmid": "42804180",
     "pmcid": null,
     "publication_types": [
-      "Journal Article"
+      "Journal Article",
+      "Review"
     ],
-    "mesh": [],
+    "mesh": [
+      {
+        "descriptor": "Humans",
+        "qualifier": null,
+        "major_topic": false
+      },
+      {
+        "descriptor": "Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease",
+        "qualifier": null,
+        "major_topic": true
+      },
+      {
+        "descriptor": "Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease",
+        "qualifier": "diagnostic imaging",
+        "major_topic": false
+      },
+      {
+        "descriptor": "Magnetic Resonance Imaging",
+        "qualifier": null,
+        "major_topic": true
+      },
+      {
+        "descriptor": "Magnetic Resonance Imaging",
+        "qualifier": "methods",
+        "major_topic": false
+      },
+      {
+        "descriptor": "Brain",
+        "qualifier": null,
+        "major_topic": false
+      },
+      {
+        "descriptor": "Brain",
+        "qualifier": "diagnostic imaging",
+        "major_topic": false
+      },
+      {
+        "descriptor": "Myelin-Oligodendrocyte Glycoprotein",
+        "qualifier": null,
+        "major_topic": true
+      },
+      {
+        "descriptor": "Myelin-Oligodendrocyte Glycoprotein",
+        "qualifier": "immunology",
+        "major_topic": false
+      },
+      {
+        "descriptor": "Spinal Cord",
+        "qualifier": null,
+        "major_topic": false
+      },
+      {
+        "descriptor": "Spinal Cord",
+        "qualifier": "diagnostic imaging",
+        "major_topic": false
+      },
+      {
+        "descriptor": "Optic Nerve",
+        "qualifier": null,
+        "major_topic": false
+      },
+      {
+        "descriptor": "Optic Nerve",
+        "qualifier": "diagnostic imaging",
+        "major_topic": false
+      }
+    ],
     "keywords": [],
     "access": "unknown",
     "categories": [
@@ -16724,18 +16791,94 @@
       }
     ],
     "discovery_date": "2026-09-09T17:28:42.296417Z",
-    "last_updated": "2026-10-21T21:26:07.188043Z",
+    "last_updated": "2026-12-21T00:37:27.657922Z",
     "article_subject_relevances": [],
     "doi": "10.1093/brain/awag303",
     "pmid": "42714077",
-    "pmcid": null,
+    "pmcid": "PMC13846717",
     "publication_types": [
       "Journal Article"
     ],
-    "mesh": [],
+    "mesh": [
+      {
+        "descriptor": "Humans",
+        "qualifier": null,
+        "major_topic": false
+      },
+      {
+        "descriptor": "B-Lymphocytes",
+        "qualifier": null,
+        "major_topic": true
+      },
+      {
+        "descriptor": "B-Lymphocytes",
+        "qualifier": "immunology",
+        "major_topic": false
+      },
+      {
+        "descriptor": "B-Lymphocytes",
+        "qualifier": "drug effects",
+        "major_topic": false
+      },
+      {
+        "descriptor": "T-Lymphocytes",
+        "qualifier": null,
+        "major_topic": true
+      },
+      {
+        "descriptor": "T-Lymphocytes",
+        "qualifier": "immunology",
+        "major_topic": false
+      },
+      {
+        "descriptor": "T-Lymphocytes",
+        "qualifier": "drug effects",
+        "major_topic": false
+      },
+      {
+        "descriptor": "Multiple Sclerosis",
+        "qualifier": null,
+        "major_topic": true
+      },
+      {
+        "descriptor": "Multiple Sclerosis",
+        "qualifier": "immunology",
+        "major_topic": false
+      },
+      {
+        "descriptor": "Multiple Sclerosis",
+        "qualifier": "drug therapy",
+        "major_topic": false
+      },
+      {
+        "descriptor": "Antibodies, Monoclonal, Humanized",
+        "qualifier": null,
+        "major_topic": false
+      },
+      {
+        "descriptor": "Antibodies, Monoclonal, Humanized",
+        "qualifier": "therapeutic use",
+        "major_topic": false
+      },
+      {
+        "descriptor": "Female",
+        "qualifier": null,
+        "major_topic": false
+      },
+      {
+        "descriptor": "Adult",
+        "qualifier": null,
+        "major_topic": false
+      },
+      {
+        "descriptor": "Male",
+        "qualifier": null,
+        "major_topic": false
+      }
+    ],
     "keywords": [
-      "B cells",
-      "T cells",
+      "B cell",
+      "T cell",
       "machine learning",
       "multiple sclerosis",
       "neuroimmunology",
@@ -17863,7 +18006,7 @@
       }
     ],
     "discovery_date": "2026-09-07T17:25:26.542002Z",
-    "last_updated": "2026-12-20T00:25:34.113459Z",
+    "last_updated": "2026-12-21T00:26:34.553071Z",
     "article_subject_relevances": [],
     "doi": "10.1038/s41582-026-01263-2",
     "pmid": "42706420",
