@@ -1,5 +1,321 @@
 [
   {
+    "article_id": 339634,
+    "title": "Deep-Aging: Prediction of ER–Membrane Contact Sites in Humans to Reduce Aging",
+    "summary": "<div><p>Annu Int Conf IEEE Eng Med Biol Soc. 2026 Jul;2026:6704-6707. doi: 10.1109/EMBC60369.2026.11837303.</p><p><b>ABSTRACT</b></p><p>Aging has been associated at the cellular level with oxidative stress, accumulated DNA alterations, compromised proteostasis, and ineffective organelle turnover. It should come as no surprise that aging affects the function of specific organelles, such as the endoplasmic reticulum (ER) and mitochondria, which may also impact the contact sites between these organelles. The key risk factor for neurodegenerative illnesses, such as Parkinson's disease (PD), Alzheimer's disease (AD), and primary progressive multiple sclerosis (PPMS), is thought to be aging. Therefore, correct recognition of ER-based membrane contact sites is crucial to tackle the aging and Alzheimer's related diseases. In this work, a CNN-based model was constructed to classify ER-based membrane contact sites. In the projected model, sequences were encoded using the pseudo amino acid composition, word2vec, normalized moreau-broto autocorrelation, and evolutionary scale modeling. Subsequently, these encoded features were optimized by utilizing ANOVA and inputted into a convolutional neural network-based classifier on 10-fold CV. The performance of the projected model was good on training data with an average accuracy score of 88.13 and an AUC value of 0.917.</p><p>PMID:<a href=\"https://pubmed.ncbi.nlm.nih.gov/43231912/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1BcJI_Rc2aE63Ua-t3gl15SmXX-8TV87zIWQkV8W1THnDMqUZe&amp;fc=20240915071900&amp;ff=20261223192522&amp;v=2.20.2\">43231912</a> | DOI:<a href=\"https://doi.org/10.1109/EMBC60369.2026.11837303\">10.1109/EMBC60369.2026.11837303</a></p></div>",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43231912/?fc=20240915071900&ff=20261223192522&v=2.20.2",
+    "links": {
+      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/43231912/?fc=20240915071900&ff=20261223192522&v=2.20.2"
+    },
+    "published_date": "2026-12-23T11:00:00Z",
+    "sources": [
+      "PubMed | Multiple Sclerosis",
+      "PubMed | MS + AI (broad)",
+      "PubMed | MS + AI (narrow)"
+    ],
+    "teams": [
+      {
+        "id": 1,
+        "name": "Team Gregory",
+        "slug": "team-gregory",
+        "organization": 6,
+        "is_active": true
+      },
+      {
+        "id": 8,
+        "name": "iAIMS",
+        "slug": "iaims",
+        "organization": 6,
+        "is_active": true
+      }
+    ],
+    "subjects": [
+      {
+        "id": 1,
+        "subject_name": "Multiple Sclerosis",
+        "description": "Clinical Trials and Article for MS",
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
+      },
+      {
+        "id": 17,
+        "subject_name": "AI+MS",
+        "description": "",
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
+      }
+    ],
+    "publisher": "IEEE",
+    "container_title": "2026 48th Annual International Conference of the IEEE Engineering in Medicine &amp; Biology Society (EMBC)",
+    "authors": [
+      {
+        "author_id": 618042,
+        "given_name": "Hasan",
+        "family_name": "Zulfiqar",
+        "full_name": "Hasan Zulfiqar",
+        "ORCID": null,
+        "country": null
+      }
+    ],
+    "discovery_date": "2026-12-24T00:25:48.086455Z",
+    "last_updated": "2026-12-24T00:31:34.848745Z",
+    "article_subject_relevances": [],
+    "doi": "10.1109/EMBC60369.2026.11837303",
+    "pmid": "43231912",
+    "pmcid": null,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "mesh": [
+      {
+        "descriptor": "Humans",
+        "qualifier": null,
+        "major_topic": false
+      },
+      {
+        "descriptor": "Aging",
+        "qualifier": null,
+        "major_topic": true
+      },
+      {
+        "descriptor": "Aging",
+        "qualifier": "physiology",
+        "major_topic": false
+      },
+      {
+        "descriptor": "Endoplasmic Reticulum",
+        "qualifier": null,
+        "major_topic": true
+      },
+      {
+        "descriptor": "Endoplasmic Reticulum",
+        "qualifier": "metabolism",
+        "major_topic": false
+      },
+      {
+        "descriptor": "Convolutional Neural Networks",
+        "qualifier": null,
+        "major_topic": false
+      },
+      {
+        "descriptor": "Neural Networks, Computer",
+        "qualifier": null,
+        "major_topic": false
+      },
+      {
+        "descriptor": "Prediction Algorithms",
+        "qualifier": null,
+        "major_topic": false
+      }
+    ],
+    "keywords": [],
+    "access": "unknown",
+    "categories": [],
+    "ml_predictions": [
+      {
+        "id": 349997,
+        "algorithm": "pubmed_bert",
+        "model_version": "20260705_2",
+        "probability_score": 2.1974608443997568e-06,
+        "predicted_relevant": false,
+        "created_date": "2026-12-24T01:10:55.212910Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      },
+      {
+        "id": 350008,
+        "algorithm": "lgbm_tfidf",
+        "model_version": "20260705",
+        "probability_score": 0.04669883236193446,
+        "predicted_relevant": false,
+        "created_date": "2026-12-24T01:10:56.230218Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      },
+      {
+        "id": 350019,
+        "algorithm": "lstm",
+        "model_version": "20260705_2",
+        "probability_score": 0.0078207328915596,
+        "predicted_relevant": false,
+        "created_date": "2026-12-24T01:10:58.301560Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      }
+    ],
+    "ml_score": 0.018173920904779487,
+    "clinical_trials": []
+  },
+  {
+    "article_id": 339563,
+    "title": "Modifiable predictors of sleep quality in multiple sclerosis: A prospective cohort study",
+    "summary": "<div><p>Mult Scler Relat Disord. 2026 Dec 2;118:108122. doi: 10.1016/j.msard.2026.108122. Online ahead of print.</p><p><b>ABSTRACT</b></p><p>BACKGROUND: Poor sleep quality is common in people with multiple sclerosis (pwMS) and reduces quality of life.</p><p>OBJECTIVES: To examine associations between modifiable factors and sleep quality in pwMS.</p><p>METHODS: In a prospective clinic cohort (2017-2023), we evaluated whether baseline measures of disability, depression, fatigue, and pain were associated with poor sleep quality (Pittsburgh Sleep Quality Index, PSQI) cross-sectionally using covariate-adjusted linear regression, structural equation modeling (SEM), and LASSO logistic regression, and longitudinally using mixed-effects models.</p><p>RESULTS: In this cohort (n = 750; mean age 48.9 years; 80.3% women, 88.7% relapsing type), higher body mass index (β [95% CI]: 0.06 [0.01, 0.12], p = .001) and area deprivation index (6.78 [2.17, 11.39], p &lt; .001) were associated with worse baseline PSQI scores. In adjusted analyses (n = 730), disability, depression, fatigue, and pain were each associated with worse sleep. In SEM, pain had a moderate direct effect on sleep (β [95% CI]: 0.56 [0.48, 0.64], p &lt; .001). LASSO models that included pain outperformed the benchmark (AUROC 0.741 vs 0.517). Longitudinally (n = 382), time and higher baseline pain predicted worse sleep (β [95% CI]: time in months, 0.04 [0.02, 0.06], p &lt; .001; pain, 0.36 [0.31, 0.41], p &lt; .001).</p><p>CONCLUSION: Pain is a key, potentially modifiable driver of poor sleep quality in pwMS.</p><p>PMID:<a href=\"https://pubmed.ncbi.nlm.nih.gov/43227796/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1BcJI_Rc2aE63Ua-t3gl15SmXX-8TV87zIWQkV8W1THnDMqUZe&amp;fc=20240915071900&amp;ff=20261223012524&amp;v=2.20.2\">43227796</a> | DOI:<a href=\"https://doi.org/10.1016/j.msard.2026.108122\">10.1016/j.msard.2026.108122</a></p></div>",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43227796/?fc=20240915071900&ff=20261223012524&v=2.20.2",
+    "links": {
+      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/43227796/?fc=20240915071900&ff=20261223012524&v=2.20.2"
+    },
+    "published_date": "2026-12-22T11:00:00Z",
+    "sources": [
+      "PubMed | Multiple Sclerosis",
+      "PubMed | MS + AI (broad)",
+      "PubMed | MS + AI (narrow)"
+    ],
+    "teams": [
+      {
+        "id": 1,
+        "name": "Team Gregory",
+        "slug": "team-gregory",
+        "organization": 6,
+        "is_active": true
+      },
+      {
+        "id": 8,
+        "name": "iAIMS",
+        "slug": "iaims",
+        "organization": 6,
+        "is_active": true
+      }
+    ],
+    "subjects": [
+      {
+        "id": 1,
+        "subject_name": "Multiple Sclerosis",
+        "description": "Clinical Trials and Article for MS",
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
+      },
+      {
+        "id": 17,
+        "subject_name": "AI+MS",
+        "description": "",
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
+      }
+    ],
+    "publisher": "Elsevier BV",
+    "container_title": "Multiple Sclerosis and Related Disorders",
+    "authors": [
+      {
+        "author_id": 617865,
+        "given_name": "Marisa",
+        "family_name": "DelSignore",
+        "full_name": "Marisa DelSignore",
+        "ORCID": "0000-0002-8462-1968",
+        "country": "US"
+      },
+      {
+        "author_id": 414670,
+        "given_name": "Shruthi",
+        "family_name": "Venkatesh",
+        "full_name": "Shruthi Venkatesh",
+        "ORCID": "0000-0001-9113-0502",
+        "country": "US"
+      },
+      {
+        "author_id": 254842,
+        "given_name": "Wen",
+        "family_name": "Zhu",
+        "full_name": "Wen Zhu",
+        "ORCID": null,
+        "country": "US"
+      },
+      {
+        "author_id": 533693,
+        "given_name": "Matthew",
+        "family_name": "Goodman",
+        "full_name": "Matthew Goodman",
+        "ORCID": null,
+        "country": "US"
+      },
+      {
+        "author_id": 385985,
+        "given_name": "Zongqi",
+        "family_name": "Xia",
+        "full_name": "Zongqi Xia",
+        "ORCID": "0000-0003-1500-2589",
+        "country": "US"
+      }
+    ],
+    "discovery_date": "2026-12-23T06:25:36.997214Z",
+    "last_updated": "2026-12-23T18:25:38.041146Z",
+    "article_subject_relevances": [],
+    "doi": "10.1016/j.msard.2026.108122",
+    "pmid": "43227796",
+    "pmcid": null,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "mesh": [],
+    "keywords": [
+      "Longitudinal cohort study",
+      "Machine learning prediction",
+      "Multiple sclerosis",
+      "Pain",
+      "Patient-reported outcomes",
+      "Pittsburgh sleep quality index",
+      "Sleep quality",
+      "Structural equation modeling"
+    ],
+    "access": "open",
+    "categories": [],
+    "ml_predictions": [
+      {
+        "id": 349908,
+        "algorithm": "pubmed_bert",
+        "model_version": "20260705_2",
+        "probability_score": 1.8725015706877457e-06,
+        "predicted_relevant": false,
+        "created_date": "2026-12-23T06:51:06.786684Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      },
+      {
+        "id": 349915,
+        "algorithm": "lgbm_tfidf",
+        "model_version": "20260705",
+        "probability_score": 0.018367282718040764,
+        "predicted_relevant": false,
+        "created_date": "2026-12-23T06:51:08.041475Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      },
+      {
+        "id": 349922,
+        "algorithm": "lstm",
+        "model_version": "20260705_2",
+        "probability_score": 0.00153830973431468,
+        "predicted_relevant": false,
+        "created_date": "2026-12-23T06:51:10.001718Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      }
+    ],
+    "ml_score": 0.006635821651308711,
+    "clinical_trials": []
+  },
+  {
     "article_id": 338858,
     "title": "Hybrid deep-feature-based classification of multiple sclerosis ataxia using plantar-pressure images",
     "summary": "<jats:sec>\n<jats:title>Background</jats:title>\n<jats:p>Multiple sclerosis (MS) can impair balance and gait. Plantar-pressure images provide a potential basis for objective assessment of MS-related ataxia.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Objective</jats:title>\n<jats:p>To evaluate a hybrid deep-feature framework for distinguishing MS ataxia from healthy controls.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Methods</jats:title>\n<jats:p>The single-centre public dataset comprised 226 images from 105 participants: 43 with MS ataxia and 62 controls, with 126 and 100 images, respectively. Features from 19 pretrained convolutional neural networks were screened, and five representations were fused. Iterative neighbourhood component analysis (INCA) reduced the fused vector. Nested participant-grouped cross-validation used ten outer folds and five inner folds for model selection. Support vector machine (SVM) and k-nearest neighbour (kNN) classifiers were evaluated. Participant labels were obtained by majority voting, with ties assigned to controls. An overlay-masking probe tested whether overlays drive classification.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Results</jats:title>\n<jats:p>Pooled image-level accuracy was 96.46% for kNN and 95.58% for SVM. Participant-level kNN accuracy was 96.19% (101/105; Wilson 95% confidence interval, 90.61–98.51%), with 97.67% sensitivity, 95.16% specificity and 96.42% balanced accuracy. Participant-level SVM accuracy was 98.10% (103/105) with ties assigned to controls and 96.19% (101/105) with ties assigned to MS. In the probe, overlay-only images gave near-chance accuracy, and training on masked images gave accuracy similar to training on original images.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Conclusion</jats:title>\n<jats:p>The framework achieved high internal performance for separating MS ataxia from healthy controls in one cohort. The overlays alone carried little class information, but accuracy depended on how repeated images were grouped. Audited participant identifiers, external validation and comparison with other balance disorders are required before clinical use.</jats:p>\n</jats:sec>",
@@ -8748,7 +9064,7 @@
       }
     ],
     "discovery_date": "2026-10-23T17:25:30.252740Z",
-    "last_updated": "2026-12-23T00:25:42.226660Z",
+    "last_updated": "2026-12-24T00:26:58.286337Z",
     "article_subject_relevances": [],
     "doi": "10.1038/s41467-026-75827-7",
     "pmid": "43078850",
@@ -18006,7 +18322,7 @@
       }
     ],
     "discovery_date": "2026-09-07T17:25:26.542002Z",
-    "last_updated": "2026-12-23T00:25:43.727845Z",
+    "last_updated": "2026-12-24T00:26:59.867196Z",
     "article_subject_relevances": [],
     "doi": "10.1038/s41582-026-01263-2",
     "pmid": "42706420",
@@ -20609,419 +20925,6 @@
       }
     ],
     "ml_score": 0.007473955004454899,
-    "clinical_trials": []
-  },
-  {
-    "article_id": 323775,
-    "title": "Developing artificial intelligence-based techniques for brain MRI image segmentation",
-    "summary": "<jats:sec>\n<jats:title>Introduction</jats:title>\n<jats:p>Brain MRI image segmentation is essential for the accurate diagnosis and treatment of neurological disorders, including brain tumors, Alzheimer’s disease, and multiple sclerosis. Artificial intelligence (AI), particularly deep learning, has emerged as an effective approach for improving the precision and efficiency of medical image segmentation while reducing manual effort.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Methods</jats:title>\n<jats:p>This study utilized a publicly available Kaggle brain MRI dataset containing labeled images for supervised learning. A Convolutional Neural Network (CNN)-based framework was developed for automatic brain MRI segmentation. The methodology incorporated preprocessing techniques, including noise removal, normalization, and data augmentation, to improve image quality and model performance. The proposed model was evaluated using Accuracy, Dice Score, and Intersection over Union (IoU).</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Results</jats:title>\n<jats:p>Experimental results demonstrated that the proposed AI-based segmentation framework achieved high segmentation accuracy and effectively distinguished normal brain tissue from abnormal regions. The model outperformed conventional image-processing methods by providing improved segmentation precision, reducing manual intervention, and enhancing the reliability of medical image analysis.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Discussion</jats:title>\n<jats:p>The findings demonstrate the potential of AI-based deep learning techniques for automated brain MRI segmentation in clinical applications. The proposed framework can support clinicians by improving diagnostic accuracy and reducing processing time. Future work will focus on implementing more advanced deep learning architectures and expanding the dataset to further improve segmentation performance and clinical applicability.</jats:p>\n</jats:sec>",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/42630294/?fc=20240915071900&ff=20260823012644&v=2.20.1",
-    "links": {
-      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/42630294/?fc=20240915071900&ff=20260823012644&v=2.20.1"
-    },
-    "published_date": "2026-08-22T10:00:00Z",
-    "sources": [
-      "PubMed | Multiple Sclerosis",
-      "PubMed | MS + AI (broad)",
-      "PubMed | MS + AI (narrow)"
-    ],
-    "teams": [
-      {
-        "id": 1,
-        "name": "Team Gregory",
-        "slug": "team-gregory",
-        "organization": 6,
-        "is_active": true
-      },
-      {
-        "id": 8,
-        "name": "iAIMS",
-        "slug": "iaims",
-        "organization": 6,
-        "is_active": true
-      }
-    ],
-    "subjects": [
-      {
-        "id": 1,
-        "subject_name": "Multiple Sclerosis",
-        "description": "Clinical Trials and Article for MS",
-        "team_id": 1,
-        "created_at": "2021-01-03T01:00:00Z",
-        "updated_at": "2026-10-25T19:29:30.294299Z"
-      },
-      {
-        "id": 17,
-        "subject_name": "AI+MS",
-        "description": "",
-        "team_id": 8,
-        "created_at": "2026-10-19T15:11:15.772158Z",
-        "updated_at": "2026-10-19T15:11:15.772158Z"
-      }
-    ],
-    "publisher": "Frontiers Media SA",
-    "container_title": "Frontiers in Neuroscience",
-    "authors": [
-      {
-        "author_id": 564855,
-        "given_name": "Salliah",
-        "family_name": "Shafi",
-        "full_name": "Salliah Shafi",
-        "ORCID": null,
-        "country": "IN"
-      },
-      {
-        "author_id": 564856,
-        "given_name": "Gufran Ahmad",
-        "family_name": "Ansari",
-        "full_name": "Gufran Ahmad Ansari",
-        "ORCID": null,
-        "country": "SA"
-      }
-    ],
-    "discovery_date": "2026-08-23T05:27:22.637652Z",
-    "last_updated": "2026-10-21T21:26:11.197024Z",
-    "article_subject_relevances": [],
-    "doi": "10.3389/fnins.2026.1894751",
-    "pmid": "42630294",
-    "pmcid": "PMC13493563",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "mesh": [],
-    "keywords": [
-      "artificial intelligence",
-      "brain MRI segmentation",
-      "convolutional neural networks (CNN)",
-      "deep learning",
-      "medical image analysis"
-    ],
-    "access": "open",
-    "categories": [],
-    "ml_predictions": [
-      {
-        "id": 328828,
-        "algorithm": "pubmed_bert",
-        "model_version": "20260705_2",
-        "probability_score": 0.007382893469184637,
-        "predicted_relevant": false,
-        "created_date": "2026-08-23T05:31:49.611592Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 328845,
-        "algorithm": "lgbm_tfidf",
-        "model_version": "20260705",
-        "probability_score": 0.03211491405249595,
-        "predicted_relevant": false,
-        "created_date": "2026-08-23T05:31:51.179421Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 328862,
-        "algorithm": "lstm",
-        "model_version": "20260705_2",
-        "probability_score": 0.0035496943164616823,
-        "predicted_relevant": false,
-        "created_date": "2026-08-23T05:31:53.278572Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      }
-    ],
-    "ml_score": 0.014349167279380758,
-    "clinical_trials": []
-  },
-  {
-    "article_id": 323706,
-    "title": "Rapid whole-brain susceptibility source separation using sub-minute three-dimensional multiple overlapping-echo detachment acquisition",
-    "summary": "<jats:title>Abstract</jats:title>\n<jats:p>Objective. Magnetic susceptibility source separation provides profound insights into tissue pathophysiology by disentangling the underlying paramagnetic and diamagnetic sources within the human brain. However, the highly time-consuming nature of existing acquisition techniques creates a critical need for rapid and reliable separation methodologies to facilitate routine clinical applications. Approach. A highly accelerated framework for whole-brain magnetic susceptibility source separation was proposed by utilizing the ultra-fast 3D-MOLED sequence. This pipeline integrates the advanced deep learning architecture to accurately map the separated susceptibility components without relying on spin echo data. To ensure quantitative stability and structural fidelity, a robust three-dimensional domain adaptation strategy was incorporated during the simulation phase. The performance of the proposed method was systematically evaluated through phantom experiments, healthy volunteer assessments, and clinical examinations of patients with multiple sclerosis. Main results. The proposed framework achieved whole-brain susceptibility source separation at 1 mm isotropic resolution with only 50 s of data acquisition. In healthy volunteers, the paramagnetic and diamagnetic susceptibility maps were highly comparable to those obtained with the conventional multi-echo gradient-echo sequence, with structural similarity indices of 0.9244 ± 0.0181 and 0.9425 ± 0.0186, peak signal-to-noise ratios of 33.76 ± 2.37 and 37.29 ± 3.51 dB, regional coefficients of determination of 0.973 and 0.934, and Bland–Altman biases of −0.0013 and −0.0010 ppm, respectively. Furthermore, clinical evaluations in patients with multiple sclerosis demonstrated consistent characterization of complex lesion-related susceptibility features. Significance. Achieving whole-brain magnetic susceptibility source separation in less than one minute represents a meaningful technical advance. By substantially reducing the acquisition time required for susceptibility source separation, this accelerated framework may improve the feasibility of future clinical translation in neuroimaging workflows.</jats:p>",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/42628565/?fc=20240915071900&ff=20260822012707&v=2.20.1",
-    "links": {
-      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/42628565/?fc=20240915071900&ff=20260822012707&v=2.20.1"
-    },
-    "published_date": "2026-08-21T10:00:00Z",
-    "sources": [
-      "PubMed | Multiple Sclerosis",
-      "PubMed | MS + AI (broad)",
-      "PubMed | MS + AI (narrow)"
-    ],
-    "teams": [
-      {
-        "id": 1,
-        "name": "Team Gregory",
-        "slug": "team-gregory",
-        "organization": 6,
-        "is_active": true
-      },
-      {
-        "id": 8,
-        "name": "iAIMS",
-        "slug": "iaims",
-        "organization": 6,
-        "is_active": true
-      }
-    ],
-    "subjects": [
-      {
-        "id": 1,
-        "subject_name": "Multiple Sclerosis",
-        "description": "Clinical Trials and Article for MS",
-        "team_id": 1,
-        "created_at": "2021-01-03T01:00:00Z",
-        "updated_at": "2026-10-25T19:29:30.294299Z"
-      },
-      {
-        "id": 17,
-        "subject_name": "AI+MS",
-        "description": "",
-        "team_id": 8,
-        "created_at": "2026-10-19T15:11:15.772158Z",
-        "updated_at": "2026-10-19T15:11:15.772158Z"
-      }
-    ],
-    "publisher": "IOP Publishing",
-    "container_title": "Physics in Medicine &amp; Biology",
-    "authors": [
-      {
-        "author_id": 564606,
-        "given_name": "Longkun",
-        "family_name": "Chen",
-        "full_name": "Longkun Chen",
-        "ORCID": "0009-0009-5000-9058",
-        "country": "CN"
-      },
-      {
-        "author_id": 564607,
-        "given_name": "Qinqin",
-        "family_name": "Yang",
-        "full_name": "Qinqin Yang",
-        "ORCID": "0000-0002-8927-3931",
-        "country": "US"
-      },
-      {
-        "author_id": 564608,
-        "given_name": "Shiwei",
-        "family_name": "Huang",
-        "full_name": "Shiwei Huang",
-        "ORCID": null,
-        "country": "CN"
-      },
-      {
-        "author_id": 564609,
-        "given_name": "Nuowei",
-        "family_name": "Ge",
-        "full_name": "Nuowei Ge",
-        "ORCID": null,
-        "country": "CN"
-      },
-      {
-        "author_id": 564610,
-        "given_name": "Zejun",
-        "family_name": "Wu",
-        "full_name": "Zejun Wu",
-        "ORCID": "0009-0007-9986-3066",
-        "country": "CN"
-      },
-      {
-        "author_id": 564611,
-        "given_name": "Jianjun",
-        "family_name": "Zhou",
-        "full_name": "Jianjun Zhou",
-        "ORCID": null,
-        "country": "CN"
-      },
-      {
-        "author_id": 564612,
-        "given_name": "Jianfeng",
-        "family_name": "Bao",
-        "full_name": "Jianfeng Bao",
-        "ORCID": "0000-0002-8281-9401",
-        "country": "CN"
-      },
-      {
-        "author_id": 564613,
-        "given_name": "Lijun",
-        "family_name": "Bao",
-        "full_name": "Lijun Bao",
-        "ORCID": "0000-0001-8038-4056",
-        "country": "CN"
-      },
-      {
-        "author_id": 564614,
-        "given_name": "Yuanhao",
-        "family_name": "Cheng",
-        "full_name": "Yuanhao Cheng",
-        "ORCID": null,
-        "country": "CN"
-      },
-      {
-        "author_id": 562018,
-        "given_name": "Jianfa",
-        "family_name": "Chen",
-        "full_name": "Jianfa Chen",
-        "ORCID": null,
-        "country": "CN"
-      },
-      {
-        "author_id": 562019,
-        "given_name": "Shuhui",
-        "family_name": "Cai",
-        "full_name": "Shuhui Cai",
-        "ORCID": "0000-0003-2767-9490",
-        "country": "CN"
-      },
-      {
-        "author_id": 237917,
-        "given_name": "Zhong",
-        "family_name": "Chen",
-        "full_name": "Zhong Chen",
-        "ORCID": null,
-        "country": "CN"
-      },
-      {
-        "author_id": 564615,
-        "given_name": "Liuhong",
-        "family_name": "Zhu",
-        "full_name": "Liuhong Zhu",
-        "ORCID": null,
-        "country": "CN"
-      },
-      {
-        "author_id": 562020,
-        "given_name": "Congbo",
-        "family_name": "Cai",
-        "full_name": "Congbo Cai",
-        "ORCID": "0000-0002-0600-8594",
-        "country": "CN"
-      }
-    ],
-    "discovery_date": "2026-08-22T05:27:24.555054Z",
-    "last_updated": "2026-10-21T21:26:11.417805Z",
-    "article_subject_relevances": [],
-    "doi": "10.1088/1361-6560/ae9d11",
-    "pmid": "42628565",
-    "pmcid": null,
-    "publication_types": [
-      "Journal Article"
-    ],
-    "mesh": [
-      {
-        "descriptor": "Humans",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Brain",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Brain",
-        "qualifier": "diagnostic imaging",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Imaging, Three-Dimensional",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Imaging, Three-Dimensional",
-        "qualifier": "methods",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Magnetic Resonance Imaging",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Time Factors",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Multiple Sclerosis",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Multiple Sclerosis",
-        "qualifier": "diagnostic imaging",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Phantoms, Imaging",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Deep Learning",
-        "qualifier": null,
-        "major_topic": false
-      }
-    ],
-    "keywords": [
-      "deep learning",
-      "multiple overlapping echo detachment imaging",
-      "quantitative susceptibility mapping",
-      "susceptibility source separation"
-    ],
-    "access": "unknown",
-    "categories": [],
-    "ml_predictions": [
-      {
-        "id": 328711,
-        "algorithm": "pubmed_bert",
-        "model_version": "20260705_2",
-        "probability_score": 0.0005748682888224721,
-        "predicted_relevant": false,
-        "created_date": "2026-08-22T05:31:46.850203Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 328724,
-        "algorithm": "lgbm_tfidf",
-        "model_version": "20260705",
-        "probability_score": 0.014509186941582333,
-        "predicted_relevant": false,
-        "created_date": "2026-08-22T05:31:48.589894Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 328737,
-        "algorithm": "lstm",
-        "model_version": "20260705_2",
-        "probability_score": 0.004249984864145517,
-        "predicted_relevant": false,
-        "created_date": "2026-08-22T05:31:50.517668Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      }
-    ],
-    "ml_score": 0.006444680031516774,
     "clinical_trials": []
   }
 ]
