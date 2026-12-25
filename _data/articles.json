@@ -1,5 +1,196 @@
 [
   {
+    "article_id": 339771,
+    "title": "Artificial Intelligence for Neuroimaging in Saudi Arabia: A Rapid Scoping Review of Deep Learning, Multimodal Fusion and Vision–Language Models",
+    "summary": "<jats:p>Artificial intelligence (AI) is increasingly tested on brain scans, but it is unclear how much of this work involves Saudi Arabia and how it has been evaluated. We conducted a rapid scoping review in two parts. A web and citation search (9 October 2026) gave an in-depth set of 22 primary studies. Four databases (PubMed/MEDLINE, 594 records; Scopus, 1513; IEEE Xplore, 450; Web of Science, 1382; 12–13 November 2026) returned 3939 records (2066 after de-duplication), which an AI assistant classified by title (and by abstract where the export contained one), without human verification, to give an approximate map of the wider field. In the in-depth set, only three model studies used Saudi patient data; public-data studies reported 92.3–99.9% accuracy, mostly on internal image-level splits, and none tested on an independent clinical site. The AI assistant classified 777 records as likely eligible; by title, 59% concerned a brain tumour, 16% concerned Alzheimer’s disease and 71% concerned classification or detection, and epilepsy (seven), psychiatric conditions (16) and uncertainty estimation (two) were rare. Because these labels were not verified by a human reviewer, they indicate only the possible size and topic spread of the field. Within the verified in-depth set, the evidence is concentrated on a few conditions and public datasets, and little of it describes Saudi patients.</jats:p>",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43238287/?fc=20240915071900&ff=20261224132512&v=2.20.2",
+    "links": {
+      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/43238287/?fc=20240915071900&ff=20261224132512&v=2.20.2"
+    },
+    "published_date": "2026-12-24T11:00:00Z",
+    "sources": [
+      "PubMed | Multiple Sclerosis",
+      "PubMed | MS + AI (broad)",
+      "PubMed | MS + AI (narrow)"
+    ],
+    "teams": [
+      {
+        "id": 1,
+        "name": "Team Gregory",
+        "slug": "team-gregory",
+        "organization": 6,
+        "is_active": true
+      },
+      {
+        "id": 8,
+        "name": "iAIMS",
+        "slug": "iaims",
+        "organization": 6,
+        "is_active": true
+      }
+    ],
+    "subjects": [
+      {
+        "id": 1,
+        "subject_name": "Multiple Sclerosis",
+        "description": "Clinical Trials and Article for MS",
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
+      },
+      {
+        "id": 17,
+        "subject_name": "AI+MS",
+        "description": "",
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
+      }
+    ],
+    "publisher": "MDPI AG",
+    "container_title": "Journal of Imaging",
+    "authors": [
+      {
+        "author_id": 618391,
+        "given_name": "Naceur",
+        "family_name": "Chihaoui",
+        "full_name": "Naceur Chihaoui",
+        "ORCID": null,
+        "country": "SA"
+      },
+      {
+        "author_id": 618392,
+        "given_name": "Sarah",
+        "family_name": "Alhammad",
+        "full_name": "Sarah Alhammad",
+        "ORCID": "0000-0002-5796-0665",
+        "country": "SA"
+      },
+      {
+        "author_id": 618393,
+        "given_name": "Areej Y.",
+        "family_name": "Bayahya",
+        "full_name": "Areej Y. Bayahya",
+        "ORCID": null,
+        "country": "SA"
+      },
+      {
+        "author_id": 618394,
+        "given_name": "Loubna Hussain Rashid",
+        "family_name": "Alajmi",
+        "full_name": "Loubna Hussain Rashid Alajmi",
+        "ORCID": null,
+        "country": "SA"
+      },
+      {
+        "author_id": 618395,
+        "given_name": "Aashir",
+        "family_name": "Waleed",
+        "full_name": "Aashir Waleed",
+        "ORCID": "0000-0002-6929-8373",
+        "country": "HK"
+      },
+      {
+        "author_id": 618396,
+        "given_name": "Ahmad Subhi Salem",
+        "family_name": "Mufleh",
+        "full_name": "Ahmad Subhi Salem Mufleh",
+        "ORCID": null,
+        "country": "SA"
+      }
+    ],
+    "discovery_date": "2026-12-24T18:25:35.642456Z",
+    "last_updated": "2026-12-25T00:25:20.340547Z",
+    "article_subject_relevances": [],
+    "doi": "10.3390/jimaging12120604",
+    "pmid": "43238287",
+    "pmcid": null,
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "mesh": [],
+    "keywords": [
+      "Alzheimer’s disease",
+      "Saudi Arabia",
+      "brain tumour",
+      "deep learning",
+      "external validation",
+      "multimodal fusion",
+      "multiple sclerosis",
+      "neuroimaging",
+      "stroke",
+      "vision–language models"
+    ],
+    "access": "open",
+    "categories": [
+      {
+        "id": 97,
+        "category_name": "MS Reviews",
+        "category_description": "Papers on MS that match any of these terms in title: systematic review, meta-analysis, meta analysis, metaanalysis, network meta-analysis, scoping review, umbrella review, rapid review, evidence synthesis, pooled analysis",
+        "category_slug": "multiple-sclerosis-reviews",
+        "category_terms": [
+          "systematic review",
+          "meta-analysis",
+          "meta analysis",
+          "metaanalysis",
+          "network meta-analysis",
+          "scoping review",
+          "umbrella review",
+          "rapid review",
+          "evidence synthesis",
+          "pooled analysis"
+        ],
+        "category_exclude_terms": [],
+        "category_type": "automatic",
+        "modality": "research_topic"
+      }
+    ],
+    "ml_predictions": [
+      {
+        "id": 350119,
+        "algorithm": "pubmed_bert",
+        "model_version": "20260705_2",
+        "probability_score": 2.1892005861445796e-06,
+        "predicted_relevant": false,
+        "created_date": "2026-12-24T18:56:18.267683Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      },
+      {
+        "id": 350138,
+        "algorithm": "lgbm_tfidf",
+        "model_version": "20260705",
+        "probability_score": 0.01910864631182781,
+        "predicted_relevant": false,
+        "created_date": "2026-12-24T18:56:19.550130Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      },
+      {
+        "id": 350157,
+        "algorithm": "lstm",
+        "model_version": "20260705_2",
+        "probability_score": 0.0021543081384152174,
+        "predicted_relevant": false,
+        "created_date": "2026-12-24T18:56:22.397594Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      }
+    ],
+    "ml_score": 0.007088381216943058,
+    "clinical_trials": []
+  },
+  {
     "article_id": 339634,
     "title": "Deep-Aging: Prediction of ER–Membrane Contact Sites in Humans to Reduce Aging",
     "summary": "<div><p>Annu Int Conf IEEE Eng Med Biol Soc. 2026 Jul;2026:6704-6707. doi: 10.1109/EMBC60369.2026.11837303.</p><p><b>ABSTRACT</b></p><p>Aging has been associated at the cellular level with oxidative stress, accumulated DNA alterations, compromised proteostasis, and ineffective organelle turnover. It should come as no surprise that aging affects the function of specific organelles, such as the endoplasmic reticulum (ER) and mitochondria, which may also impact the contact sites between these organelles. The key risk factor for neurodegenerative illnesses, such as Parkinson's disease (PD), Alzheimer's disease (AD), and primary progressive multiple sclerosis (PPMS), is thought to be aging. Therefore, correct recognition of ER-based membrane contact sites is crucial to tackle the aging and Alzheimer's related diseases. In this work, a CNN-based model was constructed to classify ER-based membrane contact sites. In the projected model, sequences were encoded using the pseudo amino acid composition, word2vec, normalized moreau-broto autocorrelation, and evolutionary scale modeling. Subsequently, these encoded features were optimized by utilizing ANOVA and inputted into a convolutional neural network-based classifier on 10-fold CV. The performance of the projected model was good on training data with an average accuracy score of 88.13 and an AUC value of 0.917.</p><p>PMID:<a href=\"https://pubmed.ncbi.nlm.nih.gov/43231912/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1BcJI_Rc2aE63Ua-t3gl15SmXX-8TV87zIWQkV8W1THnDMqUZe&amp;fc=20240915071900&amp;ff=20261223192522&amp;v=2.20.2\">43231912</a> | DOI:<a href=\"https://doi.org/10.1109/EMBC60369.2026.11837303\">10.1109/EMBC60369.2026.11837303</a></p></div>",
@@ -60,7 +251,7 @@
       }
     ],
     "discovery_date": "2026-12-24T00:25:48.086455Z",
-    "last_updated": "2026-12-24T00:31:34.848745Z",
+    "last_updated": "2026-12-24T06:25:50.719640Z",
     "article_subject_relevances": [],
     "doi": "10.1109/EMBC60369.2026.11837303",
     "pmid": "43231912",
@@ -9064,7 +9255,7 @@
       }
     ],
     "discovery_date": "2026-10-23T17:25:30.252740Z",
-    "last_updated": "2026-12-24T00:26:58.286337Z",
+    "last_updated": "2026-12-24T06:26:03.787168Z",
     "article_subject_relevances": [],
     "doi": "10.1038/s41467-026-75827-7",
     "pmid": "43078850",
@@ -18322,7 +18513,7 @@
       }
     ],
     "discovery_date": "2026-09-07T17:25:26.542002Z",
-    "last_updated": "2026-12-24T00:26:59.867196Z",
+    "last_updated": "2026-12-24T06:26:05.928092Z",
     "article_subject_relevances": [],
     "doi": "10.1038/s41582-026-01263-2",
     "pmid": "42706420",
@@ -20600,331 +20791,6 @@
       }
     ],
     "ml_score": 0.011264037106458092,
-    "clinical_trials": []
-  },
-  {
-    "article_id": 324014,
-    "title": "Machine Learning-Based Prediction of Sleep Quality in Patients with Multiple Sclerosis",
-    "summary": "<jats:p>Background/Objectives: Sleep disturbances are common but frequently underrecognized in multiple sclerosis (MS), independently predicting reduced quality of life and worsening fatigue, cognitive impairment, and depression. While pain, nocturia, fatigue, and mood symptoms are established contributors, cardiometabolic, and inflammatory factors remain largely unexplored despite their known links to poor sleep in other populations. This study used interpretable machine learning to determine the relative contribution of disease-related, cardiometabolic, and inflammatory parameters to sleep quality, assessed by the PSQI, in patients with MS. Methods: This cross-sectional, observational, single-center cohort study enrolled adult patients with MS. Sleep quality (PSQI), daytime sleepiness (ESS), and restless legs syndrome severity (IRLS) were assessed alongside clinical, anthropometric, hemodynamic, and laboratory parameters, including inflammatory and metabolic indices. Three regression models, Support Vector Regression (SVR), Random Forest, and XGBoost, were trained on 28 predictors to predict PSQI global scores and evaluated on an internal test set, with feature contributions examined using SHAP analysis. Results: A total of 173 patients with MS were included (mean age 39.66 ± 11.86 years, 69.9% female, 90.2% RRMS), with 48.0% classified as poor sleepers (PSQI &gt; 5) and a mean PSQI score of 6.06 ± 3.47. XGBoost achieved the best predictive performance (test R2 = 0.451). SHAP analysis identified IRLS severity as the strongest predictor of PSQI across all three models, followed by EDSS score and depression in the Random Forest and XGBoost models, while daytime sleepiness (ESS) ranked consistently among the top predictors. Cardiometabolic and inflammatory parameters contributed inconsistently, with several showing effects opposite to physiological expectation. Conclusions: Sleep impairment in MS was most strongly associated with restless legs syndrome severity and neurological disability, with depression also contributing in the two best-performing models. Disease-related and symptomatic factors outweighed cardiometabolic and inflammatory contributions. These findings support the value of interpretable machine learning for identifying clinically relevant correlates of sleep quality in MS, though the exploratory design and modest sample size warrant confirmation in larger, independent cohorts.</jats:p>",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/42646617/?fc=20240915071900&ff=20260826192711&v=2.20.1",
-    "links": {
-      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/42646617/?fc=20240915071900&ff=20260826192711&v=2.20.1"
-    },
-    "published_date": "2026-08-26T10:00:00Z",
-    "sources": [
-      "PubMed | Multiple Sclerosis",
-      "PubMed | MS + AI (broad)",
-      "PubMed | MS + AI (narrow)"
-    ],
-    "teams": [
-      {
-        "id": 1,
-        "name": "Team Gregory",
-        "slug": "team-gregory",
-        "organization": 6,
-        "is_active": true
-      },
-      {
-        "id": 8,
-        "name": "iAIMS",
-        "slug": "iaims",
-        "organization": 6,
-        "is_active": true
-      }
-    ],
-    "subjects": [
-      {
-        "id": 1,
-        "subject_name": "Multiple Sclerosis",
-        "description": "Clinical Trials and Article for MS",
-        "team_id": 1,
-        "created_at": "2021-01-03T01:00:00Z",
-        "updated_at": "2026-10-25T19:29:30.294299Z"
-      },
-      {
-        "id": 17,
-        "subject_name": "AI+MS",
-        "description": "",
-        "team_id": 8,
-        "created_at": "2026-10-19T15:11:15.772158Z",
-        "updated_at": "2026-10-19T15:11:15.772158Z"
-      }
-    ],
-    "publisher": "MDPI AG",
-    "container_title": "Medical Sciences",
-    "authors": [
-      {
-        "author_id": 448498,
-        "given_name": "Laura-Elena",
-        "family_name": "Cucu",
-        "full_name": "Laura-Elena Cucu",
-        "ORCID": "0009-0000-1544-1325",
-        "country": "RO"
-      },
-      {
-        "author_id": 532353,
-        "given_name": "Laura-Cristina",
-        "family_name": "Baciu",
-        "full_name": "Laura-Cristina Baciu",
-        "ORCID": null,
-        "country": null
-      },
-      {
-        "author_id": 566062,
-        "given_name": "Oriana-Maria",
-        "family_name": "Onicescu",
-        "full_name": "Oriana-Maria Onicescu",
-        "ORCID": "0009-0002-4758-4309",
-        "country": null
-      },
-      {
-        "author_id": 448491,
-        "given_name": "Emilian Bogdan",
-        "family_name": "Ignat",
-        "full_name": "Emilian Bogdan Ignat",
-        "ORCID": "0000-0002-6952-9741",
-        "country": "RO"
-      },
-      {
-        "author_id": 532351,
-        "given_name": "Alina",
-        "family_name": "Săcărescu",
-        "full_name": "Alina Săcărescu",
-        "ORCID": null,
-        "country": "RO"
-      },
-      {
-        "author_id": 532352,
-        "given_name": "Andra",
-        "family_name": "Oancea",
-        "full_name": "Andra Oancea",
-        "ORCID": "0000-0003-1356-9581",
-        "country": "RO"
-      },
-      {
-        "author_id": 448490,
-        "given_name": "Cristina",
-        "family_name": "Grosu",
-        "full_name": "Cristina Grosu",
-        "ORCID": null,
-        "country": "RO"
-      },
-      {
-        "author_id": 506345,
-        "given_name": "Costin",
-        "family_name": "Chirica",
-        "full_name": "Costin Chirica",
-        "ORCID": "0009-0004-4813-8057",
-        "country": "RO"
-      },
-      {
-        "author_id": 448496,
-        "given_name": "Gabriela",
-        "family_name": "Popescu",
-        "full_name": "Gabriela Popescu",
-        "ORCID": "0009-0000-7004-6846",
-        "country": "RO"
-      },
-      {
-        "author_id": 448495,
-        "given_name": "Alexandra",
-        "family_name": "Maștaleru",
-        "full_name": "Alexandra Maștaleru",
-        "ORCID": "0000-0002-0008-9696",
-        "country": "RO"
-      },
-      {
-        "author_id": 566064,
-        "given_name": "Andreea",
-        "family_name": "Mustață",
-        "full_name": "Andreea Mustață",
-        "ORCID": null,
-        "country": null
-      },
-      {
-        "author_id": 566065,
-        "given_name": "Mihai",
-        "family_name": "Roca",
-        "full_name": "Mihai Roca",
-        "ORCID": null,
-        "country": null
-      },
-      {
-        "author_id": 448494,
-        "given_name": "Maria Magdalena",
-        "family_name": "Leon",
-        "full_name": "Maria Magdalena Leon",
-        "ORCID": "0000-0002-5836-1322",
-        "country": "RO"
-      },
-      {
-        "author_id": 516148,
-        "given_name": "Robert-Valentin",
-        "family_name": "Bilcu",
-        "full_name": "Robert-Valentin Bilcu",
-        "ORCID": null,
-        "country": "RO"
-      }
-    ],
-    "discovery_date": "2026-08-26T23:27:33.140688Z",
-    "last_updated": "2026-10-21T21:26:10.919784Z",
-    "article_subject_relevances": [],
-    "doi": "10.3390/medsci14040483",
-    "pmid": "42646617",
-    "pmcid": "PMC13515246",
-    "publication_types": [
-      "Journal Article",
-      "Observational Study"
-    ],
-    "mesh": [
-      {
-        "descriptor": "Adult",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Female",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Humans",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Male",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Middle Aged",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Cross-Sectional Studies",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Machine Learning",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Multiple Sclerosis",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Multiple Sclerosis",
-        "qualifier": "physiopathology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Multiple Sclerosis",
-        "qualifier": "complications",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Predictive Learning Models",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Quality of Life",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Restless Legs Syndrome",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Restless Legs Syndrome",
-        "qualifier": "physiopathology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Sleep Quality",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Sleep Wake Disorders",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Sleep Wake Disorders",
-        "qualifier": "etiology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Sleep Wake Disorders",
-        "qualifier": "physiopathology",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Cohort Studies",
-        "qualifier": null,
-        "major_topic": false
-      }
-    ],
-    "keywords": [
-      "Pittsburgh Sleep Quality Index",
-      "SHAP",
-      "machine learning",
-      "multiple sclerosis",
-      "restless legs syndrome",
-      "sleep quality"
-    ],
-    "access": "open",
-    "categories": [],
-    "ml_predictions": [
-      {
-        "id": 329377,
-        "algorithm": "pubmed_bert",
-        "model_version": "20260705_2",
-        "probability_score": 0.00016973624587990344,
-        "predicted_relevant": false,
-        "created_date": "2026-08-26T23:31:13.201934Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 329398,
-        "algorithm": "lgbm_tfidf",
-        "model_version": "20260705",
-        "probability_score": 0.01999543987278081,
-        "predicted_relevant": false,
-        "created_date": "2026-08-26T23:31:14.730100Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 329419,
-        "algorithm": "lstm",
-        "model_version": "20260705_2",
-        "probability_score": 0.0022566888947039843,
-        "predicted_relevant": false,
-        "created_date": "2026-08-26T23:31:16.819668Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      }
-    ],
-    "ml_score": 0.007473955004454899,
     "clinical_trials": []
   }
 ]
