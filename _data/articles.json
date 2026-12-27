@@ -1,5 +1,177 @@
 [
   {
+    "article_id": 339918,
+    "title": "Generative artificial intelligence in multiple sclerosis neuroimaging",
+    "summary": "<jats:sec>\n<jats:title>Background:</jats:title>\n<jats:p>Generative artificial intelligence has emerged as a powerful complement to conventional deep learning in multiple sclerosis neuroimaging. By learning the underlying data distribution rather than focusing solely on prediction, generative artificial intelligence enables realistic image synthesis, reconstruction of missing or low-quality data, harmonization across scanners and protocols, and controlled manipulation of pathological features. These capabilities directly address key challenges in multiple sclerosis imaging, including limited and heterogeneous datasets, incomplete multimodal acquisitions, and variability across centers.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Objectives:</jats:title>\n<jats:p>This topical review summarizes major generative artificial intelligence architectures and critically discusses their current and emerging applications in multiple sclerosis neuroimaging.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Results:</jats:title>\n<jats:p>Recent applications span data augmentation, image quality enhancement, cross-modality synthesis, and longitudinal disease modeling, with growing interest in patient-specific simulations and privacy-preserving synthetic data.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Conclusions:</jats:title>\n<jats:p>We highlight methodological limitations, validation gaps, and regulatory considerations, and outline future directions needed to translate generative artificial intelligence from promising research tools into robust clinical and research workflows in multiple sclerosis.</jats:p>\n</jats:sec>",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43242194/?fc=20240915071900&ff=20261226072513&v=2.20.2",
+    "links": {
+      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/43242194/?fc=20240915071900&ff=20261226072513&v=2.20.2"
+    },
+    "published_date": "2026-12-26T11:00:00Z",
+    "sources": [
+      "PubMed | Multiple Sclerosis",
+      "PubMed | MS + AI (broad)",
+      "PubMed | MS + AI (narrow)"
+    ],
+    "teams": [
+      {
+        "id": 1,
+        "name": "Team Gregory",
+        "slug": "team-gregory",
+        "organization": 6,
+        "is_active": true
+      },
+      {
+        "id": 8,
+        "name": "iAIMS",
+        "slug": "iaims",
+        "organization": 6,
+        "is_active": true
+      }
+    ],
+    "subjects": [
+      {
+        "id": 1,
+        "subject_name": "Multiple Sclerosis",
+        "description": "Clinical Trials and Article for MS",
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
+      },
+      {
+        "id": 17,
+        "subject_name": "AI+MS",
+        "description": "",
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
+      }
+    ],
+    "publisher": "SAGE Publications",
+    "container_title": "Multiple Sclerosis Journal",
+    "authors": [
+      {
+        "author_id": 618662,
+        "given_name": "Ludovica G.",
+        "family_name": "Ponti",
+        "full_name": "Ludovica G. Ponti",
+        "ORCID": "0009-0001-9194-4511",
+        "country": null
+      },
+      {
+        "author_id": 373276,
+        "given_name": "Noemi",
+        "family_name": "Montobbio",
+        "full_name": "Noemi Montobbio",
+        "ORCID": "0000-0003-0302-393X",
+        "country": "IT"
+      },
+      {
+        "author_id": 405491,
+        "given_name": "Mario",
+        "family_name": "Ocampo-Pineda",
+        "full_name": "Mario Ocampo-Pineda",
+        "ORCID": "0000-0003-2239-7355",
+        "country": "CH"
+      },
+      {
+        "author_id": 382849,
+        "given_name": "Ludwig",
+        "family_name": "Kappos",
+        "full_name": "Ludwig Kappos",
+        "ORCID": "0000-0003-4175-5509",
+        "country": "CH"
+      },
+      {
+        "author_id": 403930,
+        "given_name": "Maria Pia",
+        "family_name": "Sormani",
+        "full_name": "Maria Pia Sormani",
+        "ORCID": "0000-0001-6892-104X",
+        "country": "IT"
+      },
+      {
+        "author_id": 382965,
+        "given_name": "Cristina",
+        "family_name": "Granziera",
+        "full_name": "Cristina Granziera",
+        "ORCID": "0000-0002-4917-8761",
+        "country": "CH"
+      },
+      {
+        "author_id": 383256,
+        "given_name": "Alessandro",
+        "family_name": "Cagol",
+        "full_name": "Alessandro Cagol",
+        "ORCID": "0000-0002-7703-0553",
+        "country": "CH"
+      }
+    ],
+    "discovery_date": "2026-12-26T12:25:29.272682Z",
+    "last_updated": "2026-12-27T00:25:14.574879Z",
+    "article_subject_relevances": [],
+    "doi": "10.1177/13524585261515930",
+    "pmid": "43242194",
+    "pmcid": null,
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "mesh": [],
+    "keywords": [
+      "artificial intelligence",
+      "data harmonization",
+      "deep learning",
+      "image synthesis",
+      "magnetic resonance imaging"
+    ],
+    "access": "unknown",
+    "categories": [],
+    "ml_predictions": [
+      {
+        "id": 350222,
+        "algorithm": "pubmed_bert",
+        "model_version": "20260705_2",
+        "probability_score": 0.0002256737498100847,
+        "predicted_relevant": false,
+        "created_date": "2026-12-26T12:53:24.567705Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      },
+      {
+        "id": 350226,
+        "algorithm": "lgbm_tfidf",
+        "model_version": "20260705",
+        "probability_score": 0.08832224274135042,
+        "predicted_relevant": false,
+        "created_date": "2026-12-26T12:53:25.612907Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      },
+      {
+        "id": 350230,
+        "algorithm": "lstm",
+        "model_version": "20260705_2",
+        "probability_score": 0.005418264307081699,
+        "predicted_relevant": false,
+        "created_date": "2026-12-26T12:53:27.471227Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      }
+    ],
+    "ml_score": 0.03132206026608073,
+    "clinical_trials": []
+  },
+  {
     "article_id": 339771,
     "title": "Artificial Intelligence for Neuroimaging in Saudi Arabia: A Rapid Scoping Review of Deep Learning, Multimodal Fusion and Vision–Language Models",
     "summary": "<jats:p>Artificial intelligence (AI) is increasingly tested on brain scans, but it is unclear how much of this work involves Saudi Arabia and how it has been evaluated. We conducted a rapid scoping review in two parts. A web and citation search (9 October 2026) gave an in-depth set of 22 primary studies. Four databases (PubMed/MEDLINE, 594 records; Scopus, 1513; IEEE Xplore, 450; Web of Science, 1382; 12–13 November 2026) returned 3939 records (2066 after de-duplication), which an AI assistant classified by title (and by abstract where the export contained one), without human verification, to give an approximate map of the wider field. In the in-depth set, only three model studies used Saudi patient data; public-data studies reported 92.3–99.9% accuracy, mostly on internal image-level splits, and none tested on an independent clinical site. The AI assistant classified 777 records as likely eligible; by title, 59% concerned a brain tumour, 16% concerned Alzheimer’s disease and 71% concerned classification or detection, and epilepsy (seven), psychiatric conditions (16) and uncertainty estimation (two) were rare. Because these labels were not verified by a human reviewer, they indicate only the possible size and topic spread of the field. Within the verified in-depth set, the evidence is concentrated on a few conditions and public datasets, and little of it describes Saudi patients.</jats:p>",
@@ -247,7 +419,7 @@
         "family_name": "Zulfiqar",
         "full_name": "Hasan Zulfiqar",
         "ORCID": null,
-        "country": null
+        "country": "CN"
       }
     ],
     "discovery_date": "2026-12-24T00:25:48.086455Z",
@@ -9594,6 +9766,98 @@
     "clinical_trials": []
   },
   {
+    "article_id": 330579,
+    "title": "Identification of BRD4 as a Shared Diagnostic Biomarker Between Bipolar Disorder and Multiple Sclerosis Using Machine Learning.",
+    "summary": "Bipolar disorder (BD) is closely associated with multiple sclerosis (MS), but their shared molecular mechanisms and specific diagnostic biomarkers remain unclear. This study integrated microarray expression profiling and machine learning to identify shared core genes and underlying mechanisms between BD and MS. Gene expression datasets and peripheral-blood transcriptome datasets were obtained from the GEO database. After per-cohort quantile normalization, shared genes were identified by differential expression analysis and weighted gene co-expression network analysis. A protein-protein interaction network was constructed, and key genes were screened using the MCODE plugin. Three machine learning algorithms were combined to identify the final core gene. A total of 229 shared genes were initially obtained and further filtered to 55 key genes. BRD4 was identified as the final shared core gene. Discriminative performance (AUC, 95% CI) was: BD discovery GSE23848 (20 cases/15 controls) 0.713 (0.54-0.89); MS discovery GSE21942 (12/15) 0.998 (0.99-1.00); BD external GSE39653 (8/24) 0.775 (0.59-0.96); MS external GSE203241 (38/21) 0.828 (0.71-0.93). BRD4 shows moderate-to-good discriminative performance as a non-invasive peripheral biomarker and may aid further investigation of shared BD-MS mechanisms.",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/42939615/",
+    "links": {
+      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/42939615/"
+    },
+    "published_date": "2026-10-19T00:00:00Z",
+    "sources": [
+      "PubMed | MS + AI (broad)",
+      "PubMed | MS + AI (narrow)"
+    ],
+    "teams": [
+      {
+        "id": 8,
+        "name": "iAIMS",
+        "slug": "iaims",
+        "organization": 6,
+        "is_active": true
+      }
+    ],
+    "subjects": [
+      {
+        "id": 17,
+        "subject_name": "AI+MS",
+        "description": "",
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
+      }
+    ],
+    "publisher": "MDPI AG",
+    "container_title": "Current Issues in Molecular Biology",
+    "authors": [
+      {
+        "author_id": 270740,
+        "given_name": "Xiaoyuan",
+        "family_name": "Zhou",
+        "full_name": "Xiaoyuan Zhou",
+        "ORCID": null,
+        "country": "US"
+      },
+      {
+        "author_id": 284515,
+        "given_name": "Yixuan",
+        "family_name": "Zhang",
+        "full_name": "Yixuan Zhang",
+        "ORCID": null,
+        "country": "CN"
+      },
+      {
+        "author_id": 591030,
+        "given_name": "Youzhi",
+        "family_name": "Xu",
+        "full_name": "Youzhi Xu",
+        "ORCID": null,
+        "country": "CN"
+      },
+      {
+        "author_id": 591031,
+        "given_name": "Chunyue",
+        "family_name": "Huo",
+        "full_name": "Chunyue Huo",
+        "ORCID": null,
+        "country": "CN"
+      }
+    ],
+    "discovery_date": "2026-10-27T18:31:55.133500Z",
+    "last_updated": "2026-10-27T18:31:58.026723Z",
+    "article_subject_relevances": [],
+    "doi": "10.3390/cimb48101077",
+    "pmid": "42939615",
+    "pmcid": null,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "mesh": [],
+    "keywords": [
+      "BRD4",
+      "biomarker",
+      "bipolar disorder",
+      "machine learning",
+      "multiple sclerosis",
+      "neuroinflammation"
+    ],
+    "access": "open",
+    "categories": [],
+    "ml_predictions": [],
+    "ml_score": null,
+    "clinical_trials": []
+  },
+  {
     "article_id": 330578,
     "title": "Salivary Proteomics Reveals Disease- and Therapy-Associated Molecular Patterns in Relapsing-Remitting Multiple Sclerosis.",
     "summary": "Multiple sclerosis (MS) is a chronic immune-mediated disease for which non-invasive biomarkers, able to detect disease- and treatment-associated molecular changes, are needed. We characterized the whole-saliva proteome of patients with relapsing-remitting (RR) MS at baseline before treatment initiation (MS-T0; n = 66) and after six months of disease-modifying therapy (MS-T1; n = 40), in comparison with healthy controls (HC; n = 31). Nano-liquid chromatography-high-resolution tandem mass spectrometry identified 1305 proteins, of which 209 differed among the main comparisons. Pairwise and paired analyses distinguished persistent RRMS-associated alterations, baseline-attenuation patterns with changes shifting towards HC levels, treatment-associated differences emerging at MS-T1, and longitudinal-only alterations. The identified patterns are descriptive and cannot be interpreted as evidence of pharmacological treatment effects or clinical response. The existence of specific RRMS alterations was supported by exploratory Random Forest, which classified HC, MS-T0 and MS-T1 samples using a panel of 50 proteins, most of which (96%) also showed significant changes in univariate tests. Reactome enrichment evidenced that proteins pertaining to the identified patterns are mainly involved in innate immunity, neutrophil degranulation, cell-death pathways, cytokine signalling, and protein folding. These findings indicate that six months of therapy was associated with substantial salivary proteome changes and support saliva as a candidate biofluid for longitudinal molecular monitoring and non-invasive detection of treatment-associated salivary proteome variations in RRMS.",
@@ -9837,98 +10101,6 @@
       "proteomics",
       "relapsing-remitting multiple sclerosis",
       "saliva"
-    ],
-    "access": "open",
-    "categories": [],
-    "ml_predictions": [],
-    "ml_score": null,
-    "clinical_trials": []
-  },
-  {
-    "article_id": 330579,
-    "title": "Identification of BRD4 as a Shared Diagnostic Biomarker Between Bipolar Disorder and Multiple Sclerosis Using Machine Learning.",
-    "summary": "Bipolar disorder (BD) is closely associated with multiple sclerosis (MS), but their shared molecular mechanisms and specific diagnostic biomarkers remain unclear. This study integrated microarray expression profiling and machine learning to identify shared core genes and underlying mechanisms between BD and MS. Gene expression datasets and peripheral-blood transcriptome datasets were obtained from the GEO database. After per-cohort quantile normalization, shared genes were identified by differential expression analysis and weighted gene co-expression network analysis. A protein-protein interaction network was constructed, and key genes were screened using the MCODE plugin. Three machine learning algorithms were combined to identify the final core gene. A total of 229 shared genes were initially obtained and further filtered to 55 key genes. BRD4 was identified as the final shared core gene. Discriminative performance (AUC, 95% CI) was: BD discovery GSE23848 (20 cases/15 controls) 0.713 (0.54-0.89); MS discovery GSE21942 (12/15) 0.998 (0.99-1.00); BD external GSE39653 (8/24) 0.775 (0.59-0.96); MS external GSE203241 (38/21) 0.828 (0.71-0.93). BRD4 shows moderate-to-good discriminative performance as a non-invasive peripheral biomarker and may aid further investigation of shared BD-MS mechanisms.",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/42939615/",
-    "links": {
-      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/42939615/"
-    },
-    "published_date": "2026-10-19T00:00:00Z",
-    "sources": [
-      "PubMed | MS + AI (broad)",
-      "PubMed | MS + AI (narrow)"
-    ],
-    "teams": [
-      {
-        "id": 8,
-        "name": "iAIMS",
-        "slug": "iaims",
-        "organization": 6,
-        "is_active": true
-      }
-    ],
-    "subjects": [
-      {
-        "id": 17,
-        "subject_name": "AI+MS",
-        "description": "",
-        "team_id": 8,
-        "created_at": "2026-10-19T15:11:15.772158Z",
-        "updated_at": "2026-10-19T15:11:15.772158Z"
-      }
-    ],
-    "publisher": "MDPI AG",
-    "container_title": "Current Issues in Molecular Biology",
-    "authors": [
-      {
-        "author_id": 270740,
-        "given_name": "Xiaoyuan",
-        "family_name": "Zhou",
-        "full_name": "Xiaoyuan Zhou",
-        "ORCID": null,
-        "country": "US"
-      },
-      {
-        "author_id": 284515,
-        "given_name": "Yixuan",
-        "family_name": "Zhang",
-        "full_name": "Yixuan Zhang",
-        "ORCID": null,
-        "country": "CN"
-      },
-      {
-        "author_id": 591030,
-        "given_name": "Youzhi",
-        "family_name": "Xu",
-        "full_name": "Youzhi Xu",
-        "ORCID": null,
-        "country": "CN"
-      },
-      {
-        "author_id": 591031,
-        "given_name": "Chunyue",
-        "family_name": "Huo",
-        "full_name": "Chunyue Huo",
-        "ORCID": null,
-        "country": "CN"
-      }
-    ],
-    "discovery_date": "2026-10-27T18:31:55.133500Z",
-    "last_updated": "2026-10-27T18:31:58.026723Z",
-    "article_subject_relevances": [],
-    "doi": "10.3390/cimb48101077",
-    "pmid": "42939615",
-    "pmcid": null,
-    "publication_types": [
-      "Journal Article"
-    ],
-    "mesh": [],
-    "keywords": [
-      "BRD4",
-      "biomarker",
-      "bipolar disorder",
-      "machine learning",
-      "multiple sclerosis",
-      "neuroinflammation"
     ],
     "access": "open",
     "categories": [],
@@ -20619,178 +20791,6 @@
       }
     ],
     "ml_score": 0.009205367520438464,
-    "clinical_trials": []
-  },
-  {
-    "article_id": 324119,
-    "title": "Longitudinal deep learning-based segmentation of multiple sclerosis lesions in a local clinical cohort",
-    "summary": "<jats:sec>\n<jats:title>Purpose</jats:title>\n<jats:p>Automated monitoring of multiple sclerosis (MS) lesion progression remains challenging in clinical practice. This study evaluates LongiSeg, a longitudinal deep learning architecture, on heterogeneous clinical data to assess its practical value for routine MS radiological monitoring and extends its use for new lesion detection.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Methods</jats:title>\n<jats:p>We trained LongiSeg on 470 patients from a diverse clinical cohort acquired across 15 scanner types (both 1.5T and 3T) with mixed 2D/3D T2w FLAIR sequences. We trained and evaluated models for both cross-sectional lesion segmentation and new lesion detection. Performance was compared against a single-timepoint nnU-Net on a cross-sectional test cohort consisting of 67 patients as well as 22 patients presenting with new lesions.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Results</jats:title>\n<jats:p>\n                      LongiSeg achieved superior cross-sectional segmentation performance compared to single-timepoint nnU-Net on the clinical test set (\n                      <jats:italic>n</jats:italic>\n                       = 67, T2w FLAIR input, DSC: 0.684 ± 0.124 vs. DSC: 0.665 ± 0.144). LongiSeg for new lesion detection obtained a low performance on the small clinical test cohort (\n                      <jats:italic>n</jats:italic>\n                       = 22, DSC: 0.260, 95%CI: 0.143–0.383).\n                    </jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Conclusion</jats:title>\n<jats:p>LongiSeg demonstrated moderate improvements in cross-sectional MS lesion segmentation. However, the added complexity of processing longitudinal scans may not be justified by these modest gains. For new lesion segmentation, performance was low, especially in cases with few lesions.</jats:p>\n</jats:sec>",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/42656679/?fc=20240915071900&ff=20260827132708&v=2.20.1",
-    "links": {
-      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/42656679/?fc=20240915071900&ff=20260827132708&v=2.20.1"
-    },
-    "published_date": "2026-08-27T10:00:00Z",
-    "sources": [
-      "PubMed | Multiple Sclerosis",
-      "PubMed | MS + AI (broad)",
-      "PubMed | MS + AI (narrow)"
-    ],
-    "teams": [
-      {
-        "id": 1,
-        "name": "Team Gregory",
-        "slug": "team-gregory",
-        "organization": 6,
-        "is_active": true
-      },
-      {
-        "id": 8,
-        "name": "iAIMS",
-        "slug": "iaims",
-        "organization": 6,
-        "is_active": true
-      }
-    ],
-    "subjects": [
-      {
-        "id": 1,
-        "subject_name": "Multiple Sclerosis",
-        "description": "Clinical Trials and Article for MS",
-        "team_id": 1,
-        "created_at": "2021-01-03T01:00:00Z",
-        "updated_at": "2026-10-25T19:29:30.294299Z"
-      },
-      {
-        "id": 17,
-        "subject_name": "AI+MS",
-        "description": "",
-        "team_id": 8,
-        "created_at": "2026-10-19T15:11:15.772158Z",
-        "updated_at": "2026-10-19T15:11:15.772158Z"
-      }
-    ],
-    "publisher": "Frontiers Media SA",
-    "container_title": "Frontiers in Radiology",
-    "authors": [
-      {
-        "author_id": 424004,
-        "given_name": "Amalie Monberg",
-        "family_name": "Hindsholm",
-        "full_name": "Amalie Monberg Hindsholm",
-        "ORCID": "0000-0002-0049-0842",
-        "country": "DK"
-      },
-      {
-        "author_id": 213849,
-        "given_name": "Annika Reynberg",
-        "family_name": "Langkilde",
-        "full_name": "Annika Reynberg Langkilde",
-        "ORCID": "0000-0003-0848-5834",
-        "country": "DK"
-      },
-      {
-        "author_id": 424006,
-        "given_name": "Jette Lautrup",
-        "family_name": "Frederiksen",
-        "full_name": "Jette Lautrup Frederiksen",
-        "ORCID": "0000-0003-1661-7438",
-        "country": "DK"
-      },
-      {
-        "author_id": 302740,
-        "given_name": "Flemming Littrup",
-        "family_name": "Andersen",
-        "full_name": "Flemming Littrup Andersen",
-        "ORCID": null,
-        "country": "DK"
-      },
-      {
-        "author_id": 424005,
-        "given_name": "Ulrich",
-        "family_name": "Lindberg",
-        "full_name": "Ulrich Lindberg",
-        "ORCID": "0000-0002-0004-6354",
-        "country": "DK"
-      },
-      {
-        "author_id": 272515,
-        "given_name": "Claes Nøhr",
-        "family_name": "Ladefoged",
-        "full_name": "Claes Nøhr Ladefoged",
-        "ORCID": null,
-        "country": "DK"
-      },
-      {
-        "author_id": 424007,
-        "given_name": "Henrik Bo Wiberg",
-        "family_name": "Larsson",
-        "full_name": "Henrik Bo Wiberg Larsson",
-        "ORCID": "0000-0002-1348-7749",
-        "country": "DK"
-      }
-    ],
-    "discovery_date": "2026-08-27T17:27:34.093580Z",
-    "last_updated": "2026-10-21T21:26:10.336305Z",
-    "article_subject_relevances": [],
-    "doi": "10.3389/fradi.2026.1758276",
-    "pmid": "42656679",
-    "pmcid": "PMC13506831",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "mesh": [],
-    "keywords": [
-      "deep learning",
-      "lesion segmentation & quantification",
-      "longitudinal MRI",
-      "multiple sclerosis",
-      "new lesion detection",
-      "nnU-Net"
-    ],
-    "access": "open",
-    "categories": [],
-    "ml_predictions": [
-      {
-        "id": 329569,
-        "algorithm": "pubmed_bert",
-        "model_version": "20260705_2",
-        "probability_score": 0.0007385436329059303,
-        "predicted_relevant": false,
-        "created_date": "2026-08-27T17:31:31.329221Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 329588,
-        "algorithm": "lgbm_tfidf",
-        "model_version": "20260705",
-        "probability_score": 0.03152983641007541,
-        "predicted_relevant": false,
-        "created_date": "2026-08-27T17:31:33.023542Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 329607,
-        "algorithm": "lstm",
-        "model_version": "20260705_2",
-        "probability_score": 0.0015237312763929367,
-        "predicted_relevant": false,
-        "created_date": "2026-08-27T17:31:35.430975Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      }
-    ],
-    "ml_score": 0.011264037106458092,
     "clinical_trials": []
   }
 ]
