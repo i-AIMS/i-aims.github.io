@@ -1,5 +1,199 @@
 [
   {
+    "article_id": 340248,
+    "title": "Association Between Cervical Spinal Cord Atrophy and Disability Progression in Pediatric-Onset Multiple Sclerosis",
+    "summary": "<div><p>Pediatr Neurol. 2026 Dec 12;188:29-35. doi: 10.1016/j.pediatrneurol.2026.12.004. Online ahead of print.</p><p><b>ABSTRACT</b></p><p>BACKGROUND: Spinal cord atrophy is linked to disability progression in adult-onset multiple sclerosis (MS), but data in pediatric-onset MS (POMS) remain limited. This study aimed to evaluate the association between cervical spinal cord atrophy and disability progression.</p><p>METHODS: This retrospective cohort study included 65 patients with POMS. Cervical spinal cord cross-sectional area (CSA) was measured at the C2-3 and C3-4 levels on serial magnetic resonance imaging scans obtained at least 6 months apart using an artificial intelligence-based segmentation method. Patients were classified according to spinal cord atrophy, and associations with relapse rates and time to irreversible Expanded Disability Status Scale (EDSS) score of 3 were analyzed.</p><p>RESULTS: Cervical spinal cord atrophy was present in 27 patients (41.5%), with a mean annual CSA decline of approximately -0.5%. Patients with spinal atrophy had significantly higher relapse counts and annualized relapse rates (P = 0.009 and P = 0.001, respectively). Irreversible EDSS 3 was reached by six patients (9.2%) during follow-up. Kaplan-Meier analysis demonstrated that patients with atrophy reached irreversible EDSS 3 earlier than those without atrophy (log-rank P = 0.018). In univariate Cox analysis, spinal cord atrophy was associated with an increased risk of disability progression (hazard ratio: 9.40, 95% confidence interval: 1.01-87.49, P = 0.049). Higher EDSS scores at baseline and during follow-up were also significantly associated with disability progression, whereas no significant association was observed for baseline CSA measurements or demographic variables.</p><p>CONCLUSIONS: Cervical spinal cord atrophy is associated with increased relapse activity and earlier disability progression in POMS. Longitudinal cervical cord CSA changes may be related to clinical progression, although this requires confirmation in larger prospective studies.</p><p>PMID:<a href=\"https://pubmed.ncbi.nlm.nih.gov/43253630/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1BcJI_Rc2aE63Ua-t3gl15SmXX-8TV87zIWQkV8W1THnDMqUZe&amp;fc=20240915071900&amp;ff=20261230012523&amp;v=2.20.2\">43253630</a> | DOI:<a href=\"https://doi.org/10.1016/j.pediatrneurol.2026.12.004\">10.1016/j.pediatrneurol.2026.12.004</a></p></div>",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43253630/?fc=20240915071900&ff=20261230012523&v=2.20.2",
+    "links": {
+      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/43253630/?fc=20240915071900&ff=20261230012523&v=2.20.2"
+    },
+    "published_date": "2026-12-29T11:00:00Z",
+    "sources": [
+      "PubMed | Multiple Sclerosis",
+      "PubMed | MS + AI (broad)",
+      "PubMed | MS + AI (narrow)"
+    ],
+    "teams": [
+      {
+        "id": 1,
+        "name": "Team Gregory",
+        "slug": "team-gregory",
+        "organization": 6,
+        "is_active": true
+      },
+      {
+        "id": 8,
+        "name": "iAIMS",
+        "slug": "iaims",
+        "organization": 6,
+        "is_active": true
+      }
+    ],
+    "subjects": [
+      {
+        "id": 1,
+        "subject_name": "Multiple Sclerosis",
+        "description": "Clinical Trials and Article for MS",
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
+      },
+      {
+        "id": 17,
+        "subject_name": "AI+MS",
+        "description": "",
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
+      }
+    ],
+    "publisher": "Elsevier BV",
+    "container_title": "Pediatric Neurology",
+    "authors": [
+      {
+        "author_id": 619155,
+        "given_name": "Tural",
+        "family_name": "Talıbov",
+        "full_name": "Tural Talıbov",
+        "ORCID": "0009-0000-0885-5562",
+        "country": "TR"
+      },
+      {
+        "author_id": 210745,
+        "given_name": "Meltem",
+        "family_name": "İnci",
+        "full_name": "Meltem İnci",
+        "ORCID": "0000-0002-0365-892X",
+        "country": "TR"
+      },
+      {
+        "author_id": 619156,
+        "given_name": "Nur Gülce",
+        "family_name": "İşkan",
+        "full_name": "Nur Gülce İşkan",
+        "ORCID": "0000-0001-6924-2532",
+        "country": "TR"
+      },
+      {
+        "author_id": 619157,
+        "given_name": "Rashad",
+        "family_name": "Ismayilov",
+        "full_name": "Rashad Ismayilov",
+        "ORCID": "0000-0001-5931-9508",
+        "country": "TR"
+      },
+      {
+        "author_id": 619158,
+        "given_name": "Gulshan",
+        "family_name": "Aliyeva",
+        "full_name": "Gulshan Aliyeva",
+        "ORCID": "0009-0002-2414-6496",
+        "country": "TR"
+      },
+      {
+        "author_id": 442943,
+        "given_name": "Ahmed Serkan",
+        "family_name": "Emekli",
+        "full_name": "Ahmed Serkan Emekli",
+        "ORCID": "0000-0002-5673-3014",
+        "country": "TR"
+      },
+      {
+        "author_id": 177343,
+        "given_name": "Tuncay",
+        "family_name": "Gündüz",
+        "full_name": "Tuncay Gündüz",
+        "ORCID": "0000-0003-4241-0908",
+        "country": "TR"
+      },
+      {
+        "author_id": 619159,
+        "given_name": "Zuhal",
+        "family_name": "Yapıcı",
+        "full_name": "Zuhal Yapıcı",
+        "ORCID": "0000-0002-9349-565X",
+        "country": "TR"
+      },
+      {
+        "author_id": 619160,
+        "given_name": "Pınar",
+        "family_name": "Topaloğlu",
+        "full_name": "Pınar Topaloğlu",
+        "ORCID": "0000-0001-6065-9243",
+        "country": "TR"
+      },
+      {
+        "author_id": 381368,
+        "given_name": "Murat",
+        "family_name": "Kürtüncü",
+        "full_name": "Murat Kürtüncü",
+        "ORCID": "0000-0003-3286-2652",
+        "country": "TR"
+      }
+    ],
+    "discovery_date": "2026-12-30T06:26:10.608659Z",
+    "last_updated": "2026-12-30T06:29:36.862409Z",
+    "article_subject_relevances": [],
+    "doi": "10.1016/j.pediatrneurol.2026.12.004",
+    "pmid": "43253630",
+    "pmcid": null,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "mesh": [],
+    "keywords": [
+      "Cross-sectional area",
+      "Disability",
+      "Pediatric-onset multiple sclerosis",
+      "Spinal cord atrophy"
+    ],
+    "access": "restricted",
+    "categories": [],
+    "ml_predictions": [
+      {
+        "id": 350459,
+        "algorithm": "pubmed_bert",
+        "model_version": "20260705_2",
+        "probability_score": 2.9021492082392797e-05,
+        "predicted_relevant": false,
+        "created_date": "2026-12-30T07:06:08.632239Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      },
+      {
+        "id": 350472,
+        "algorithm": "lgbm_tfidf",
+        "model_version": "20260705",
+        "probability_score": 0.07844148887070815,
+        "predicted_relevant": false,
+        "created_date": "2026-12-30T07:06:09.841699Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      },
+      {
+        "id": 350485,
+        "algorithm": "lstm",
+        "model_version": "20260705_2",
+        "probability_score": 0.0124277388677001,
+        "predicted_relevant": false,
+        "created_date": "2026-12-30T07:06:12.783566Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      }
+    ],
+    "ml_score": 0.030299416410163548,
+    "clinical_trials": []
+  },
+  {
     "article_id": 340093,
     "title": "Machine learning-driven serum metabolomics identifies biochemical signatures across multiple sclerosis clinical phenotypes",
     "summary": "<div><p>Brain Behav Immun Health. 2026 Nov 23;59:101408. doi: 10.1016/j.bbih.2026.101408. eCollection 2027 Feb.</p><p><b>ABSTRACT</b></p><p>OBJECTIVES: To identify phenotype-associated serum metabolomic signatures across relapsing-remitting, secondary progressive, and primary progressive multiple sclerosis (MS), and to characterize biochemical patterns that distinguish these MS clinical phenotypes from healthy controls.</p><p>METHODS: Serum samples from 126 MS patients, including 63 RRMS, 28 SPMS, and 35 PPMS, and 54 healthy controls were analyzed. Of 823 quantified metabolites, 761 metabolite features passed quality filtering and were included in downstream machine-learning analyses. For each MS phenotype-versus-control comparison, samples were first divided into a stratified 70:30 training and held-out test split. Feature ranking, feature-number selection, model fitting, parameter tuning, and threshold optimization were performed using the training set only, with stratified fivefold cross-validation used within the training set. The locked models were then evaluated once on the independent 30% held-out test set using area under the receiver operating characteristic curve (AUC), accuracy, precision, recall, and F1 score.</p><p>RESULTS: Model performance varied across algorithms and MS phenotypes. In phenotype-versus-control testing, RRMS showed modest classification performance, with the highest AUC observed using Elastic Net (AUC = 0.697). Progressive MS phenotypes showed stronger classification performance, with the highest AUC observed using XGBoost for SPMS (AUC = 0.910) and SVM for PPMS (AUC = 0.894). In subtype-specific retraining, Elastic Net models showed strongest performance when applied to the corresponding phenotype-associated metabolite set, with AUC values of 0.72 for RRMS, 0.87 for SPMS, and 0.86 for PPMS. Key discriminatory metabolites included tryptophan-derived, lipid-related, bile acid, amino acid, and steroid-associated metabolites. Additional pooled MS-versus-control, demographic, and univariate sensitivity analyses were added to evaluate shared MS-associated signals and the potential contribution of age and sex to phenotype-associated classification. A formal model-comparison summary and univariate assessment of key metabolites were added to improve interpretability of the machine-learning findings.</p><p>CONCLUSION: This study utilizes complementary ML algorithms on serum metabolomic profiles to identify internally validated biochemical signatures associated with RRMS, SPMS, and PPMS compared with healthy controls.</p><p>PMID:<a href=\"https://pubmed.ncbi.nlm.nih.gov/43249081/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1BcJI_Rc2aE63Ua-t3gl15SmXX-8TV87zIWQkV8W1THnDMqUZe&amp;fc=20240915071900&amp;ff=20261228192512&amp;v=2.20.2\">43249081</a> | PMC:<a href=\"https://www.ncbi.nlm.nih.gov/pmc/PMC13914916/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1BcJI_Rc2aE63Ua-t3gl15SmXX-8TV87zIWQkV8W1THnDMqUZe&amp;fc=20240915071900&amp;ff=20261228192512&amp;v=2.20.2\">PMC13914916</a> | DOI:<a href=\"https://doi.org/10.1016/j.bbih.2026.101408\">10.1016/j.bbih.2026.101408</a></p></div>",
@@ -9632,7 +9826,7 @@
       }
     ],
     "discovery_date": "2026-10-23T17:25:30.252740Z",
-    "last_updated": "2026-12-30T00:25:43.897545Z",
+    "last_updated": "2026-12-31T00:26:06.610368Z",
     "article_subject_relevances": [],
     "doi": "10.1038/s41467-026-75827-7",
     "pmid": "43078850",
@@ -18890,7 +19084,7 @@
       }
     ],
     "discovery_date": "2026-09-07T17:25:26.542002Z",
-    "last_updated": "2026-12-30T00:25:46.175433Z",
+    "last_updated": "2026-12-31T00:26:09.059213Z",
     "article_subject_relevances": [],
     "doi": "10.1038/s41582-026-01263-2",
     "pmid": "42706420",
@@ -20743,121 +20937,5 @@
     ],
     "ml_score": 0.008145477570072073,
     "clinical_trials": []
-  },
-  {
-    "article_id": 329418,
-    "title": "A novel therapeutic regimen based on the constrained-disorder principles may improve the response to dimethyl fumarate in multiple sclerosis: Findings from an exploratory feasibility open-label clinical trial.",
-    "summary": "INTRODUCTION: Dimethyl fumarate (DMF) is an oral disease-modifying therapy recommended for patients with relapsing-remitting multiple sclerosis (MS). However, a lack of efficacy, safety concerns, tolerability issues, and poor compliance often lead to discontinuation of DMF. In an innovative approach, this exploratory proof-of-concept clinical trial aimed to assess the feasibility and safety of introducing variability into treatment regimens to overcome compensatory mechanisms that underlie the loss of drug effectiveness and to generate preliminary signals of potential improvements in response to DMF.\n\nMETHODS: Seven MS patients treated with DMF were enrolled in an open-label, uncontrolled feasibility clinical trial in which an app provided a personalized therapeutic regimen, resulting in variability in dosages and administration times within predefined ranges. Prespecified feasibility endpoints included: (1) successful app installation and use; (2) patient adherence to the algorithmic dosing schedule; (3) completion of the 12-week follow-up; and (4) absence of serious adverse events. Exploratory outcome measures included the Expanded Disability Status Scale (EDSS), neurofilament light chain (NfL) levels, and MRI, which were assessed only as hypothesis-generating signals.\n\nRESULTS: Although this study is a small exploratory proof of concept, the data suggest that AI-assisted personalized treatment is feasible and could improve clinical responses to DMF. The EDSS score improved in 2 patients (29%, p = 0.371), and the MRI remained stable in 6 patients (100%). These findings did not reach statistical significance and should be interpreted as exploratory only. A high patient engagement rate with the app was recorded during the study. No serious adverse events were observed.\n\nSUMMARY: The results of this feasibility trial support the safety and feasibility of using a personalized algorithm that randomizes DMF regimens and provide preliminary hypothesis-generating signal data regarding potential improvements in therapy response. These findings are insufficient to support conclusions about efficacy. Controlled studies are needed to confirm these findings. (NCT06385197).",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/42751190/",
-    "links": {
-      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/42751190/"
-    },
-    "published_date": "2026-09-02T00:00:00Z",
-    "sources": [
-      "PubMed | MS + AI (broad)",
-      "PubMed | MS + AI (narrow)"
-    ],
-    "teams": [
-      {
-        "id": 8,
-        "name": "iAIMS",
-        "slug": "iaims",
-        "organization": 6,
-        "is_active": true
-      }
-    ],
-    "subjects": [
-      {
-        "id": 17,
-        "subject_name": "AI+MS",
-        "description": "",
-        "team_id": 8,
-        "created_at": "2026-10-19T15:11:15.772158Z",
-        "updated_at": "2026-10-19T15:11:15.772158Z"
-      }
-    ],
-    "publisher": "Elsevier BV",
-    "container_title": "IBRO Neuroscience Reports",
-    "authors": [
-      {
-        "author_id": 233744,
-        "given_name": "Hillel",
-        "family_name": "Lehmann",
-        "full_name": "Hillel Lehmann",
-        "ORCID": "0000-0003-3446-5394",
-        "country": "IL"
-      },
-      {
-        "author_id": 587907,
-        "given_name": "Yoav",
-        "family_name": "Hershkowitz",
-        "full_name": "Yoav Hershkowitz",
-        "ORCID": null,
-        "country": null
-      },
-      {
-        "author_id": 587908,
-        "given_name": "Noa",
-        "family_name": "Hurvitz",
-        "full_name": "Noa Hurvitz",
-        "ORCID": null,
-        "country": "IL"
-      },
-      {
-        "author_id": 587909,
-        "given_name": "Samuel",
-        "family_name": "Agus",
-        "full_name": "Samuel Agus",
-        "ORCID": null,
-        "country": "US"
-      },
-      {
-        "author_id": 587910,
-        "given_name": "Marc",
-        "family_name": "Berg",
-        "full_name": "Marc Berg",
-        "ORCID": null,
-        "country": "US"
-      },
-      {
-        "author_id": 588273,
-        "given_name": "Yaron",
-        "family_name": "Ilan",
-        "full_name": "Yaron Ilan",
-        "ORCID": "0000-0003-0802-1220",
-        "country": "IL"
-      }
-    ],
-    "discovery_date": "2026-10-21T20:11:46.203741Z",
-    "last_updated": "2026-10-21T21:26:06.296310Z",
-    "article_subject_relevances": [],
-    "doi": "10.1016/j.ibneur.2026.08.020",
-    "pmid": "42751190",
-    "pmcid": "PMC13579967",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "mesh": [],
-    "keywords": [
-      "Artificial intelligence",
-      "Dimethyl fumarate",
-      "Multiple sclerosis",
-      "Non-linearity",
-      "Variability"
-    ],
-    "access": "open",
-    "categories": [],
-    "ml_predictions": [],
-    "ml_score": null,
-    "clinical_trials": [
-      {
-        "trial_id": 4362,
-        "title": "Improving the Effect of Dimethyl Fumarate and Diroximel Fumarate (DRF) for Patients With Multiple Sclerosis by Chronobiology",
-        "summary": "A trial for evaluating the ability to improve the effect of dimethyl fumarate in patients with Multiple Sclerosis (MS) by chronobiology A controlled-randomization dosing regimen administered to patients with MS and provided by a designated app. The treatment limitations of time interval is pre-defined according to approved therapeutic windows.",
-        "link": "https://clinicaltrials.gov/ct2/show/NCT06385197",
-        "link_confirmed": false,
-        "link_type": "identifier"
-      }
-    ]
   }
 ]
