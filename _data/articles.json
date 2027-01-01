@@ -1,5 +1,468 @@
 [
   {
+    "article_id": 340436,
+    "title": "Real-world pharmacovigilance of alemtuzumab in multiple sclerosis: a disproportionality analysis of the FDA adverse event reporting system",
+    "summary": "<jats:sec>\n<jats:title>Background</jats:title>\n<jats:p>Alemtuzumab is a highly potent monoclonal antibody approved for relapsing-remitting multiple sclerosis (MS), but its clinical application is limited by safety concerns. Comprehensive real-world safety data are required to fully delineate its risk profile.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Methods</jats:title>\n<jats:p>A retrospective disproportionality analysis was conducted using the FDA Adverse Event Reporting System (FAERS) from 2014 Q4 to 2025 Q4. Reports with alemtuzumab as primary suspect for MS were included. Signals were detected using reporting odds ratio (ROR), proportional reporting ratio (PRR), Bayesian confidence propagation neural network (BCPNN), and multi-item gamma Poisson shrinker (MGPS), with sex-stratified and time-to-onset analyses also performed.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Results</jats:title>\n<jats:p>A total of 5,547 alemtuzumab-associated reports were included, and overall, 495 positive signals were detected. Well-established adverse events (AEs) included pyrexia (n=1,503), rash (n=1,222), and immune thrombocytopenia (ITP) (n=706). Unexpected signals comprised Evans syndrome, Löfgren’s syndrome, autoimmune pancreatitis, gastroenteritis eosinophilic, cardiac sarcoidosis, and pericarditis. Sex-stratified analysis identified 39 events with significant differences, with higher risks in males for albuminuria, Evans syndrome, thrombocytopenic purpura, and hematuria, while females had higher risks for hypothyroidism and urinary sediment present. Median time-to-onset was 46.5 days (interquartile range [IQR] 3.0–373.0), reflecting a bimodal distribution in which acute reactions (e.g., chest discomfort) occurred at 2 days and delayed autoimmune complications (ITP, Graves’ disease) emerged at 373.0 and 481.5 days.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Conclusion</jats:title>\n<jats:p>This study verifies established safety risks and uncovers novel potential signals, highlighting a broad temporal spectrum of toxicities and reinforcing the need for prolonged, sex-tailored monitoring. These findings provide real-world pharmacovigilance evidence to optimize the safe clinical use of alemtuzumab.</jats:p>\n</jats:sec>",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43259937/?fc=20240915071900&ff=20261231132521&v=2.20.2",
+    "links": {
+      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/43259937/?fc=20240915071900&ff=20261231132521&v=2.20.2"
+    },
+    "published_date": "2026-12-31T11:00:00Z",
+    "sources": [
+      "PubMed | Multiple Sclerosis",
+      "PubMed | MS + AI (broad)",
+      "PubMed | MS + AI (narrow)"
+    ],
+    "teams": [
+      {
+        "id": 1,
+        "name": "Team Gregory",
+        "slug": "team-gregory",
+        "organization": 6,
+        "is_active": true
+      },
+      {
+        "id": 8,
+        "name": "iAIMS",
+        "slug": "iaims",
+        "organization": 6,
+        "is_active": true
+      }
+    ],
+    "subjects": [
+      {
+        "id": 1,
+        "subject_name": "Multiple Sclerosis",
+        "description": "Clinical Trials and Article for MS",
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
+      },
+      {
+        "id": 17,
+        "subject_name": "AI+MS",
+        "description": "",
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
+      }
+    ],
+    "publisher": "Frontiers Media SA",
+    "container_title": "Frontiers in Immunology",
+    "authors": [
+      {
+        "author_id": 358193,
+        "given_name": "Jinjing",
+        "family_name": "Wang",
+        "full_name": "Jinjing Wang",
+        "ORCID": null,
+        "country": "CN"
+      },
+      {
+        "author_id": 485061,
+        "given_name": "Yuwen",
+        "family_name": "Zhao",
+        "full_name": "Yuwen Zhao",
+        "ORCID": null,
+        "country": "CN"
+      },
+      {
+        "author_id": 619564,
+        "given_name": "Huahua",
+        "family_name": "Zhang",
+        "full_name": "Huahua Zhang",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 619565,
+        "given_name": "Jiangfeng",
+        "family_name": "Wang",
+        "full_name": "Jiangfeng Wang",
+        "ORCID": null,
+        "country": null
+      },
+      {
+        "author_id": 619566,
+        "given_name": "Shoujun",
+        "family_name": "Wang",
+        "full_name": "Shoujun Wang",
+        "ORCID": null,
+        "country": null
+      }
+    ],
+    "discovery_date": "2026-12-31T18:26:31.358070Z",
+    "last_updated": "2026-12-31T18:29:38.223697Z",
+    "article_subject_relevances": [],
+    "doi": "10.3389/fimmu.2026.1912715",
+    "pmid": "43259937",
+    "pmcid": "PMC13919808",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "mesh": [
+      {
+        "descriptor": "Humans",
+        "qualifier": null,
+        "major_topic": false
+      },
+      {
+        "descriptor": "Pharmacovigilance",
+        "qualifier": null,
+        "major_topic": true
+      },
+      {
+        "descriptor": "Alemtuzumab",
+        "qualifier": null,
+        "major_topic": true
+      },
+      {
+        "descriptor": "Alemtuzumab",
+        "qualifier": "adverse effects",
+        "major_topic": false
+      },
+      {
+        "descriptor": "Alemtuzumab",
+        "qualifier": "therapeutic use",
+        "major_topic": false
+      },
+      {
+        "descriptor": "Female",
+        "qualifier": null,
+        "major_topic": false
+      },
+      {
+        "descriptor": "United States",
+        "qualifier": null,
+        "major_topic": false
+      },
+      {
+        "descriptor": "United States",
+        "qualifier": "epidemiology",
+        "major_topic": false
+      },
+      {
+        "descriptor": "Male",
+        "qualifier": null,
+        "major_topic": false
+      },
+      {
+        "descriptor": "Adverse Drug Reaction Reporting Systems",
+        "qualifier": null,
+        "major_topic": true
+      },
+      {
+        "descriptor": "United States Food and Drug Administration",
+        "qualifier": null,
+        "major_topic": false
+      },
+      {
+        "descriptor": "Retrospective Studies",
+        "qualifier": null,
+        "major_topic": false
+      },
+      {
+        "descriptor": "Adult",
+        "qualifier": null,
+        "major_topic": false
+      },
+      {
+        "descriptor": "Middle Aged",
+        "qualifier": null,
+        "major_topic": false
+      },
+      {
+        "descriptor": "Multiple Sclerosis",
+        "qualifier": null,
+        "major_topic": true
+      },
+      {
+        "descriptor": "Multiple Sclerosis",
+        "qualifier": "drug therapy",
+        "major_topic": false
+      },
+      {
+        "descriptor": "Multiple Sclerosis",
+        "qualifier": "epidemiology",
+        "major_topic": false
+      },
+      {
+        "descriptor": "Drug-Related Side Effects and Adverse Reactions",
+        "qualifier": null,
+        "major_topic": false
+      },
+      {
+        "descriptor": "Drug-Related Side Effects and Adverse Reactions",
+        "qualifier": "epidemiology",
+        "major_topic": false
+      },
+      {
+        "descriptor": "Young Adult",
+        "qualifier": null,
+        "major_topic": false
+      },
+      {
+        "descriptor": "Adolescent",
+        "qualifier": null,
+        "major_topic": false
+      }
+    ],
+    "keywords": [
+      "FAERS",
+      "alemtuzumab",
+      "disproportionality analysis",
+      "drug safety",
+      "multiple sclerosis",
+      "pharmacovigilance"
+    ],
+    "access": "open",
+    "categories": [
+      {
+        "id": 1,
+        "category_name": "Alemtuzumab",
+        "category_description": "LEMTRADA, or Alemtuzumab, is a prescription medicine used to treat relapsing forms of multiple sclerosis (MS), to include relapsing-remitting disease and active secondary progressive disease, in adults. Since treatment with LEMTRADA can increase your risk of getting certain conditions and diseases, LEMTRADA is generally prescribed for people who have tried 2 or more MS medicines that have not worked well enough. LEMTRADA is not recommended for use in patients with clinically isolated syndrome (CIS). It is not known if LEMTRADA is safe and effective for use in children under 17 years of age.\n\nhttps://www.lemtrada.com/",
+        "category_slug": "alemtuzumab",
+        "category_terms": [
+          "alemtuzumab",
+          "lemtrada"
+        ],
+        "category_exclude_terms": [],
+        "category_type": "automatic",
+        "modality": "biologic_antibody"
+      }
+    ],
+    "ml_predictions": [
+      {
+        "id": 350624,
+        "algorithm": "pubmed_bert",
+        "model_version": "20260705_2",
+        "probability_score": 0.06208055093884468,
+        "predicted_relevant": false,
+        "created_date": "2026-12-31T18:56:10.963939Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      },
+      {
+        "id": 350644,
+        "algorithm": "lgbm_tfidf",
+        "model_version": "20260705",
+        "probability_score": 0.20240867708443347,
+        "predicted_relevant": false,
+        "created_date": "2026-12-31T18:56:13.537422Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      },
+      {
+        "id": 350664,
+        "algorithm": "lstm",
+        "model_version": "20260705_2",
+        "probability_score": 0.04397391527891159,
+        "predicted_relevant": false,
+        "created_date": "2026-12-31T18:56:17.555106Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      }
+    ],
+    "ml_score": 0.10282104776739658,
+    "clinical_trials": []
+  },
+  {
+    "article_id": 340421,
+    "title": "Quantitative Semisolid\nMagnetization Transfer and\nRelayed Nuclear Overhauser Effect Imaging in a Multiple Sclerosis\nMouse Model Using Deep Magnetic Resonance Fingerprinting",
+    "summary": "<jats:title>Abstract</jats:title>\n<jats:p>Magnetic resonance imaging (MRI) is the imaging modality of choice for the diagnosis, characterization, and monitoring of multiple sclerosis (MS). Nevertheless, the contrasts manifested by MS lesions often overlap with those of other pathological conditions, highlighting the need for additional disease biomarkers. In addition, while saturation transfer (ST) MRI provides molecular information associated with myelin, proteins, and lipids, quantifying the underlying proton exchange parameters remains challenging. Here, we describe a strategy that extends and modifies AI-boosted ST magnetic resonance fingerprinting (MRF) imaging at 7T. This approach was used to quantify the dynamics of the semisolid magnetization transfer (MT) and the aliphatic relayed nuclear Overhauser effect (rNOE at −3.5 ppm and −1.6 ppm relative to water) in a longitudinal cuprizone MS mouse model (n = 12). In lipid phantoms, the reconstructed proton volume fractions were strongly correlated with known lipid concentrations across all three proton pools (r &gt; 0.96, p &lt; 0.001). In vivo, semisolid MT and rNOE proton volume fractions in the corpus callosum demonstrated a significant decrease (p &lt; 0.01) as early as week 4 of cuprizone feeding, preceding changes detected by conventional water relaxometry. ST-MRF based biomarkers were in agreement with histological findings. Overall, our results demonstrate the feasibility of rapid, multipool ST-MRF quantification for MS characterization.</jats:p>",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43261264/?fc=20240915071900&ff=20261231132521&v=2.20.2",
+    "links": {
+      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/43261264/?fc=20240915071900&ff=20261231132521&v=2.20.2"
+    },
+    "published_date": "2026-12-31T11:00:00Z",
+    "sources": [
+      "PubMed | Multiple Sclerosis",
+      "PubMed | MS + AI (broad)",
+      "PubMed | MS + AI (narrow)"
+    ],
+    "teams": [
+      {
+        "id": 1,
+        "name": "Team Gregory",
+        "slug": "team-gregory",
+        "organization": 6,
+        "is_active": true
+      },
+      {
+        "id": 8,
+        "name": "iAIMS",
+        "slug": "iaims",
+        "organization": 6,
+        "is_active": true
+      }
+    ],
+    "subjects": [
+      {
+        "id": 1,
+        "subject_name": "Multiple Sclerosis",
+        "description": "Clinical Trials and Article for MS",
+        "team_id": 1,
+        "created_at": "2021-01-03T01:00:00Z",
+        "updated_at": "2026-10-25T19:29:30.294299Z"
+      },
+      {
+        "id": 17,
+        "subject_name": "AI+MS",
+        "description": "",
+        "team_id": 8,
+        "created_at": "2026-10-19T15:11:15.772158Z",
+        "updated_at": "2026-10-19T15:11:15.772158Z"
+      }
+    ],
+    "publisher": "American Chemical Society (ACS)",
+    "container_title": "Chemical &amp; Biomedical\nImaging",
+    "authors": [
+      {
+        "author_id": 619511,
+        "given_name": "Ruth",
+        "family_name": "Ben Chaim",
+        "full_name": "Ruth Ben Chaim",
+        "ORCID": null,
+        "country": "IL"
+      },
+      {
+        "author_id": 619512,
+        "given_name": "Michal",
+        "family_name": "Rivlin",
+        "full_name": "Michal Rivlin",
+        "ORCID": null,
+        "country": "IL"
+      },
+      {
+        "author_id": 402490,
+        "given_name": "Or",
+        "family_name": "Perlman",
+        "full_name": "Or Perlman",
+        "ORCID": "0000-0002-3566-569X",
+        "country": "IL"
+      }
+    ],
+    "discovery_date": "2026-12-31T18:25:42.270668Z",
+    "last_updated": "2027-01-01T00:25:27.539643Z",
+    "article_subject_relevances": [],
+    "doi": "10.1021/cbmi.6c00179",
+    "pmid": "43261264",
+    "pmcid": "PMC13925989",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "mesh": [],
+    "keywords": [
+      "deep learning",
+      "magnetic resonance fingerprinting (MRF)",
+      "magnetic resonance imaging (MRI)",
+      "magnetization transfer (MT)",
+      "multiple sclerosis (MS)",
+      "relayed nuclear Overhauser effect (rNOE)",
+      "saturation transfer (ST)"
+    ],
+    "access": "open",
+    "categories": [
+      {
+        "id": 89,
+        "category_name": "Myelin",
+        "category_description": "Published research and clinical trials for myelin.\r\n\r\nThis category includes research on myelin structure, myelin sheath repair, remyelination processes, demyelination mechanisms, and myelin regeneration therapies. Key research areas include oligodendrocytes, oligodendrocyte progenitor cells (OPCs), Schwann cells, white matter pathology, CNS and PNS myelin, myelin proteins (MBP, PLP, MOG), and therapeutic approaches for myelin repair and remyelination.\r\n\r\nSearch terms: myelin,myelin sheath,myelin repair,remyelination,demyelination,myelin regeneration,axonal myelination,myelin integrity,oligodendrocytes,oligodendrocyte progenitor cells,OPCs,Schwann cells,white matter,CNS myelin,PNS myelin,myelin basic protein,MBP,proteolipid protein,PLP,myelin oligodendrocyte glycoprotein,MOG,galactocerebroside,myelin-associated glycoprotein,MAG,myelin repair therapy,remyelination agents,demyelination treatment,remyelination therapy,remyelination drug,CNS regeneration,neuroregeneration,myelin-promoting treatment.",
+        "category_slug": "myelin",
+        "category_terms": [
+          "myelin",
+          "myelin sheath",
+          "myelin repair",
+          "remyelination",
+          "demyelination",
+          "myelin regeneration",
+          "axonal myelination",
+          "myelin integrity",
+          "oligodendrocytes",
+          "oligodendrocyte progenitor cells",
+          "OPCs",
+          "Schwann cells",
+          "white matter",
+          "CNS myelin",
+          "PNS myelin",
+          "myelin basic protein",
+          "MBP",
+          "proteolipid protein",
+          "PLP",
+          "myelin oligodendrocyte glycoprotein",
+          "MOG",
+          "galactocerebroside",
+          "myelin-associated glycoprotein",
+          "MAG",
+          "myelin repair therapy",
+          "remyelination agents",
+          "demyelination treatment",
+          "remyelination therapy",
+          "remyelination drug",
+          "CNS regeneration",
+          "neuroregeneration",
+          "myelin-promoting treatment",
+          "remyelination",
+          "neural repair"
+        ],
+        "category_exclude_terms": [],
+        "category_type": "automatic",
+        "modality": "research_topic"
+      }
+    ],
+    "ml_predictions": [
+      {
+        "id": 350639,
+        "algorithm": "pubmed_bert",
+        "model_version": "20260705_2",
+        "probability_score": 0.06406214088201523,
+        "predicted_relevant": false,
+        "created_date": "2026-12-31T18:56:10.964113Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      },
+      {
+        "id": 350659,
+        "algorithm": "lgbm_tfidf",
+        "model_version": "20260705",
+        "probability_score": 0.05532060066779765,
+        "predicted_relevant": false,
+        "created_date": "2026-12-31T18:56:13.537546Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      },
+      {
+        "id": 350679,
+        "algorithm": "lstm",
+        "model_version": "20260705_2",
+        "probability_score": 0.006157936528325081,
+        "predicted_relevant": false,
+        "created_date": "2026-12-31T18:56:17.555267Z",
+        "subject": {
+          "id": 1,
+          "subject_name": "Multiple Sclerosis",
+          "description": "Clinical Trials and Article for MS"
+        }
+      }
+    ],
+    "ml_score": 0.041846892692712655,
+    "clinical_trials": []
+  },
+  {
     "article_id": 340248,
     "title": "Association Between Cervical Spinal Cord Atrophy and Disability Progression in Pediatric-Onset Multiple Sclerosis",
     "summary": "<div><p>Pediatr Neurol. 2026 Dec 12;188:29-35. doi: 10.1016/j.pediatrneurol.2026.12.004. Online ahead of print.</p><p><b>ABSTRACT</b></p><p>BACKGROUND: Spinal cord atrophy is linked to disability progression in adult-onset multiple sclerosis (MS), but data in pediatric-onset MS (POMS) remain limited. This study aimed to evaluate the association between cervical spinal cord atrophy and disability progression.</p><p>METHODS: This retrospective cohort study included 65 patients with POMS. Cervical spinal cord cross-sectional area (CSA) was measured at the C2-3 and C3-4 levels on serial magnetic resonance imaging scans obtained at least 6 months apart using an artificial intelligence-based segmentation method. Patients were classified according to spinal cord atrophy, and associations with relapse rates and time to irreversible Expanded Disability Status Scale (EDSS) score of 3 were analyzed.</p><p>RESULTS: Cervical spinal cord atrophy was present in 27 patients (41.5%), with a mean annual CSA decline of approximately -0.5%. Patients with spinal atrophy had significantly higher relapse counts and annualized relapse rates (P = 0.009 and P = 0.001, respectively). Irreversible EDSS 3 was reached by six patients (9.2%) during follow-up. Kaplan-Meier analysis demonstrated that patients with atrophy reached irreversible EDSS 3 earlier than those without atrophy (log-rank P = 0.018). In univariate Cox analysis, spinal cord atrophy was associated with an increased risk of disability progression (hazard ratio: 9.40, 95% confidence interval: 1.01-87.49, P = 0.049). Higher EDSS scores at baseline and during follow-up were also significantly associated with disability progression, whereas no significant association was observed for baseline CSA measurements or demographic variables.</p><p>CONCLUSIONS: Cervical spinal cord atrophy is associated with increased relapse activity and earlier disability progression in POMS. Longitudinal cervical cord CSA changes may be related to clinical progression, although this requires confirmation in larger prospective studies.</p><p>PMID:<a href=\"https://pubmed.ncbi.nlm.nih.gov/43253630/?utm_source=Other&amp;utm_medium=rss&amp;utm_campaign=pubmed-2&amp;utm_content=1BcJI_Rc2aE63Ua-t3gl15SmXX-8TV87zIWQkV8W1THnDMqUZe&amp;fc=20240915071900&amp;ff=20261230012523&amp;v=2.20.2\">43253630</a> | DOI:<a href=\"https://doi.org/10.1016/j.pediatrneurol.2026.12.004\">10.1016/j.pediatrneurol.2026.12.004</a></p></div>",
@@ -455,7 +918,7 @@
         "family_name": "Ponti",
         "full_name": "Ludovica G. Ponti",
         "ORCID": "0009-0001-9194-4511",
-        "country": "CH"
+        "country": "GB"
       },
       {
         "author_id": 373276,
@@ -9826,7 +10289,7 @@
       }
     ],
     "discovery_date": "2026-10-23T17:25:30.252740Z",
-    "last_updated": "2026-12-31T00:26:06.610368Z",
+    "last_updated": "2027-01-01T00:26:23.491107Z",
     "article_subject_relevances": [],
     "doi": "10.1038/s41467-026-75827-7",
     "pmid": "43078850",
@@ -19084,7 +19547,7 @@
       }
     ],
     "discovery_date": "2026-09-07T17:25:26.542002Z",
-    "last_updated": "2026-12-31T00:26:09.059213Z",
+    "last_updated": "2027-01-01T00:26:26.300917Z",
     "article_subject_relevances": [],
     "doi": "10.1038/s41582-026-01263-2",
     "pmid": "42706420",
@@ -20524,418 +20987,6 @@
       }
     ],
     "ml_score": 0.10009383194253481,
-    "clinical_trials": []
-  },
-  {
-    "article_id": 324512,
-    "title": "Cardiac arrhythmias associated with S1PRMs: a pharmacovigilance study based on real-world data",
-    "summary": "<jats:sec>\n<jats:title>Background</jats:title>\n<jats:p>Sphingosine-1-phosphate receptor modulators (S1PRMs) are an effective class of disease-modifying therapies (DMTs) for the treatment of multiple sclerosis (MS). While cardiac arrhythmias such as bradycardia and atrioventricular (AV) block are recognized class effects of S1PRMs, comparative real-world safety profiles across all four approved agents-particularly newer agents with limited post-marketing data-remain insufficiently characterized.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Methods</jats:title>\n<jats:p>We conducted a retrospective pharmacovigilance analysis using data from the FDA Adverse Event Reporting System (FAERS) from the fourth quarter of 2010 to the first quarter of 2024. Disproportionality analysis was performed using the Reported Odds Ratio (ROR), Proportional Reporting Ratio (PRR), Bayesian Confidence Propagation Neural Network (BCPNN) and Multi-item Gamma Poisson Shrinker (MGPS). Adverse events were classified using Standardised MedDRA Queries narrow-scope terms and Preferred Terms (PTs). Univariate logistic regression was used to explore the association between demographic factors and arrhythmia reporting.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Results</jats:title>\n<jats:p>We identified 2,059 arrhythmia-related adverse events associated with S1PRMs, including 1,860 cases for fingolimod, 153 for siponimod, 38 for ozanimod, and 8 for ponesimod. Patients aged 18–65 and female patients constituted the majority of reports. Disproportionality analysis based signal detection identified heart rate decreased, cardiac flutter, and extrasystoles as prominent signals across S1PRMs.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Conclusion</jats:title>\n<jats:p>This pharmacovigilance study provides a comparative real-world overview of arrhythmia-related adverse event signals across four approved S1PRMs. The findings are concordant with the cardiac effects anticipated from the known pharmacology of S1PRMs and reinforce the importance of cardiac monitoring during treatment initiation. As a disproportionality analysis of spontaneous reports, these results reflect statistical associations rather than causal relationships and should be regarded as hypothesis-generating; cross-drug comparisons are further influenced by differential reporting, market duration and cumulative exposure. These results may complement clinical trial data for informed risk-benefit assessment, particularly for newer S1PRMs with limited post-marketing surveillance data.</jats:p>\n</jats:sec>",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/42682484/?fc=20240915071900&ff=20260902132717&v=2.20.1",
-    "links": {
-      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/42682484/?fc=20240915071900&ff=20260902132717&v=2.20.1"
-    },
-    "published_date": "2026-09-02T10:00:00Z",
-    "sources": [
-      "PubMed | Multiple Sclerosis",
-      "PubMed | MS + AI (broad)",
-      "PubMed | MS + AI (narrow)"
-    ],
-    "teams": [
-      {
-        "id": 1,
-        "name": "Team Gregory",
-        "slug": "team-gregory",
-        "organization": 6,
-        "is_active": true
-      },
-      {
-        "id": 8,
-        "name": "iAIMS",
-        "slug": "iaims",
-        "organization": 6,
-        "is_active": true
-      }
-    ],
-    "subjects": [
-      {
-        "id": 1,
-        "subject_name": "Multiple Sclerosis",
-        "description": "Clinical Trials and Article for MS",
-        "team_id": 1,
-        "created_at": "2021-01-03T01:00:00Z",
-        "updated_at": "2026-10-25T19:29:30.294299Z"
-      },
-      {
-        "id": 17,
-        "subject_name": "AI+MS",
-        "description": "",
-        "team_id": 8,
-        "created_at": "2026-10-19T15:11:15.772158Z",
-        "updated_at": "2026-10-19T15:11:15.772158Z"
-      }
-    ],
-    "publisher": "Frontiers Media SA",
-    "container_title": "Frontiers in Pharmacology",
-    "authors": [
-      {
-        "author_id": 323819,
-        "given_name": "Siqi",
-        "family_name": "Wang",
-        "full_name": "Siqi Wang",
-        "ORCID": null,
-        "country": "CN"
-      },
-      {
-        "author_id": 568612,
-        "given_name": "Linli",
-        "family_name": "Xie",
-        "full_name": "Linli Xie",
-        "ORCID": null,
-        "country": "CN"
-      },
-      {
-        "author_id": 568613,
-        "given_name": "Pan",
-        "family_name": "Ma",
-        "full_name": "Pan Ma",
-        "ORCID": null,
-        "country": "CN"
-      }
-    ],
-    "discovery_date": "2026-09-02T17:27:53.146920Z",
-    "last_updated": "2026-10-21T21:26:09.807699Z",
-    "article_subject_relevances": [],
-    "doi": "10.3389/fphar.2026.1882323",
-    "pmid": "42682484",
-    "pmcid": "PMC13529548",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "mesh": [],
-    "keywords": [
-      "FAERS",
-      "S1PRMs",
-      "cardiac arrhythmias",
-      "disproportionality analysis",
-      "drug safety",
-      "pharmacovigilance",
-      "signal detection"
-    ],
-    "access": "open",
-    "categories": [
-      {
-        "id": 10,
-        "category_name": "Siponimod",
-        "category_description": "Siponimod (also known as BAF312 or Mayzent) is a tablet being developed for secondary progressive MS by Novartis Pharmaceuticals. It was licensed by the European Medicines Agency (EMA) on Monday 20 January 2020.\n\nhttps://www.mssociety.org.uk/research/explore-our-research/emerging-research-and-treatments/explore-treatments-in-trials/siponimod",
-        "category_slug": "siponimod",
-        "category_terms": [
-          "siponimod",
-          "BAF312",
-          "Mayzent"
-        ],
-        "category_exclude_terms": [],
-        "category_type": "automatic",
-        "modality": "small_molecule"
-      },
-      {
-        "id": 35,
-        "category_name": "Fingolimod",
-        "category_description": "Fingolimod, also known as Gilenya is a type of medicine known as a ‘disease-modifying therapy’ that is used to treat adults and children over 10 years of age with highly active relapsing-remitting multiple sclerosis (MS), a disease of the nerves in which inflammation destroys the protective sheath surrounding the nerve cells. ‘Relapsing-remitting’ means that the patient has flare-ups of symptoms (relapses) followed by periods of recovery (remissions). Gilenya is used when the disease remains active despite appropriate treatment with at least one other disease-modifying therapy, or is severe and getting worse rapidly.\r\n\r\nhttps://www.ema.europa.eu/en/medicines/human/EPAR/gilenya",
-        "category_slug": "fingolimod",
-        "category_terms": [
-          "fingolimod",
-          "gilenya"
-        ],
-        "category_exclude_terms": [],
-        "category_type": "automatic",
-        "modality": "small_molecule"
-      },
-      {
-        "id": 40,
-        "category_name": "Ozanimod",
-        "category_description": "Ozanimod",
-        "category_slug": "ozanimod",
-        "category_terms": [
-          "ozanimod",
-          "zeposia"
-        ],
-        "category_exclude_terms": [],
-        "category_type": "automatic",
-        "modality": "small_molecule"
-      },
-      {
-        "id": 41,
-        "category_name": "Ponesimod",
-        "category_description": "Ponesimod",
-        "category_slug": "ponesimod",
-        "category_terms": [
-          "ponesimod",
-          "ponvory"
-        ],
-        "category_exclude_terms": [],
-        "category_type": "automatic",
-        "modality": "small_molecule"
-      }
-    ],
-    "ml_predictions": [
-      {
-        "id": 330436,
-        "algorithm": "pubmed_bert",
-        "model_version": "20260705_2",
-        "probability_score": 3.175703386659734e-05,
-        "predicted_relevant": false,
-        "created_date": "2026-09-02T17:31:59.147740Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 330454,
-        "algorithm": "lgbm_tfidf",
-        "model_version": "20260705",
-        "probability_score": 0.0424695430286188,
-        "predicted_relevant": false,
-        "created_date": "2026-09-02T17:32:01.073465Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 330472,
-        "algorithm": "lstm",
-        "model_version": "20260705_2",
-        "probability_score": 0.007804505992680788,
-        "predicted_relevant": false,
-        "created_date": "2026-09-02T17:32:04.417949Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      }
-    ],
-    "ml_score": 0.01676860201838873,
-    "clinical_trials": []
-  },
-  {
-    "article_id": 324511,
-    "title": "Multimodal MRI biomarkers and machine learning in neuromyelitis optica spectrum disorder: a review",
-    "summary": "<jats:p>Neuromyelitis optica spectrum disorder (NMOSD) is a relapsing inflammatory demyelinating disease of the central nervous system that can result in substantial cumulative neurological disability. Magnetic resonance imaging (MRI) plays a central role in lesion detection, differential diagnosis, and longitudinal assessment. However, conventional MRI may not fully capture subtle tissue damage and may show substantial overlap with related inflammatory demyelinating disorders in clinically ambiguous cases. Reliable imaging biomarkers reflecting disease burden, progression, and prognosis remain limited. This narrative review summarizes current evidence on conventional MRI features and advanced quantitative MRI biomarkers in NMOSD. We found that advanced techniques, including diffusion tensor imaging, morphometric analyses of T1 imaging, and resting-state functional MRI have revealed structural, microstructural, and functional abnormalities beyond lesions visible on conventional MRI. Furthermore, imaging-based machine learning applications have shown promising performance in differential diagnosis, particularly in distinguishing NMOSD from multiple sclerosis. However, findings across studies vary in the distribution, magnitude, and clinical relevance of reported abnormalities, likely reflecting differences in disease stage, acquisition protocols, and analytical methods. Additionally, most available studies remain limited by small cohorts, methodological heterogeneity, and insufficient external validation. Evidence for relapse prediction and treatment monitoring remains comparatively limited. Future research should prioritize multicenter prospective validation, harmonized imaging protocols, clearer separation of disease subgroups, and integration of imaging with clinical, serological, cerebrospinal fluid, and ophthalmic biomarkers before routine clinical implementation.</jats:p>",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/42682514/?fc=20240915071900&ff=20260902132717&v=2.20.1",
-    "links": {
-      "pubmed.ncbi.nlm.nih.gov": "https://pubmed.ncbi.nlm.nih.gov/42682514/?fc=20240915071900&ff=20260902132717&v=2.20.1"
-    },
-    "published_date": "2026-09-02T10:00:00Z",
-    "sources": [
-      "PubMed | Multiple Sclerosis",
-      "PubMed | MS + AI (broad)",
-      "PubMed | MS + AI (narrow)"
-    ],
-    "teams": [
-      {
-        "id": 1,
-        "name": "Team Gregory",
-        "slug": "team-gregory",
-        "organization": 6,
-        "is_active": true
-      },
-      {
-        "id": 8,
-        "name": "iAIMS",
-        "slug": "iaims",
-        "organization": 6,
-        "is_active": true
-      }
-    ],
-    "subjects": [
-      {
-        "id": 1,
-        "subject_name": "Multiple Sclerosis",
-        "description": "Clinical Trials and Article for MS",
-        "team_id": 1,
-        "created_at": "2021-01-03T01:00:00Z",
-        "updated_at": "2026-10-25T19:29:30.294299Z"
-      },
-      {
-        "id": 17,
-        "subject_name": "AI+MS",
-        "description": "",
-        "team_id": 8,
-        "created_at": "2026-10-19T15:11:15.772158Z",
-        "updated_at": "2026-10-19T15:11:15.772158Z"
-      }
-    ],
-    "publisher": "Frontiers Media SA",
-    "container_title": "Frontiers in Neurology",
-    "authors": [
-      {
-        "author_id": 344127,
-        "given_name": "Jiahui",
-        "family_name": "Zhang",
-        "full_name": "Jiahui Zhang",
-        "ORCID": null,
-        "country": "CN"
-      },
-      {
-        "author_id": 223533,
-        "given_name": "Haoyou",
-        "family_name": "Xu",
-        "full_name": "Haoyou Xu",
-        "ORCID": "0000-0002-2161-7611",
-        "country": "CN"
-      },
-      {
-        "author_id": 410512,
-        "given_name": "Min",
-        "family_name": "Zhao",
-        "full_name": "Min Zhao",
-        "ORCID": "0000-0002-4551-043X",
-        "country": "CN"
-      },
-      {
-        "author_id": 230085,
-        "given_name": "Zequan",
-        "family_name": "Zheng",
-        "full_name": "Zequan Zheng",
-        "ORCID": "0000-0002-4504-343X",
-        "country": "CN"
-      },
-      {
-        "author_id": 223540,
-        "given_name": "Yuanqi",
-        "family_name": "Zhao",
-        "full_name": "Yuanqi Zhao",
-        "ORCID": "0000-0003-1254-6732",
-        "country": "CN"
-      }
-    ],
-    "discovery_date": "2026-09-02T17:27:49.862445Z",
-    "last_updated": "2026-10-21T21:26:09.607820Z",
-    "article_subject_relevances": [],
-    "doi": "10.3389/fneur.2026.1751426",
-    "pmid": "42682514",
-    "pmcid": "PMC13529512",
-    "publication_types": [
-      "Journal Article",
-      "Review"
-    ],
-    "mesh": [
-      {
-        "descriptor": "Humans",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Neuromyelitis Optica",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Neuromyelitis Optica",
-        "qualifier": "diagnostic imaging",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Machine Learning",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Magnetic Resonance Imaging",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Magnetic Resonance Imaging",
-        "qualifier": "methods",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Biomarkers",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Multimodal Imaging",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Multimodal Imaging",
-        "qualifier": "methods",
-        "major_topic": false
-      },
-      {
-        "descriptor": "Diagnosis, Differential",
-        "qualifier": null,
-        "major_topic": false
-      },
-      {
-        "descriptor": "Neuroimaging",
-        "qualifier": null,
-        "major_topic": true
-      },
-      {
-        "descriptor": "Neuroimaging",
-        "qualifier": "methods",
-        "major_topic": false
-      }
-    ],
-    "keywords": [
-      "differential diagnosis",
-      "imaging biomarkers",
-      "machine learning",
-      "multimodal MRI",
-      "neuromyelitis optica spectrum disorder"
-    ],
-    "access": "open",
-    "categories": [],
-    "ml_predictions": [
-      {
-        "id": 330437,
-        "algorithm": "pubmed_bert",
-        "model_version": "20260705_2",
-        "probability_score": 6.502246833406389e-05,
-        "predicted_relevant": false,
-        "created_date": "2026-09-02T17:31:59.147776Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 330455,
-        "algorithm": "lgbm_tfidf",
-        "model_version": "20260705",
-        "probability_score": 0.023055995569164704,
-        "predicted_relevant": false,
-        "created_date": "2026-09-02T17:32:01.073500Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      },
-      {
-        "id": 330473,
-        "algorithm": "lstm",
-        "model_version": "20260705_2",
-        "probability_score": 0.001315414672717452,
-        "predicted_relevant": false,
-        "created_date": "2026-09-02T17:32:04.417986Z",
-        "subject": {
-          "id": 1,
-          "subject_name": "Multiple Sclerosis",
-          "description": "Clinical Trials and Article for MS"
-        }
-      }
-    ],
-    "ml_score": 0.008145477570072073,
     "clinical_trials": []
   }
 ]
